@@ -1,0 +1,99 @@
+/**
+ * ASOR — sezione "Una storia unica" (#acm-features-92)
+ * Titolo principale: p.short-title (bianco, grande)
+ * Sottotitolo: p.block-title (no h3 — evita ::before con logo in Safari)
+ */
+html.itemid-101 #acm-features-92 p.short-title,
+body.itemid-101 #acm-features-92 p.short-title,
+body.asor-home #acm-features-92 p.short-title,
+#acm-features-92 p.short-title {
+  color: #ffffff !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-weight: 600 !important;
+  line-height: 1.35 !important;
+  margin-top: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+html.itemid-101 #acm-features-92.asor-home-storia-unica p.block-title,
+body.itemid-101 #acm-features-92.asor-home-storia-unica p.block-title,
+body.asor-home #acm-features-92.asor-home-storia-unica p.block-title,
+#acm-features-92.asor-home-storia-unica p.block-title {
+  color: #ffffff !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  width: 100% !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+}
+
+@media (max-width: 991px) {
+  html.itemid-101 #acm-features-92 p.short-title,
+  body.asor-home #acm-features-92 p.short-title,
+  #acm-features-92 p.short-title {
+    font-size: 28px !important;
+    margin-bottom: 8px !important;
+  }
+
+  html.itemid-101 #acm-features-92.asor-home-storia-unica p.block-title,
+  body.asor-home #acm-features-92.asor-home-storia-unica p.block-title,
+  #acm-features-92.asor-home-storia-unica p.block-title {
+    font-size: 17px !important;
+    margin-bottom: 12px !important;
+  }
+}
+
+@media (min-width: 992px) {
+  html.itemid-101 #acm-features-92 p.short-title,
+  body.asor-home #acm-features-92 p.short-title,
+  #acm-features-92 p.short-title {
+    font-size: 36px !important;
+    margin-bottom: 10px !important;
+  }
+
+  html.itemid-101 #acm-features-92.asor-home-storia-unica p.block-title,
+  body.asor-home #acm-features-92.asor-home-storia-unica p.block-title,
+  #acm-features-92.asor-home-storia-unica p.block-title {
+    font-size: 22px !important;
+    margin-bottom: 16px !important;
+  }
+}
+
+/* Linea tra titolo e sottotitolo (HTML, compatibile Safari) */
+html.itemid-101 #acm-features-92.asor-home-storia-unica .block-divider,
+body.asor-home #acm-features-92.asor-home-storia-unica .block-divider {
+  display: block !important;
+  width: 72px;
+  height: 3px;
+  margin: 10px auto 14px;
+  padding: 0;
+  background: #d4b56a !important;
+  border: 0;
+  border-radius: 1px;
+  background-image: none !important;
+  content: none;
+}
+
+/* Nessun pseudo-elemento immagine su questa fascia (home statica) */
+html.itemid-101 #acm-features-92.asor-home-storia-unica h3::before,
+html.itemid-101 #acm-features-92.asor-home-storia-unica h3::after,
+body.asor-home #acm-features-92.asor-home-storia-unica h3::before,
+body.asor-home #acm-features-92.asor-home-storia-unica h3::after {
+  content: none !important;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  visibility: hidden !important;
+  background: none !important;
+  background-image: none !important;
+}

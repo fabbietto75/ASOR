@@ -1,0 +1,187 @@
+/**
+ * ASOR — header mobile (foto riferimento): 1 riga
+ * email sx | numero blu centro | menu dx
+ */
+@media (max-width: 991px) {
+  html,
+  body,
+  body.itemid-101,
+  body.asor-home,
+  html.itemid-101.home {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  html body .t3-wrapper,
+  html.itemid-101.home .t3-wrapper {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  html body .ja-topbar,
+  html body .t3-wrapper > .ja-topbar,
+  body.itemid-101 .ja-topbar,
+  body.asor-home .ja-topbar {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background-color: rgba(0, 0, 0, 0.42) !important;
+  }
+
+  html body .ja-topbar .container,
+  html body .ja-topbar .container.asor-topbar-row,
+  html body .ja-topbar .topbar-left.pull-left,
+  html body .ja-topbar .customtopbar-max912px {
+    display: block !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    float: none !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  html body .ja-topbar .customtopbar-min913px,
+  html body .ja-topbar .asor-topbar-call-wrap,
+  html body .ja-topbar .topbar-right.pull-right {
+    display: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    visibility: hidden !important;
+  }
+
+  /* Griglia a 3 colonne — figli diretti dello stack */
+  html body .ja-topbar .asor-mobile-topbar-stack {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto 44px !important;
+    grid-template-rows: 48px !important;
+    align-items: center !important;
+    column-gap: 6px !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 6px 8px !important;
+    box-sizing: border-box !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-meta {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  html body .ja-topbar .asor-topbar-orari-text {
+    display: none !important;
+  }
+
+  html body .ja-topbar .asor-topbar-orari-email-line {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+    font-size: 14px !important;
+  }
+
+  html body .ja-topbar .asor-topbar-email-inline a.asor-topbar-email-link {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    color: #fff !important;
+    font-size: 14px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    max-width: 100% !important;
+    text-decoration: none !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    max-width: min(137px, 38vw) !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating .asor-numero-blu-forma {
+    display: inline-flex !important;
+    padding: 3px !important;
+    background: #fff !important;
+    border: 1px solid #1d428a !important;
+    border-radius: 8px !important;
+    line-height: 0 !important;
+    box-sizing: border-box !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating .asor-numero-blu-img {
+    display: block !important;
+    width: 131px !important;
+    max-width: min(131px, 38vw) !important;
+    max-height: 55px !important;
+    height: auto !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+  }
+
+  html body .ja-topbar .asor-mobile-hamburger-slot {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 42px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+  }
+
+  html body .ja-topbar .asor-mobile-hamburger-slot .off-canvas-toggle {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: rgba(55, 58, 62, 0.95) !important;
+    border: 2px solid rgba(255, 255, 255, 0.55) !important;
+    border-radius: 4px !important;
+    color: #fff !important;
+  }
+
+  /* Hamburger duplicato nell'header nascosto (solo quello in topbar) */
+  html body #t3-header .navbar-header .off-canvas-toggle {
+    display: none !important;
+  }
+
+  html body .ja-topbar + #t3-header,
+  html body .ja-topbar + .wrap.t3-slideshow {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+}

@@ -1,0 +1,444 @@
+/**
+ * ASOR home hero — copia fedele impostazione CEDIM (associazionecedim.it)
+ * - Hero in flusso naturale (position: relative), non overlay 100vh
+ * - padding-top: 150px desktop sotto header assoluto
+ * - Logo <img> + h1 + p in colonna centrata
+ * - 4 card SOTTO il testo (nessun margin-top negativo sul hero)
+ * - Font con clamp() → stesso aspetto su 21", 15" e tablet
+ */
+
+/* —— Kill pseudo-elementi legacy —— */
+html body .t3-wrapper:has(> .wrap.t3-slideshow) #acm-slideshow-89 .slider-content-inner.container::before,
+html body .t3-wrapper:has(> .wrap.t3-slideshow) #acm-slideshow-89 .slider-content-inner.container.asor-hero-cedim::before,
+html.itemid-101.home #acm-slideshow-89 .slider-content-inner.container::before,
+html.itemid-101.home #acm-slideshow-89 .slider-content-inner.container.asor-hero-cedim::before,
+html.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before,
+html.itemid-101 #acm-slideshow-89 .asor-hero-cedim::before,
+body.asor-home.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before,
+body.asor-home #acm-slideshow-89 .slider-content-inner.container::before,
+body.asor-home #acm-slideshow-89 .asor-hero-cedim::before {
+  display: none !important;
+  visibility: hidden !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  max-width: 0 !important;
+  max-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  position: absolute !important;
+  pointer-events: none !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 h1::before,
+html.itemid-101 #acm-slideshow-89 .asor-hero-cedim h1::before,
+body.asor-home #acm-slideshow-89 h1::before,
+body.asor-home #acm-slideshow-89 .asor-hero-cedim h1::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* —— Slideshow: struttura CEDIM (.slideshow-top + img-bg assoluto + contenuto relativo) —— */
+html.itemid-101.home #acm-slideshow-89.slideshow,
+html.itemid-101 #acm-slideshow-89.slideshow,
+body.asor-home #acm-slideshow-89.slideshow {
+  position: relative !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  z-index: 1 !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .swiper-container.slideshow-top,
+html.itemid-101 #acm-slideshow-89 .swiper-container.slideshow-top,
+body.asor-home #acm-slideshow-89 .swiper-container.slideshow-top {
+  position: relative !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .swiper-slide,
+html.itemid-101 #acm-slideshow-89 .swiper-slide,
+body.asor-home #acm-slideshow-89 .swiper-slide {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .swiper-slide > .item,
+html.itemid-101 #acm-slideshow-89 .swiper-slide > .item,
+body.asor-home #acm-slideshow-89 .swiper-slide > .item {
+  position: relative !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+/* Annulla 100vh / 670px legacy custom.css — altezza = solo contenuto testi */
+html.itemid-101.home #acm-slideshow-89.slideshow,
+html.itemid-101.home #acm-slideshow-89 .swiper-slide.swiper-slide-active,
+html.itemid-101 #acm-slideshow-89.slideshow,
+body.asor-home #acm-slideshow-89.slideshow,
+body.asor-home #acm-slideshow-89 .swiper-container.slideshow-top,
+body.asor-home #acm-slideshow-89 .swiper-slide > .item {
+  min-height: 0 !important;
+  height: auto !important;
+}
+
+html.itemid-101.home .wrap.t3-slideshow,
+html.itemid-101 .wrap.t3-slideshow,
+body.asor-home .wrap.t3-slideshow {
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+html.itemid-101.home,
+html.itemid-101,
+body.asor-home.itemid-101 {
+  --asor-hero-books-extend: 480px;
+}
+
+html.itemid-101.home #acm-slideshow-89 .img-bg,
+html.itemid-101 #acm-slideshow-89 .img-bg,
+body.asor-home #acm-slideshow-89 .img-bg {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: auto !important;
+  width: 100% !important;
+  height: calc(100% + var(--asor-hero-books-extend, 400px)) !important;
+  margin: 0 !important;
+  opacity: 1 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Filtro/colori hero: solo custom.css (niente doppio ::after qui) */
+html.itemid-101.home #acm-slideshow-89 .img-bg,
+body.asor-home #acm-slideshow-89 .img-bg {
+  filter: grayscale(52%) brightness(0.94) contrast(0.9) !important;
+}
+
+/* Evita doppia desaturazione: .grayscale sull'img + filter su .img-bg */
+html.itemid-101.home #acm-slideshow-89 .img-bg img.grayscale,
+html.itemid-101.home #acm-slideshow-89 .img-bg img.asor-hero-lcp,
+body.asor-home #acm-slideshow-89 .img-bg img.grayscale,
+body.asor-home #acm-slideshow-89 .img-bg img.asor-hero-lcp {
+  filter: none !important;
+  -webkit-filter: none !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .img-bg img,
+html.itemid-101 #acm-slideshow-89 .img-bg img,
+body.asor-home #acm-slideshow-89 .img-bg img,
+body.asor-home #acm-slideshow-89 .img-bg img.asor-hero-lcp {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center 42% !important;
+  display: block !important;
+}
+
+/* —— .slider-content CEDIM: relative, padding, NO absolute/flex/100vh —— */
+html.itemid-101.home #acm-slideshow-89 .slider-content,
+html.itemid-101 #acm-slideshow-89 .slider-content,
+body.asor-home #acm-slideshow-89 .slider-content {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 2 !important;
+  display: block !important;
+  padding: 48px 15px 64px !important;
+  text-align: center !important;
+  color: #fff !important;
+  box-sizing: border-box !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .slider-content-inner.container.asor-hero-cedim,
+html.itemid-101.home #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+html.itemid-101 #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+html.itemid-101.home .slideshow #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+html.itemid-101 .slideshow #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+body.asor-home #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+body.asor-home .slideshow #acm-slideshow-89 .slider-content-inner.asor-hero-cedim,
+.itemid-101 .slider-content-inner.container.asor-hero-cedim {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 1140px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 auto !important;
+  padding: 0 15px !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+/* Logo */
+html.itemid-101.home #acm-slideshow-89 .asor-hero-logo,
+html.itemid-101 #acm-slideshow-89 .hero-logo.asor-hero-logo,
+body.asor-home #acm-slideshow-89 .asor-hero-logo {
+  display: block !important;
+  margin: 0 auto 8px !important;
+  max-width: 200px !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* Titoli — clamp come CEDIM (.line-cedim + h1) */
+html.itemid-101.home #acm-slideshow-89 .asor-hero-cedim h1.item-title,
+html.itemid-101 #acm-slideshow-89 .asor-hero-cedim h1,
+body.asor-home #acm-slideshow-89 .asor-hero-cedim h1.item-title {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-size: clamp(28px, 5vw, 52px) !important;
+  font-weight: 400 !important;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  line-height: 1.15 !important;
+  color: #fff !important;
+  text-align: center !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  display: block !important;
+  white-space: normal !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .asor-hero-cedim h1 .asor-hero-brand,
+html.itemid-101 #acm-slideshow-89 .asor-hero-cedim .asor-hero-brand,
+body.asor-home #acm-slideshow-89 .asor-hero-cedim .asor-hero-brand {
+  display: block !important;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-size: clamp(36px, 6vw, 88px) !important;
+  font-weight: 400 !important;
+  margin: 0 0 8px !important;
+  padding: 0 !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0.06em !important;
+  color: #fff !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 .asor-hero-cedim p.item-desc,
+html.itemid-101 #acm-slideshow-89 .asor-hero-cedim .item-desc,
+body.asor-home #acm-slideshow-89 .asor-hero-cedim p.item-desc {
+  display: block !important;
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  font-size: clamp(16px, 1.6vw, 22px) !important;
+  line-height: 1.45 !important;
+  font-weight: 400 !important;
+  color: #fff !important;
+  text-align: center !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+}
+
+/* Sfondo libri: hero + #acm-features-129 fino DOPO i numeri 1–4 */
+html body .t3-wrapper:has(> .wrap.t3-slideshow) section.wrap.t3-sections,
+html.itemid-101.home section.wrap.t3-sections,
+html.itemid-101 section.wrap.t3-sections,
+html.itemid-101 body.asor-home section.wrap.t3-sections,
+body.asor-home section.wrap.t3-sections {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+html body .t3-wrapper:has(> .wrap.t3-slideshow) section.wrap.t3-sections > .section-inner:first-of-type,
+html.itemid-101.home section.wrap.t3-sections > .section-inner:first-of-type,
+html.itemid-101 section.wrap.t3-sections > .section-inner:first-of-type,
+html.itemid-101.home body.asor-home section.wrap.t3-sections > .section-inner:first-of-type,
+body.asor-home section.wrap.t3-sections > .section-inner:first-of-type {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  position: relative !important;
+  overflow: visible !important;
+  z-index: auto !important;
+}
+
+html body .t3-wrapper:has(> .wrap.t3-slideshow) #acm-features-129.acm-features.style-1,
+html.itemid-101.home #acm-features-129.acm-features.style-1,
+html.itemid-101 #acm-features-129.acm-features.style-1,
+html.itemid-101 body.asor-home #acm-features-129.acm-features.style-1,
+body.asor-home #acm-features-129.acm-features.style-1,
+html.itemid-101.home #acm-features-129 .container,
+html.itemid-101 #acm-features-129 .container,
+body.asor-home #acm-features-129 .container,
+html.itemid-101.home #acm-features-129 .relative,
+body.asor-home #acm-features-129 .relative,
+html.itemid-101.home #acm-features-129 .swiper-container,
+body.asor-home #acm-features-129 .swiper-container,
+html.itemid-101.home #acm-features-129 .swiper-wrapper,
+body.asor-home #acm-features-129 .swiper-wrapper,
+html.itemid-101.home #acm-features-129 .asor-129-slide,
+html.itemid-101.home #acm-features-129 .swiper-slide.col.asor-129-slide,
+body.asor-home #acm-features-129 .asor-129-slide,
+body.asor-home #acm-features-129 .swiper-slide.col.asor-129-slide {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+html.itemid-101.home #acm-features-129.acm-features.style-1,
+html.itemid-101 #acm-features-129.acm-features.style-1,
+body.asor-home #acm-features-129.acm-features.style-1,
+html.itemid-101.home #acm-features-129 .container,
+html.itemid-101 #acm-features-129 .container,
+body.asor-home #acm-features-129 .container,
+html.itemid-101.home #acm-features-129 .relative,
+body.asor-home #acm-features-129 .relative {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+html.itemid-101.home #acm-features-129 .container,
+html.itemid-101 #acm-features-129 .container,
+body.asor-home #acm-features-129 .container {
+  margin-top: 0 !important;
+}
+
+html.itemid-101.home #acm-features-129 .features-item,
+html.itemid-101.home #acm-features-129 .asor-129-label.features-item,
+html.itemid-101 #acm-features-129 .features-item,
+body.asor-home #acm-features-129 .features-item {
+  background: rgba(36, 59, 85, 0.78) !important;
+  background-color: rgba(36, 59, 85, 0.78) !important;
+}
+
+/* Fascia blu riparte da "Una storia unica" */
+html.itemid-101.home #acm-features-92.asor-home-storia-unica,
+html.itemid-101 #acm-features-92.asor-home-storia-unica,
+body.asor-home #acm-features-92.asor-home-storia-unica {
+  background-color: #475966 !important;
+  background: #475966 !important;
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+/* Desktop — CEDIM: padding-top 150px sotto header assoluto */
+@media (min-width: 992px) {
+  html.itemid-101.home,
+  body.asor-home.itemid-101 {
+    --asor-hero-books-extend: 500px;
+  }
+
+  html.itemid-101.home #acm-slideshow-89 .slider-content,
+  body.asor-home #acm-slideshow-89 .slider-content {
+    padding-top: 150px !important;
+    padding-bottom: 16px !important;
+  }
+
+  html.itemid-101.home #acm-features-129 .container,
+  body.asor-home #acm-features-129 .container {
+    padding-bottom: 36px !important;
+  }
+
+  html.itemid-101.home #acm-slideshow-89 .asor-hero-logo,
+  body.asor-home #acm-slideshow-89 .asor-hero-logo {
+    max-width: 200px !important;
+    margin-top: 0 !important;
+  }
+
+  html.itemid-101.home .slideshow .slider-content-inner,
+  html.itemid-101.home #acm-slideshow-89 .slider-content-inner,
+  html.itemid-101 .slideshow .slider-content-inner,
+  html.itemid-101 #acm-slideshow-89 .slider-content-inner,
+  body.asor-home #acm-slideshow-89 .slider-content-inner {
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+  }
+}
+
+/* Mobile — CEDIM @media (max-width: 991px) */
+@media (max-width: 991px) {
+  html.itemid-101.home,
+  body.asor-home.itemid-101 {
+    --asor-hero-books-extend: 400px;
+  }
+  html.itemid-101.home #acm-slideshow-89 .swiper-container.slideshow-top,
+  body.asor-home #acm-slideshow-89 .swiper-container.slideshow-top {
+    min-height: 0 !important;
+  }
+
+  html.itemid-101.home #acm-slideshow-89 .slider-content,
+  body.asor-home #acm-slideshow-89 .slider-content {
+    padding-top: 20px !important;
+    padding-bottom: 12px !important;
+  }
+
+  html.itemid-101.home #acm-slideshow-89 .asor-hero-logo,
+  body.asor-home #acm-slideshow-89 .asor-hero-logo {
+    max-width: 160px !important;
+    margin-bottom: 10px !important;
+  }
+}
+
+/* Joomla home: markup senza .asor-hero-cedim (stesso layout hero) */
+html.itemid-101.home #acm-slideshow-89 .slider-content-inner.container,
+html.itemid-101 #acm-slideshow-89 .slider-content-inner.container,
+body.asor-home #acm-slideshow-89 .slider-content-inner.container {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 1140px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  padding: 0 15px !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 h1.item-title,
+html.itemid-101 #acm-slideshow-89 h1.item-title,
+body.asor-home #acm-slideshow-89 h1.item-title {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-size: clamp(28px, 5vw, 52px) !important;
+  font-weight: 400 !important;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  line-height: 1.15 !important;
+  color: #fff !important;
+  text-align: center !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+  white-space: normal !important;
+}
+
+html.itemid-101.home #acm-slideshow-89 p.item-desc,
+html.itemid-101 #acm-slideshow-89 p.item-desc,
+body.asor-home #acm-slideshow-89 p.item-desc {
+  display: block !important;
+  max-width: 900px !important;
+  margin: 0 auto !important;
+  font-size: clamp(16px, 1.6vw, 22px) !important;
+  line-height: 1.45 !important;
+  color: #fff !important;
+  text-align: center !important;
+  transform: none !important;
+  -webkit-transform: none !important;
+}

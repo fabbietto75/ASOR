@@ -1,0 +1,18 @@
+/**
+ * ASOR home — hero titolo mobile (testo desc nascosto ≤991px)
+ * Overlap foto #acm-features-129 → asor-mobile-features129-swiper.css (ripristino)
+ */
+@media (max-width: 991px) {
+  html.itemid-101 #acm-slideshow-89 p.item-desc,
+  body.itemid-101 #acm-slideshow-89 p.item-desc,
+  body.asor-home #acm-slideshow-89 p.item-desc {
+    display: none !important;
+  }
+
+  html.itemid-101 #acm-slideshow-89 h1,
+  html.itemid-101 #acm-slideshow-89 h1.item-title,
+  body.itemid-101 #acm-slideshow-89 h1,
+  body.asor-home #acm-slideshow-89 h1 {
+    margin-bottom: 20px !important;
+  }
+}

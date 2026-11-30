@@ -1,0 +1,75 @@
+/**
+ * Card CTA navhelper — backup cover (custom.css è la fonte principale)
+ */
+html:not(.itemid-101.home) body nav.wrap.t3-navhelper .acm-hero,
+html body:not(.asor-home) nav.wrap.t3-navhelper .acm-hero {
+  background: transparent url("/asor-avvocato-martinelli/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
+}
+
+html:not(.itemid-101.home) body nav.wrap.t3-navhelper .container .custom .acm-hero .hero-bg img {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  html body nav.wrap.t3-navhelper .riduzione-altezza {
+    padding: 20px 10px !important;
+  }
+
+  html body nav.wrap.t3-navhelper .hero-icon {
+    display: none !important;
+  }
+
+  html body nav.wrap.t3-navhelper .btn-chiam-bottom {
+    width: min(346px, 92vw) !important;
+    max-width: 92vw !important;
+    min-height: 58px !important;
+    height: 58px !important;
+    font-size: 16px !important;
+    padding: 0 12px !important;
+  }
+}
+
+/* Testo "Chiamaci Subito…" — leggermente più piccolo */
+html.itemid-101.home nav.wrap.t3-navhelper .acm-hero .hero-line-1,
+nav.wrap.t3-navhelper .acm-hero .hero-line-1,
+nav.wrap.t3-navhelper .hero-line-1 {
+  font-size: clamp(22px, 2.5vw, 40px) !important;
+  line-height: 1.2 !important;
+}
+
+@media (max-width: 768px) {
+  html body nav.wrap.t3-navhelper .hero-line-1 {
+    font-size: 17px !important;
+    line-height: 1.35 !important;
+    text-align: center !important;
+    padding: 0 10px !important;
+  }
+}
+
+/* Numero blu in fascia "Chiamaci Subito" — dimensione Joomla (271×90 px) */
+nav.wrap.t3-navhelper .asor-numero-blu-forma--navhelper,
+nav.wrap.t3-navhelper .asor-numero-blu-forma,
+html.itemid-101.home nav.wrap.t3-navhelper .asor-numero-blu-forma--navhelper,
+html.itemid-101.home nav.wrap.t3-navhelper .asor-numero-blu-forma {
+  display: block !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin: 23px auto 0 auto !important;
+  padding: 0 !important;
+  line-height: 0 !important;
+}
+
+nav.wrap.t3-navhelper .asor-numero-blu-forma .asor-numero-blu-img,
+nav.wrap.t3-navhelper .asor-numero-blu-forma--navhelper .asor-numero-blu-img,
+html.itemid-101.home nav.wrap.t3-navhelper .asor-numero-blu-forma .asor-numero-blu-img,
+html.itemid-101.home nav.wrap.t3-navhelper .asor-numero-blu-forma--navhelper .asor-numero-blu-img {
+  width: 271px !important;
+  max-width: min(271px, 92vw) !important;
+  max-height: 90px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: block !important;
+  border-radius: 8px !important;
+  object-fit: contain !important;
+}

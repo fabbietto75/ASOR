@@ -1,0 +1,275 @@
+/**
+ * ASOR — header mobile compatto (caricato per ULTIMO, solo <=991px)
+ * Risolve altezza ~115px di .asor-topbar-row (logo absolute top:-64px + duplicati in flow).
+ */
+@media (max-width: 991px) {
+  html body .ja-topbar,
+  html body .ja-topbar.clearfix,
+  html body .t3-wrapper > .ja-topbar,
+  html.itemid-101.home .t3-wrapper > .ja-topbar,
+  body.itemid-101 .ja-topbar,
+  .t3-wrapper:has(> .wrap.t3-slideshow) > .ja-topbar {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    line-height: normal !important;
+    overflow: hidden !important;
+  }
+
+  /* Annulla custom.css riga ~7411 che mostrava min913 su mobile (spazio sopra) */
+  html body .ja-topbar .customtopbar-min913px,
+  html body .ja-topbar .topbar-left .customtopbar-min913px,
+  html.itemid-101.home .ja-topbar .customtopbar-min913px {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+    left: -9999px !important;
+    pointer-events: none !important;
+  }
+
+  html body .ja-topbar .customtopbar-max912px,
+  html body .ja-topbar .topbar-left .customtopbar-max912px {
+    display: block !important;
+    height: auto !important;
+    visibility: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Regole home >=992 non valgono su mobile */
+  html.itemid-101.home .ja-topbar .container.asor-topbar-row {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 6px 2px !important;
+    padding-top: 0 !important;
+    position: static !important;
+    display: block !important;
+  }
+
+  html.itemid-101.home .ja-topbar .asor-topbar-call-wrap,
+  html.itemid-101.home .ja-topbar .asor-topbar-call-wrap.asor-topbar-numero-center {
+    display: none !important;
+    height: 0 !important;
+    position: absolute !important;
+    left: -9999px !important;
+    transform: none !important;
+  }
+
+  /* Duplicati desktop fuori layout */
+  html body .ja-topbar .asor-topbar-call-wrap,
+  html body .ja-topbar .asor-topbar-call-wrap--wide,
+  html body .ja-topbar .asor-topbar-numero-center,
+  html body .ja-topbar .topbar-right.pull-right {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+    left: -9999px !important;
+    top: auto !important;
+    width: 0 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+
+  html body .ja-topbar .container,
+  html body .ja-topbar .container.asor-topbar-row {
+    display: block !important;
+    flex: none !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 0 6px 2px !important;
+    padding-top: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  html body .ja-topbar .topbar-left.pull-left,
+  html body .ja-topbar .customtopbar-max912px {
+    display: block !important;
+    width: 100% !important;
+    float: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    overflow: hidden !important;
+    transform: none !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-stack {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Meno spazio vuoto sopra email/orari (logo header invariato sotto) */
+  html body .ja-topbar .topbar-left.pull-left {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-meta {
+    order: 1 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 2px 2px !important;
+    margin: 0 !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-meta .asor-topbar-orari-email-line {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-meta .asor-topbar-orari-email-line,
+  html body .ja-topbar p.asor-topbar-orari-email-line {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+    line-height: 1.2 !important;
+    font-size: 10px !important;
+    letter-spacing: 0.04em !important;
+    word-spacing: 0.06em !important;
+  }
+
+  html body .ja-topbar .asor-topbar-email-inline,
+  html body .ja-topbar .asor-topbar-email-inline a.asor-topbar-email-link {
+    letter-spacing: 0.05em !important;
+    word-spacing: 0.05em !important;
+  }
+
+  html body .ja-topbar .asor-topbar-orari-text {
+    letter-spacing: 0.03em !important;
+    word-spacing: 0.04em !important;
+  }
+
+  html body .ja-topbar .asor-mobile-topbar-tools {
+    order: 2 !important;
+    display: grid !important;
+    grid-template-columns: 42px 1fr 44px !important;
+    align-items: center !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: 52px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    column-gap: 4px !important;
+  }
+
+  /* Annulla custom.css max-width:1024px (top:-64px) che gonfia il contenitore */
+  html body .ja-topbar a.asor-mobile-topbar-logo-link,
+  html body .ja-topbar .asor-mobile-topbar-logo-link {
+    display: block !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    min-height: 40px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+    z-index: 2 !important;
+    grid-column: 1 !important;
+    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating {
+    grid-column: 2 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating .asor-numero-blu-forma {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    padding: 4px 8px !important;
+    background: #ffffff !important;
+    border: 1px solid #1d428a !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12) !important;
+  }
+
+  html body .ja-topbar .asor-mobile-numero-floating .asor-numero-blu-img {
+    max-height: 44px !important;
+    height: auto !important;
+    width: auto !important;
+    border-radius: 8px !important;
+  }
+
+  html body .ja-topbar .asor-mobile-hamburger-slot {
+    grid-column: 3 !important;
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+
+  html body .ja-topbar .asor-mobile-hamburger-slot .off-canvas-toggle {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  nav.wrap.t3-navhelper .asor-numero-blu-forma {
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    border: 1px solid #1d428a !important;
+  }
+}

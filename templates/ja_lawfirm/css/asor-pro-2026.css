@@ -1,0 +1,552 @@
+/* =====================================================================
+   ASOR – livello grafico professionale (novembre 2026)
+   Caricato per ULTIMO in includes/head.php: rifinisce lo stile esistente
+   senza toccare i fogli originali. Per tornare indietro basta togliere
+   il <link> a questo file.
+   ===================================================================== */
+
+:root {
+  --asor-navy: #1c2b3a;
+  --asor-slate: #475966;
+  --asor-gold: #b8862b;
+  --asor-gold-dark: #96691c;
+  --asor-ink: #1f2328;
+  --asor-muted: #5c6670;
+  --asor-paper: #f6f4ef;
+  --asor-line: #e3ded3;
+  --asor-radius: 6px;
+  --asor-shadow: 0 10px 30px rgba(18, 28, 38, .10);
+  --asor-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --asor-sans: "Poppins", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Base: tipografia più leggibile ---------- */
+html:not(#asor-pro):not(#asor-pro2) body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+html:not(#asor-pro):not(#asor-pro2) body .t3-wrapper p,
+html:not(#asor-pro):not(#asor-pro2) body .t3-wrapper li { line-height: 1.7; }
+html:not(#asor-pro):not(#asor-pro2) body h1, html:not(#asor-pro):not(#asor-pro2) body h2, html:not(#asor-pro):not(#asor-pro2) body .block-title, html:not(#asor-pro):not(#asor-pro2) body .item-title {
+  font-family: var(--asor-serif) !important;
+  letter-spacing: .01em;
+}
+html:not(#asor-pro):not(#asor-pro2) body a:focus-visible, html:not(#asor-pro):not(#asor-pro2) body button:focus-visible, html:not(#asor-pro):not(#asor-pro2) body input:focus-visible,
+html:not(#asor-pro):not(#asor-pro2) body textarea:focus-visible, html:not(#asor-pro):not(#asor-pro2) body select:focus-visible {
+  outline: 3px solid var(--asor-gold) !important; outline-offset: 2px;
+}
+
+/* ---------- Pulsanti ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  min-height: 52px; padding: 0 28px; border-radius: var(--asor-radius);
+  font-family: var(--asor-sans) !important; font-weight: 600 !important; font-size: 16px !important;
+  letter-spacing: .02em; text-decoration: none !important; text-shadow: none !important;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+  white-space: nowrap;
+}
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--gold { background: var(--asor-gold) !important; color: #fff !important; box-shadow: 0 8px 20px rgba(184, 134, 43, .35); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--gold:hover { background: var(--asor-gold-dark) !important; transform: translateY(-1px); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--ghost { background: rgba(255, 255, 255, .08) !important; color: #fff !important; border: 1.5px solid rgba(255, 255, 255, .75); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--ghost:hover { background: #fff !important; color: var(--asor-navy) !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-ico { font-size: 1.15em; line-height: 1; }
+
+/* ---------- Hero home ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .t3-slideshow .item .img-bg::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(16, 24, 33, .55) 0%, rgba(16, 24, 33, .62) 55%, rgba(16, 24, 33, .80) 100%);
+}
+html:not(#asor-pro):not(#asor-pro2) body .t3-slideshow .item .img-bg { position: relative; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-hero-logo { width: 118px !important; height: auto !important; filter: drop-shadow(0 6px 16px rgba(0,0,0,.35)); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .item-title { text-shadow: 0 2px 18px rgba(0, 0, 0, .45) !important; margin-bottom: 14px !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-pro-hero-sub {
+  display: block !important; max-width: 780px; margin: 0 auto 26px !important;
+  font-family: var(--asor-sans) !important; font-size: 18px !important; line-height: 1.6 !important;
+  color: rgba(255, 255, 255, .92) !important; text-shadow: 0 1px 8px rgba(0, 0, 0, .5) !important;
+}
+html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-pro-hero-sub strong { color: #fff !important; font-weight: 600; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 0 auto 22px; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust {
+  list-style: none; margin: 0 auto !important; padding: 0 !important;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px;
+  font-family: var(--asor-sans); font-size: 14px; color: rgba(255, 255, 255, .85);
+}
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust li { position: relative; padding-left: 18px !important; margin: 0 !important; line-height: 1.5 !important; list-style: none !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust li::before { content: "\2713"; position: absolute; left: 0; color: var(--asor-gold); font-weight: 700; }
+
+/* ---------- Aree legali (4 schede in home) ---------- */
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-129 .count { display: none !important; }
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-129 .asor-129-photo img { transition: transform .5s ease, filter .5s ease; }
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-129 .asor-129-slide:hover .asor-129-photo img { transform: scale(1.04); filter: grayscale(0) !important; }
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-129 .asor-129-label {
+  background: rgba(28, 43, 58, .92) !important; border-top: 3px solid var(--asor-gold) !important;
+}
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-129 .asor-129-label .features-title a {
+  color: #fff !important; font-family: var(--asor-sans) !important; font-weight: 600 !important;
+  letter-spacing: .03em; text-decoration: none !important;
+}
+
+/* ---------- Titoli di sezione ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .acm-features .block-title,
+html:not(#asor-pro):not(#asor-pro2) body .acm-features h2.block-title { letter-spacing: .04em !important; }
+html:not(#asor-pro):not(#asor-pro2) body .acm-features .block-intro { font-family: var(--asor-sans) !important; letter-spacing: .08em; opacity: .9; }
+
+/* ---------- "Perché affidarsi a noi" ---------- */
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-95 .features-item,
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-95 .equal-height > [class*="col-"] > div {
+  border-radius: var(--asor-radius) !important; border-top: 3px solid var(--asor-gold) !important;
+  box-shadow: var(--asor-shadow) !important; transition: transform .25s ease, box-shadow .25s ease;
+}
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-95 .features-item:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(18, 28, 38, .16) !important; }
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-95 p { font-size: 15px !important; line-height: 1.65 !important; color: var(--asor-muted) !important; }
+
+/* ---------- Ultime novità: foto meno "stock" ---------- */
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-94 img { filter: grayscale(.6) contrast(1.02); border-radius: var(--asor-radius); }
+
+/* ---------- Modulo "Richiedi di essere ricontattato" ---------- */
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact { scroll-margin-top: 110px; }
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input[type="text"],
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input[type="email"],
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input[type="tel"],
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact textarea,
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact select {
+  min-height: 46px; border: 1px solid #cfc8b8 !important; border-radius: var(--asor-radius) !important;
+  padding: 10px 14px !important; font-size: 16px !important; color: var(--asor-ink) !important; background: #fff !important;
+  box-shadow: none !important; transition: border-color .2s ease, box-shadow .2s ease;
+}
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input:focus,
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact textarea:focus { border-color: var(--asor-gold) !important; box-shadow: 0 0 0 3px rgba(184, 134, 43, .18) !important; }
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact button[type="submit"],
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input[type="submit"] {
+  min-height: 52px; padding: 0 36px !important; border: 0 !important; border-radius: var(--asor-radius) !important;
+  background: var(--asor-gold) !important; color: #fff !important; font-weight: 600 !important; letter-spacing: .06em;
+  box-shadow: 0 8px 20px rgba(184, 134, 43, .30) !important; cursor: pointer;
+}
+html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact button[type="submit"]:hover { background: var(--asor-gold-dark) !important; }
+
+/* ---------- Banda finale "Chiama l'Avvocato" ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .acm-hero .hero-content { border-radius: var(--asor-radius); backdrop-filter: blur(2px); }
+html:not(#asor-pro):not(#asor-pro2) body .acm-hero .btn, html:not(#asor-pro):not(#asor-pro2) body .acm-hero a.btn-success,
+html:not(#asor-pro):not(#asor-pro2) body .acm-hero a[class*="btn"] { border-radius: var(--asor-radius) !important; }
+
+/* ---------- Footer ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .asor-footer { background: #0f1720 !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-footer .asor-footer-newsletter-title span {
+  font-family: var(--asor-sans) !important; font-size: 17px !important; letter-spacing: .06em; text-transform: uppercase;
+}
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-footer-links { list-style: none; margin: 14px 0 0 !important; padding: 0 !important; columns: 2; column-gap: 24px; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-footer-links li { margin: 0 0 8px !important; list-style: none !important; break-inside: avoid; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-footer-links a { color: rgba(255, 255, 255, .80) !important; font-size: 14px; text-decoration: none !important; transition: color .2s; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-footer-links a:hover { color: var(--asor-gold) !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-footer-copyright { background: #0a1016 !important; border-top: 1px solid rgba(255, 255, 255, .08); }
+
+/* ---------- Banner cookie: compatto, non copre la pagina ---------- */
+html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint-bottom #redim-cookiehint {
+  background: rgba(15, 23, 32, .96) !important; color: #e8e8e8 !important;
+  padding: 14px 18px !important; box-shadow: 0 -6px 24px rgba(0, 0, 0, .25);
+}
+html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint .cookiecontent p { font-size: 13px !important; line-height: 1.5 !important; margin: 0 0 8px !important; }
+html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint .cookiebuttons .btn {
+  border-radius: 4px !important; padding: 7px 18px !important; font-size: 13px !important; background: var(--asor-gold) !important; color: #fff !important; border: 0 !important;
+}
+html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint .cookiebuttons #cookiehintsubmitno { background: transparent !important; border: 1px solid rgba(255,255,255,.5) !important; }
+html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint #cookiehintinfo a { color: #cfcfcf !important; font-size: 12px; }
+@media (min-width: 992px) {
+  html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint-bottom {
+    left: 20px !important; right: auto !important; bottom: 20px !important; max-width: 440px; width: auto !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint-bottom #redim-cookiehint { border-radius: 8px; }
+}
+
+/* ---------- Contatti rapidi: barra mobile + WhatsApp desktop ---------- */
+.asor-pro-actionbar { display: none; }
+.asor-pro-wa-float {
+  position: fixed; right: 22px; bottom: 22px; z-index: 9990; width: 58px; height: 58px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; background: #25d366; color: #fff !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .25); transition: transform .2s ease;
+}
+.asor-pro-wa-float:hover { transform: scale(1.06); }
+
+@media (max-width: 912px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 9995;
+    background: #fff; border-top: 1px solid var(--asor-line); box-shadow: 0 -6px 20px rgba(0, 0, 0, .12);
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); gap: 8px;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn {
+    flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 7px;
+    min-height: 48px; border-radius: var(--asor-radius); text-decoration: none !important;
+    font-family: var(--asor-sans); font-size: 15px; font-weight: 600; color: var(--asor-navy) !important;
+    background: var(--asor-paper); border: 1px solid var(--asor-line);
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn--call { background: var(--asor-gold); border-color: var(--asor-gold); color: #fff !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn--wa { background: #25d366; border-color: #25d366; color: #fff !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__ico { font-size: 18px; line-height: 1; display: inline-flex; }
+  html:not(#asor-pro):not(#asor-pro2) body { padding-bottom: calc(66px + env(safe-area-inset-bottom)) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-wa-float { display: none; }
+  html:not(#asor-pro):not(#asor-pro2) body #toTop { display: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body #redim-cookiehint-bottom { bottom: calc(66px + env(safe-area-inset-bottom)) !important; }
+
+  /* Hero mobile più ordinata */
+  html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-hero-logo { width: 84px !important; margin-top: 4px; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-pro-hero-sub { font-size: 15.5px !important; margin-bottom: 18px !important; padding: 0 6px; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-ctas { flex-direction: column; align-items: stretch; gap: 10px; padding: 0 14px; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn { width: 100%; min-height: 50px; font-size: 15.5px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust { flex-direction: column; align-items: center; gap: 4px; font-size: 13px; }
+
+  /* Schede "Perché affidarsi" e testi */
+  html:not(#asor-pro):not(#asor-pro2) body #acm-features-95 p { font-size: 14.5px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-footer-links { columns: 1; }
+  html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact input, html:not(#asor-pro):not(#asor-pro2) body #ja_quicks_contact textarea { font-size: 16px !important; } /* evita lo zoom automatico su iPhone */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:not(#asor-pro):not(#asor-pro2) body *, html:not(#asor-pro):not(#asor-pro2) body *::before, html:not(#asor-pro):not(#asor-pro2) body *::after { transition: none !important; animation: none !important; }
+}
+
+/* ---------- Pulsanti esistenti allineati alla palette ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .acm-hero a.btn-chiam-bottom {
+  background: var(--asor-gold) !important; border: 0 !important; border-radius: var(--asor-radius) !important;
+  color: #fff !important; padding: 14px 30px !important; letter-spacing: .06em; box-shadow: 0 8px 20px rgba(184, 134, 43, .35) !important;
+  text-decoration: none !important; display: inline-block;
+}
+html:not(#asor-pro):not(#asor-pro2) body .acm-hero a.btn-chiam-bottom:hover { background: var(--asor-gold-dark) !important; }
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-94 a.btn.btn-primary {
+  background: var(--asor-navy) !important; border: 0 !important; border-radius: var(--asor-radius) !important;
+  color: #fff !important; padding: 11px 24px !important; letter-spacing: .06em; box-shadow: none !important; outline: 0;
+}
+html:not(#asor-pro):not(#asor-pro2) body #acm-features-94 a.btn.btn-primary:hover { background: var(--asor-gold) !important; }
+
+/* ---------- Pulsanti verdi (btn-success) di tutto il sito -> oro dello studio ---------- */
+html:not(#asor-pro):not(#asor-pro2) body a.btn-success,
+html:not(#asor-pro):not(#asor-pro2) body .btn.btn-success {
+  background: var(--asor-gold) !important; border: 0 !important; border-radius: var(--asor-radius) !important;
+  color: #fff !important; text-decoration: none !important; text-shadow: none !important;
+  padding: 12px 24px !important; font-weight: 600 !important; letter-spacing: .05em; line-height: 1.3 !important;
+  box-shadow: 0 6px 16px rgba(184, 134, 43, .28) !important; display: inline-block;
+}
+html:not(#asor-pro):not(#asor-pro2) body a.btn-success:hover { background: var(--asor-gold-dark) !important; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-seo-landing a.btn:not(.btn-success),
+html:not(#asor-pro):not(#asor-pro2) body a.btn.btn-primary:not(.subbutton) {
+  border-radius: var(--asor-radius) !important; padding: 12px 24px !important; line-height: 1.3 !important;
+}
+
+/* ---------- Riquadro contatti in alto nelle pagine delle aree legali ---------- */
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  margin: 8px 0 28px; padding: 20px 22px; background: var(--asor-paper);
+  border: 1px solid var(--asor-line); border-left: 4px solid var(--asor-gold); border-radius: var(--asor-radius);
+}
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box__text strong { display: block; font-family: var(--asor-serif); font-size: 20px; color: var(--asor-navy); margin-bottom: 4px; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box__text span { font-size: 14px; color: var(--asor-muted); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--outline { background: #fff !important; color: var(--asor-navy) !important; border: 1.5px solid var(--asor-navy); }
+html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn--outline:hover { background: var(--asor-navy) !important; color: #fff !important; }
+html:not(#asor-pro):not(#asor-pro2) body .article-title { color: var(--asor-navy) !important; line-height: 1.25 !important; }
+html:not(#asor-pro):not(#asor-pro2) body .article-content h2 { color: var(--asor-navy) !important; margin-top: 1.6em !important; padding-bottom: 6px; border-bottom: 1px solid var(--asor-line); }
+@media (max-width: 912px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box { padding: 16px; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box__actions { width: 100%; flex-direction: column; }
+  html:not(#asor-pro):not(#asor-pro2) body .article-content p[style*="justify"] { text-align: left !important; }
+}
+@media (max-width: 912px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-btn { white-space: normal; text-align: center; line-height: 1.3; padding: 10px 16px; }
+}
+@media (min-width: 913px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-hero-cedim .asor-hero-logo { margin-top: 34px !important; }
+}
+
+/* =====================================================================
+   MENU DESKTOP – una sola riga, leggibile su ogni schermo
+   (portatili vecchi 1024-1366, Mac recenti 1440-1728, monitor 1920-2560)
+   ===================================================================== */
+@media (min-width: 992px) {
+  html:not(#asor-pro):not(#asor-pro2) body .t3-navbar,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu { width: 100% !important; float: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 {
+    display: flex !important; flex-wrap: nowrap !important; justify-content: center !important; align-items: center !important;
+    float: none !important; width: 100% !important; margin: 0 auto !important; gap: 0 clamp(2px, .6vw, 14px);
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li {
+    float: none !important; flex: 0 0 auto !important; width: auto !important; position: relative;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > span {
+    display: inline-flex !important; align-items: center !important; gap: 6px;
+    white-space: nowrap !important; width: auto !important; height: auto !important; min-height: 0 !important;
+    padding: 14px clamp(7px, .85vw, 16px) !important; line-height: 1.2 !important;
+    font-family: var(--asor-sans) !important; font-weight: 600 !important;
+    font-size: clamp(11.5px, .95vw, 14.5px) !important; letter-spacing: .06em !important; text-align: center !important;
+    border-bottom: 2px solid transparent !important; transition: color .2s ease, border-color .2s ease;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a .caret {
+    position: static !important; display: inline-block !important; margin: 0 !important;
+    border-top: 4px solid currentColor !important; border-left: 4px solid transparent !important; border-right: 4px solid transparent !important;
+    opacity: .75; transform: none !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:hover > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li.open > a { color: var(--asor-gold) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li.active > a { color: var(--asor-gold) !important; border-bottom-color: var(--asor-gold) !important; }
+
+  /* Sottomenu: pannello scuro leggibile su qualsiasi foto */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu {
+    background: rgba(17, 26, 36, .97) !important; border: 0 !important; border-top: 3px solid var(--asor-gold) !important;
+    border-radius: 0 0 var(--asor-radius) var(--asor-radius) !important; box-shadow: 0 18px 40px rgba(0, 0, 0, .35) !important;
+    padding: 8px 0 !important; min-width: 250px !important; width: auto !important; left: 50% !important; right: auto !important;
+    transform: translateX(-50%) !important; margin-top: 0 !important; text-align: left !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:last-child .mega-dropdown-menu { left: auto !important; right: 0 !important; transform: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-dropdown-inner,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-inner,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-dropdown-menu .row,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-col-nav { background: transparent !important; padding: 0 !important; margin: 0 !important; width: 100% !important; float: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-nav,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-nav > li { display: block !important; float: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; background: transparent !important; border: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-nav > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu li > a {
+    display: block !important; padding: 11px 22px !important; white-space: nowrap !important;
+    font-family: var(--asor-sans) !important; font-size: 14px !important; font-weight: 500 !important; line-height: 1.35 !important;
+    letter-spacing: .01em !important; text-transform: none !important; color: rgba(255, 255, 255, .88) !important;
+    background: transparent !important; border: 0 !important; text-shadow: none !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .mega-nav > li > a:hover,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu li > a:hover {
+    color: #fff !important; background: rgba(184, 134, 43, .22) !important;
+  }
+}
+/* Schermi piccoli da computer (1024 e portatili vecchi): voci un po' più compatte */
+@media (min-width: 992px) and (max-width: 1180px) {
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > span { letter-spacing: .03em !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-navbar .container,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-mainnav .container { width: 100% !important; max-width: 100% !important; padding-left: 10px !important; padding-right: 10px !important; }
+}
+@media (min-width: 992px) {
+  html:not(#asor-pro):not(#asor-pro2) body #t3-header > .container { width: 100% !important; max-width: 1440px !important; padding-left: 16px !important; padding-right: 16px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav.t3-mainnav { width: 100% !important; float: none !important; padding: 0 !important; margin: 0 auto !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > span {
+    font-size: clamp(11px, .88vw, 14.5px) !important; padding-left: clamp(6px, .75vw, 18px) !important; padding-right: clamp(6px, .75vw, 18px) !important;
+  }
+}
+
+
+/* Portatili vecchi / iPad orizzontale (992-1024px): qui il menu del sito era nascosto
+   e anche l'icona del menu, quindi non si poteva navigare. Ora l'icona c'è. */
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar { position: relative !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-topbar-row,
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .topbar-left,
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .customtopbar-max912px,
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-topbar-stack { position: static !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-hamburger-slot {
+    display: flex !important; position: absolute !important; right: 20px !important; top: 50% !important;
+    transform: translateY(-50%) !important; width: 46px !important; height: 46px !important; z-index: 50 !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-hamburger-slot .off-canvas-toggle {
+    display: inline-flex !important; position: static !important; width: 46px !important; height: 46px !important;
+    visibility: visible !important; opacity: 1 !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar { background: rgba(17, 26, 36, .94) !important; }
+}
+@media (min-width: 992px) {
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-navbar { justify-content: center !important; }
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-megamenu { flex: 1 1 100% !important; }
+}
+/* Pagine interne: intestazione più compatta (prima c'era una fascia vuota sopra il menu) */
+@media (min-width: 992px) {
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body #t3-header.t3-header { padding-top: 8px !important; padding-bottom: 8px !important; }
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-navbar,
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-megamenu { padding-top: 0 !important; }
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-megamenu > ul.level0 { margin-top: 0 !important; }
+}
+@media (min-width: 992px) {
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body #t3-mainbody.t3-mainbody { margin-top: 30px !important; }
+}
+@media (min-width: 992px) {
+  /* Scritta "A.SO.R." residua del vecchio tema: prima restava nascosta sotto l'intestazione */
+  html:not(.home):not(#asor-pro):not(#asor-pro2) body .t3-masthead .ja-masthead-title { visibility: hidden !important; }
+}
+
+/* =====================================================================
+   BARRA MENU FISSA (desktop, compare scorrendo la pagina)
+   Stesso stile del sito: blu notte, filo oro, Poppins maiuscolo.
+   ===================================================================== */
+.asor-pro-sticky { display: none; }
+@media (min-width: 1100px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky {
+    display: block; position: fixed; top: 0; left: 0; right: 0; z-index: 9980;
+    background: rgba(17, 26, 36, .97); border-bottom: 2px solid var(--asor-gold);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+    transform: translateY(-110%); transition: transform .28s ease; will-change: transform;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky.is-visible { transform: translateY(0); }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__inner {
+    max-width: 1760px; margin: 0 auto; height: 62px; padding: 0 16px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand {
+    display: none; align-items: center; gap: 10px; flex: 0 0 auto; text-decoration: none !important; color: #fff !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand img { width: 40px; height: 40px; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand span {
+    font-family: var(--asor-serif); font-size: 18px; line-height: 1.1; letter-spacing: .06em; display: flex; flex-direction: column;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand small {
+    font-family: var(--asor-sans); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--asor-gold);
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav {
+    flex: 1 1 auto; min-width: 0; padding: 0 !important; margin: 0 !important; background: none !important; display: block !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 {
+    display: flex !important; flex-wrap: nowrap !important; justify-content: center !important; align-items: center !important;
+    list-style: none !important; margin: 0 !important; padding: 0 !important; float: none !important; width: 100% !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li { float: none !important; position: relative; list-style: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li > span {
+    display: inline-flex !important; align-items: center; gap: 5px; white-space: nowrap !important;
+    padding: 21px clamp(5px, .6vw, 15px) !important; color: #fff !important; text-decoration: none !important;
+    font-family: var(--asor-sans) !important; font-weight: 600 !important; text-transform: uppercase !important;
+    font-size: clamp(11px, .82vw, 13.5px) !important; letter-spacing: .05em !important; line-height: 1 !important;
+    border-bottom: 2px solid transparent !important; background: none !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li:hover > a,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li.active > a { color: var(--asor-gold) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li.active > a { border-bottom-color: var(--asor-gold) !important; }
+  /* sottomenu della barra: si aprono al passaggio del mouse */
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav .dropdown-menu { display: none !important; top: 100% !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li:hover > .dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li:focus-within > .dropdown-menu { display: block !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__call {
+    flex: 0 0 auto; min-height: 42px !important; padding: 0 14px !important; font-size: 14px !important; box-shadow: none !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__num { display: none; }
+}
+@media (min-width: 1440px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__num { display: inline; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__call { padding: 0 20px !important; }
+}
+@media (min-width: 1100px) and (max-width: 1279px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li > span { letter-spacing: .02em !important; padding-left: 5px !important; padding-right: 5px !important; }
+}
+
+/* ---------- Compatibilità browser vecchi (Safari fino al 14, Mac del 2015-2019, iPad vecchi) ----------
+   Dove "gap" nei flexbox non è supportato, gli spazi vengono fatti con i margini. */
+@supports not (aspect-ratio: 1 / 1) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-ctas { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-ctas > * { margin: 6px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-hero-trust > li { margin: 3px 11px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn { margin: 0 4px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__ico,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-ico { margin-right: 7px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box > *,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-cta-box__actions > * { margin: 5px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a .caret { margin-left: 6px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__inner { gap: 0 !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__inner > * { margin: 0 6px !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand img { margin-right: 10px !important; }
+}
+
+/* iPad orizzontale / portatili 992-1024 px: si usa l'icona del menu, il menu completo non ci sta */
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-megamenu,
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-navbar { display: none !important; }
+}
+/* Tablet touch in orizzontale (fino a 1024 px): anche qui la barra Chiama / Richiamami */
+@media (min-width: 913px) and (max-width: 1024px) and (hover: none) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 9995; background: #fff;
+    border-top: 1px solid var(--asor-line); box-shadow: 0 -6px 20px rgba(0,0,0,.12);
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); gap: 8px;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn {
+    flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 7px; min-height: 50px;
+    border-radius: var(--asor-radius); text-decoration: none !important; font-family: var(--asor-sans);
+    font-size: 16px; font-weight: 600; color: var(--asor-navy) !important; background: var(--asor-paper); border: 1px solid var(--asor-line);
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn--call { background: var(--asor-gold); border-color: var(--asor-gold); color: #fff !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-actionbar__btn--wa { background: #25d366; border-color: #25d366; color: #fff !important; }
+  html:not(#asor-pro):not(#asor-pro2) body { padding-bottom: calc(68px + env(safe-area-inset-bottom)) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-wa-float { display: none; }
+}
+/* Barra superiore ordinata su iPad orizzontale / portatili 992-1024 px: numero, orari, menu */
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .topbar-right,
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .customtopbar-min913px,
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-topbar-email-inline { display: none !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-topbar-orari-text { font-size: 14px !important; white-space: nowrap; }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-topbar-meta { width: auto !important; }
+}
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-topbar-meta {
+    position: absolute !important; right: 84px !important; left: auto !important; top: 50% !important; transform: translateY(-50%) !important; margin: 0 !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-mobile-topbar-meta p { margin: 0 !important; }
+}
+
+@media (min-width: 1700px) {
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__brand { display: inline-flex; }
+}
+@media (min-width: 992px) and (max-width: 1024px) {
+  html:not(#asor-pro):not(#asor-pro2) body .ja-topbar .asor-topbar-orari-text { font-size: 13px !important; }
+}
+
+/* =====================================================================
+   MENU DESKTOP v2 – più compatto + sottomenu a riquadro sotto la freccia
+   ===================================================================== */
+@media (min-width: 1025px) {
+  /* voci più strette e raccolte al centro */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 { width: auto !important; max-width: 100% !important; margin: 0 auto !important; justify-content: center !important; }
+  html:not(#asor-pro):not(#asor-pro2) body #t3-mainnav .t3-megamenu { display: flex !important; justify-content: center !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > span,
+  html:not(#asor-pro):not(#asor-pro2) body .asor-pro-sticky__nav > ul.level0 > li > a {
+    padding-left: clamp(5px, .55vw, 12px) !important; padding-right: clamp(5px, .55vw, 12px) !important;
+    font-size: clamp(11px, .8vw, 13.5px) !important; letter-spacing: .045em !important;
+  }
+
+  /* sottomenu: riquadro che scende sotto la voce, con punta verso la freccia */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > .dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > .mega-dropdown-menu {
+    display: block !important; position: absolute !important; top: calc(100% + 10px) !important; bottom: auto !important;
+    left: 50% !important; right: auto !important; transform: translate(-50%, 8px) !important;
+    min-width: 230px !important; max-width: 320px !important; width: max-content !important; height: auto !important;
+    opacity: 0 !important; visibility: hidden !important; pointer-events: none !important;
+    transition: opacity .18s ease, transform .18s ease, visibility 0s linear .18s !important;
+    z-index: 9999 !important; overflow: visible !important; float: none !important;
+  }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:hover > .dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:focus-within > .dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li.open > .dropdown-menu {
+    opacity: 1 !important; visibility: visible !important; pointer-events: auto !important;
+    transform: translate(-50%, 0) !important; transition: opacity .18s ease, transform .18s ease, visibility 0s !important;
+  }
+  /* ponte invisibile: il mouse passa dalla voce al riquadro senza che si chiuda */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > .dropdown-menu::after {
+    content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; background: transparent;
+  }
+  /* punta del riquadro */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > .dropdown-menu::before {
+    content: ""; position: absolute; top: -9px; left: 50%; margin-left: -8px; width: 0; height: 0;
+    border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 8px solid var(--asor-gold);
+  }
+  /* ultima voce (Contattaci): riquadro allineato a destra per non uscire dallo schermo */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:last-child > .dropdown-menu { left: auto !important; right: 0 !important; transform: translate(0, 8px) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:last-child:hover > .dropdown-menu,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:last-child.open > .dropdown-menu { transform: translate(0, 0) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:last-child > .dropdown-menu::before { left: auto; right: 22px; margin-left: 0; }
+  /* voci del riquadro: righe separate da un filo sottile */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu .mega-nav > li + li > a,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu ul > li + li > a { border-top: 1px solid rgba(255, 255, 255, .07) !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu .dropdown-menu li > a { padding: 12px 20px !important; }
+  /* la freccia ruota quando il riquadro è aperto */
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li > a .caret { transition: transform .18s ease !important; }
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li:hover > a .caret,
+  html:not(#asor-pro):not(#asor-pro2) body .t3-megamenu > ul.level0 > li.open > a .caret { transform: rotate(180deg) !important; }
+}

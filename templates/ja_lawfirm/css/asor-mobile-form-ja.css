@@ -1,0 +1,135 @@
+/**
+ * Home mobile (≤991px): modulo #ja-form "Raccontaci il tuo caso"
+ * — pannello centrato a tutta larghezza (non colonna stretta a destra)
+ */
+@media (max-width: 991px) {
+  html.itemid-101.home #ja-form,
+  body.asor-home #ja-form,
+  body.asor-home.itemid-101 #ja-form {
+    float: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 28px 12px 36px !important;
+    overflow: visible !important;
+    background-color: #243b55 !important;
+    background-image: url("/asor-avvocato-martinelli/images/scontro-automobilistico-fascia-contatti-home-ASOR-03.jpg") !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center center !important;
+  }
+
+  html.itemid-101.home #ja-form .container,
+  body.asor-home #ja-form .container,
+  body.asor-home.itemid-101 #ja-form .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  html.itemid-101.home #ja-form .col-md-5.ja-contact-form,
+  html.itemid-101.home #ja-form .ja-contact-form,
+  body.asor-home #ja-form .col-md-5.ja-contact-form,
+  body.asor-home #ja-form .ja-contact-form:not(.asor-home-form-panel),
+  body.asor-home.itemid-101 #ja-form .col-md-5.ja-contact-form {
+    float: none !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    margin-top: 0 !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+    padding: 26px 18px 30px !important;
+    box-sizing: border-box !important;
+    background-color: #ffffff !important;
+    position: relative !important;
+  }
+
+  html.itemid-101.home #ja-form .ja-contact-form::before,
+  body.asor-home #ja-form .ja-contact-form::before {
+    display: block !important;
+    content: "" !important;
+    pointer-events: none !important;
+  }
+
+  html.itemid-101.home #ja-form .form-info p a.asor-form-phone-link,
+  body.asor-home #ja-form .form-info p a.asor-form-phone-link,
+  html.itemid-101.home #ja-form .form-info p a,
+  body.asor-home #ja-form .form-info p a {
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    z-index: 3 !important;
+    position: relative !important;
+  }
+
+  html.itemid-101.home #ja-form .form-info,
+  body.asor-home #ja-form .form-info {
+    margin-top: 0 !important;
+    text-align: center !important;
+  }
+
+  html.itemid-101.home #ja-form .block-title,
+  body.asor-home #ja-form .block-title {
+    font-size: clamp(26px, 6.5vw, 32px) !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  html.itemid-101.home #ja-form .form-info p,
+  body.asor-home #ja-form .form-info p {
+    text-align: center !important;
+  }
+
+  html.itemid-101.home #ja-form #ja_quicks_contact,
+  body.asor-home #ja-form #ja_quicks_contact {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  html.itemid-101.home #ja-form ul.form-list,
+  body.asor-home #ja-form ul.form-list {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  html.itemid-101.home #ja-form ul.form-list li input,
+  html.itemid-101.home #ja-form ul.form-list li textarea,
+  body.asor-home #ja-form ul.form-list li input,
+  body.asor-home #ja-form ul.form-list li textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  html.itemid-101.home #ja-form ul.form-list li label,
+  body.asor-home #ja-form ul.form-list li label {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+  }
+
+  html.itemid-101.home #ja-form ul.form-list li .text-center,
+  body.asor-home #ja-form ul.form-list li .text-center {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 575px) {
+  html.itemid-101.home #ja-form,
+  body.asor-home #ja-form {
+    padding: 24px 8px 32px !important;
+  }
+
+  html.itemid-101.home #ja-form .col-md-5.ja-contact-form,
+  body.asor-home #ja-form .col-md-5.ja-contact-form {
+    max-width: 100% !important;
+    padding: 22px 14px 28px !important;
+  }
+}

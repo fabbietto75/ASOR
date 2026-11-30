@@ -1,0 +1,186 @@
+/**
+ * ASOR — fix layout home + foto su tablet (768–1199px).
+ * Risolve colonna stretta ~25% e carousel 4 card schiacciato (legacy height:120px).
+ */
+
+/* --- Tablet: home a larghezza piena --- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  html.itemid-101 .t3-wrapper,
+  html.itemid-101 section.wrap.t3-sections,
+  html.itemid-101 .section-inner,
+  body.asor-home .t3-wrapper,
+  body.asor-home section.wrap.t3-sections,
+  body.asor-home .section-inner,
+  html.itemid-101 .acm-features .container,
+  body.asor-home .acm-features .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    clear: both !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Annulla legacy desktop: height:120px + margin-top:-310px su #acm-features-129 */
+  html.itemid-101 #acm-features-129,
+  html.itemid-101 body.asor-home #acm-features-129,
+  body.itemid-101 #acm-features-129,
+  body.asor-home #acm-features-129 {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding-top: 0 !important;
+    padding-bottom: 24px !important;
+    overflow: visible !important;
+  }
+
+  html.itemid-101 #acm-features-129 .container,
+  body.asor-home #acm-features-129 .container {
+    margin-top: -120px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  html.itemid-101 #acm-features-129 .relative,
+  html.itemid-101 #acm-features-129 .swiper-container,
+  body.asor-home #acm-features-129 .swiper-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 260px !important;
+    overflow: hidden !important;
+  }
+
+  html.itemid-101 #acm-features-129 .swiper-slide.col,
+  body.asor-home #acm-features-129 .swiper-slide.col {
+    float: none !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  html.itemid-101 #acm-features-129 .swiper-slide > a,
+  body.asor-home #acm-features-129 .swiper-slide > a {
+    width: 100% !important;
+    max-width: 260px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  html.itemid-101 #acm-features-129.acm-features.style-1 .features-image,
+  body.asor-home #acm-features-129.acm-features.style-1 .features-image {
+    width: auto !important;
+    max-width: 70% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  /* "Perché affidarsi a noi?" — 3 card in colonna su tablet */
+  html.itemid-101 #acm-features-95 .row.equal-height.equal-height-child,
+  body.asor-home #acm-features-95 .row.equal-height.equal-height-child {
+    display: block !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  html.itemid-101 #acm-features-95 .row.equal-height > .features-item,
+  body.asor-home #acm-features-95 .features-item.col {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    margin-bottom: 16px !important;
+  }
+
+  /* "Ultime novità" — testo + foto impilati (no flex stretto) */
+  html.itemid-101 #acm-features-94 #features-0.features-item-wrap.tab-pane.active,
+  html.itemid-101 #acm-features-94 #features-0.tab-pane.active,
+  body.asor-home #acm-features-94 #features-0.tab-pane.active {
+    display: block !important;
+    width: 100% !important;
+    min-height: 0 !important;
+  }
+
+  html.itemid-101 #acm-features-94 #features-0 .features-item.col-md-6,
+  html.itemid-101 #acm-features-94 #features-0 .col-md-6.features-image.hidden-sm.hidden-xs,
+  body.asor-home #acm-features-94 #features-0 .features-item.col-md-6 {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+    float: none !important;
+  }
+
+  html.itemid-101 #acm-features-94 #features-0 .col-md-6.features-image.hidden-sm.hidden-xs img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 240px !important;
+    max-height: 420px !important;
+    object-fit: cover !important;
+    margin: 0 !important;
+  }
+
+  html.itemid-101 #acm-features-94 .features-image.visible-sm.visible-xs img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0 auto 16px !important;
+  }
+}
+
+/* --- Tablet: articoli e sottopagine — foto a tutta larghezza --- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  #t3-mainbody.container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  #t3-content,
+  .t3-sidebar,
+  .t3-sidebar-right {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+  }
+
+  #t3-content img,
+  .item-page img,
+  .item-page .item-image img,
+  .article-image img,
+  .blog .item-image img,
+  .pull-center {
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    float: none !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .item-page .pull-left,
+  .item-page .pull-right {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 16px !important;
+  }
+}
+
+/* Portrait stretto: overlap carousel/hero più contenuto */
+@media (min-width: 768px) and (max-width: 991px) {
+  html.itemid-101 #acm-features-129 .container,
+  body.asor-home #acm-features-129 .container {
+    margin-top: -80px !important;
+  }
+}

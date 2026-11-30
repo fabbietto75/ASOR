@@ -1,0 +1,19 @@
+/**
+ * ASOR — mobile hero logo: spaziatura sotto topbar (valori finali in asor-mobile-overrides-final.css)
+ */
+@media (max-width: 991px) {
+  html.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before,
+  body.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before,
+  body.asor-home #acm-slideshow-89 .slider-content-inner.container::before {
+    transform: none !important;
+    margin-top: 0 !important;
+    margin-bottom: 8px !important;
+  }
+
+  html.itemid-101 #acm-slideshow-89 .slider-content-inner,
+  body.itemid-101 #acm-slideshow-89 .slider-content-inner,
+  body.asor-home #acm-slideshow-89 .slider-content-inner {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+}

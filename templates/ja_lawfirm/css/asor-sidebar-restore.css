@@ -1,0 +1,59 @@
+/**
+ * Sidebar destra — banner chiamsub + articoli (allineato a Joomla)
+ * Sovrascrive custom.css che nascondeva .chiamsub
+ */
+html body .t3-sidebar .chiamsub {
+  display: block !important;
+  visibility: visible !important;
+}
+
+html body .t3-sidebar .asor-sidebar-numero {
+  margin: 12px auto 8px !important;
+  padding: 0 !important;
+}
+
+html body .t3-sidebar .asor-sidebar-numero .asor-numero-blu-forma--compact .asor-numero-blu-img {
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  max-height: 120px !important;
+  display: block !important;
+  margin: 0 auto !important;
+}
+
+html body .t3-sidebar .t3-module .latestnews,
+html body .t3-sidebar .t3-module .mostread {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+html body .t3-sidebar .t3-module .latestnews li,
+html body .t3-sidebar .t3-module .mostread li {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  clear: both !important;
+}
+
+html body .t3-sidebar .t3-module .latestnews img,
+html body .t3-sidebar .t3-module .mostread img {
+  width: 72px !important;
+  height: 72px !important;
+  min-width: 72px !important;
+  object-fit: cover !important;
+  flex-shrink: 0 !important;
+}
+
+html body .t3-sidebar .t3-module .module-title {
+  font-size: 18px !important;
+  margin: 18px 0 12px !important;
+  color: #334d5c !important;
+}
+
+/* Pagine intro 4 sezioni: banner in sidebar, niente CTA duplicato in fondo */
+body.asor-intro-quattro-sezioni nav.wrap.t3-navhelper {
+  display: none !important;
+}
