@@ -3,12 +3,12 @@ if (!function_exists('asor_email_link_attrs')) {
     require_once __DIR__ . '/asor-email-link.php';
 }
 $asor_request_uri = $_SERVER['REQUEST_URI'] ?? '';
-$asor_home_url = '/index.php';
+$asor_home_url = '/';
 if (
   strpos($asor_request_uri, '/ASOR%20HTML/site') !== false ||
   strpos($asor_request_uri, '/ASOR HTML/site') !== false
 ) {
-  $asor_home_url = '/ASOR%20HTML/site/index.php';
+  $asor_home_url = '/ASOR%20HTML/site/';
 }
 $asor_is_home = !empty($asor_is_home);
 ?>
@@ -103,10 +103,10 @@ $asor_is_home = !empty($asor_is_home);
 
   <div class="t3-off-canvas-body">
     <div class="t3-module module " id="Mod120"><div class="module-inner"><div class="module-ct"><ul class="nav nav-pills nav-stacked menu">
-<li class="item-101 default current active"><a href="<?php echo $asor_home_url; ?>" class="" title="Avvocato Roma – Avv. Martinelli">Home</a></li><li class="item-139"><a href="/avvocato-roma/" class="" title="Avvocato Roma">Avvocato Roma</a></li><li class="item-140"><a href="/avvocato-domenico-martinelli/" class="" title="Avvocato Domenico Martinelli">Avv. Martinelli</a></li><li class="item-141 deeper dropdown parent"><a href="/funzionamento.php" class=" dropdown-toggle" data-toggle="dropdown">Come funziona<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-173"><a href="/funzionamento.php" class="">Primo contatto</a></li><li class="item-151"><a href="/funzionamento/codice-etico.php" class="">Codice etico</a></li></ul></li><li class="item-120 deeper dropdown parent"><span class="nav-header ">Lo Studio</span>
-<ul class="dropdown-menu"><li class="item-193"><a href="/lo-studio/avvocati.php" class="">Avvocati</a></li><li class="item-153"><a href="/lo-studio/sedi-operative.php" class="">Sede a Roma</a></li><li class="item-140b"><a href="/chi-siamo.php" class="">Chi siamo</a></li></ul></li><li class="item-184 deeper dropdown parent"><span class="nav-header ">Aree legali</span>
+<li class="item-101 default current active"><a href="<?php echo $asor_home_url; ?>" class="" title="Avvocato Roma – Avv. Martinelli">Home</a></li><li class="item-139"><a href="/avvocato-roma/" class="" title="Avvocato Roma">Avvocato Roma</a></li><li class="item-140"><a href="/avvocato-domenico-martinelli/" class="" title="Avvocato Domenico Martinelli">Avv. Martinelli</a></li><li class="item-141 deeper dropdown parent"><a href="/funzionamento.html" class=" dropdown-toggle" data-toggle="dropdown">Come funziona<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-173"><a href="/funzionamento.html" class="">Primo contatto</a></li><li class="item-151"><a href="/funzionamento/codice-etico.html" class="">Codice etico</a></li></ul></li><li class="item-120 deeper dropdown parent"><span class="nav-header ">Lo Studio</span>
+<ul class="dropdown-menu"><li class="item-193"><a href="/lo-studio/avvocati.html" class="">Avvocati</a></li><li class="item-153"><a href="/lo-studio/sedi-operative.html" class="">Sede a Roma</a></li><li class="item-140b"><a href="/chi-siamo.html" class="">Chi siamo</a></li></ul></li><li class="item-184 deeper dropdown parent"><span class="nav-header ">Aree legali</span>
 <ul class="dropdown-menu"><li class="item-181"><a href="/avvocato-diritto-civile-roma/" class="">Diritto civile</a></li><li class="item-182"><a href="/avvocato-del-lavoro-roma/" class="">Diritto del lavoro</a></li><li class="item-191"><a href="/avvocato-diritto-famiglia-roma/" class="">Diritto di famiglia</a></li><li class="item-192"><a href="/avvocato-sovraindebitamento-roma/" class="">Sovraindebitamento</a></li><li class="item-195"><a href="/avvocato-incidenti-stradali-roma/" class="">Incidenti stradali</a></li><li class="item-196"><a href="/avvocato-malasanita-roma/" class="">Malasanità</a></li><li class="item-901"><a href="/avvocato-cittadinanza-roma/" class="">Cittadinanza</a></li><li class="item-902"><a href="/avvocato-immigrazione-roma/" class="">Immigrazione</a></li><li class="item-197"><a href="/avvocato-recupero-crediti-roma/" class="">Recupero crediti</a></li></ul></li><li class="item-116 deeper dropdown parent"><span class="nav-header ">Approfondimenti</span>
-<ul class="dropdown-menu"><li class="item-181b"><a href="/articoli/diritto-civile.php" class="">Articoli diritto civile</a></li><li class="item-182b"><a href="/articoli/lavoro.php" class="">Articoli diritto del lavoro</a></li><li class="item-191b"><a href="/articoli/diritto-di-famiglia.php" class="">Articoli diritto di famiglia</a></li><li class="item-192b"><a href="/articoli/sovraindebitamento.php" class="">Articoli sovraindebitamento</a></li><li class="item-195b"><a href="/articoli/infortunistica-stradale.php" class="">Infortunistica stradale</a></li></ul></li><li class="item-142"><a href="/domande-frequenti-f-a-q.php" class="">F.A.Q.</a></li><li class="item-121 deeper dropdown parent"><a href="/contattaci.php" class=" dropdown-toggle" title="Contatti – Avvocato Martinelli" data-toggle="dropdown">Contattaci<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-160"><a href="/contattaci.php" class="" title="Contatti – Avvocato Martinelli">Chiama o richiedi richiamata</a></li><li class="item-162"><a href="/contattaci/privacy-cookies.php" class="">Privacy &amp; Cookies</a></li></ul></li></ul>
+<ul class="dropdown-menu"><li class="item-181b"><a href="/articoli/diritto-civile.html" class="">Articoli diritto civile</a></li><li class="item-182b"><a href="/articoli/lavoro.html" class="">Articoli diritto del lavoro</a></li><li class="item-191b"><a href="/articoli/diritto-di-famiglia.html" class="">Articoli diritto di famiglia</a></li><li class="item-192b"><a href="/articoli/sovraindebitamento.html" class="">Articoli sovraindebitamento</a></li><li class="item-195b"><a href="/articoli/infortunistica-stradale.html" class="">Infortunistica stradale</a></li></ul></li><li class="item-142"><a href="/domande-frequenti-f-a-q.html" class="">F.A.Q.</a></li><li class="item-121 deeper dropdown parent"><a href="/contattaci.html" class=" dropdown-toggle" title="Contatti – Avvocato Martinelli" data-toggle="dropdown">Contattaci<em class="caret"></em></a><ul class="dropdown-menu"><li class="item-160"><a href="/contattaci.html" class="" title="Contatti – Avvocato Martinelli">Chiama o richiedi richiamata</a></li><li class="item-162"><a href="/contattaci/privacy-cookies.html" class="">Privacy &amp; Cookies</a></li></ul></li></ul>
 </div></div></div>
   </div>
 
@@ -134,18 +134,18 @@ $asor_is_home = !empty($asor_is_home);
 
 </li>
 <li itemprop='name' class="dropdown mega" data-id="141" data-level="1">
-<a itemprop='url' class=" dropdown-toggle"  href="/funzionamento.php"   data-target="#" data-toggle="dropdown">Come funziona <em class="caret"></em></a>
+<a itemprop='url' class=" dropdown-toggle"  href="/funzionamento.html"   data-target="#" data-toggle="dropdown">Come funziona <em class="caret"></em></a>
 
 <div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
 <div class="row">
 <div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
 <ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
 <li itemprop='name'  data-id="173" data-level="2">
-<a itemprop='url' class=""  href="/funzionamento.php"   data-target="#">Primo contatto</a>
+<a itemprop='url' class=""  href="/funzionamento.html"   data-target="#">Primo contatto</a>
 
 </li>
 <li itemprop='name'  data-id="151" data-level="2">
-<a itemprop='url' class=""  href="/funzionamento/codice-etico.php"   data-target="#">Codice etico </a>
+<a itemprop='url' class=""  href="/funzionamento/codice-etico.html"   data-target="#">Codice etico </a>
 
 </li>
 </ul>
@@ -161,15 +161,15 @@ $asor_is_home = !empty($asor_is_home);
 <div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
 <ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
 <li itemprop='name'  data-id="193" data-level="2">
-<a itemprop='url' class=""  href="/lo-studio/avvocati.php"   data-target="#">Avvocati </a>
+<a itemprop='url' class=""  href="/lo-studio/avvocati.html"   data-target="#">Avvocati </a>
 
 </li>
 <li itemprop='name'  data-id="153" data-level="2">
-<a itemprop='url' class=""  href="/lo-studio/sedi-operative.php"   data-target="#">Sede a Roma </a>
+<a itemprop='url' class=""  href="/lo-studio/sedi-operative.html"   data-target="#">Sede a Roma </a>
 
 </li>
 <li itemprop='name'  data-id="140b" data-level="2">
-<a itemprop='url' class=""  href="/chi-siamo.php"   data-target="#">Chi siamo </a>
+<a itemprop='url' class=""  href="/chi-siamo.html"   data-target="#">Chi siamo </a>
 
 </li>
 </ul>
@@ -233,23 +233,23 @@ $asor_is_home = !empty($asor_is_home);
 <div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
 <ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
 <li itemprop='name'  data-id="145" data-level="2">
-<a itemprop='url' class=""  href="/articoli/diritto-civile.php"   data-target="#">Articoli diritto civile </a>
+<a itemprop='url' class=""  href="/articoli/diritto-civile.html"   data-target="#">Articoli diritto civile </a>
 
 </li>
 <li itemprop='name'  data-id="144" data-level="2">
-<a itemprop='url' class=""  href="/articoli/lavoro.php"   data-target="#">Articoli diritto del lavoro </a>
+<a itemprop='url' class=""  href="/articoli/lavoro.html"   data-target="#">Articoli diritto del lavoro </a>
 
 </li>
 <li itemprop='name'  data-id="143" data-level="2">
-<a itemprop='url' class=""  href="/articoli/diritto-di-famiglia.php"   data-target="#">Articoli diritto di famiglia </a>
+<a itemprop='url' class=""  href="/articoli/diritto-di-famiglia.html"   data-target="#">Articoli diritto di famiglia </a>
 
 </li>
 <li itemprop='name'  data-id="146" data-level="2">
-<a itemprop='url' class=""  href="/articoli/sovraindebitamento.php"   data-target="#">Articoli sovraindebitamento </a>
+<a itemprop='url' class=""  href="/articoli/sovraindebitamento.html"   data-target="#">Articoli sovraindebitamento </a>
 
 </li>
 <li itemprop='name'  data-id="147" data-level="2">
-<a itemprop='url' class=""  href="/articoli/infortunistica-stradale.php"   data-target="#">Infortunistica stradale </a>
+<a itemprop='url' class=""  href="/articoli/infortunistica-stradale.html"   data-target="#">Infortunistica stradale </a>
 
 </li>
 </ul>
@@ -258,22 +258,22 @@ $asor_is_home = !empty($asor_is_home);
 </div></div>
 </li>
 <li itemprop='name'  data-id="142" data-level="1">
-<a itemprop='url' class=""  href="/domande-frequenti-f-a-q.php"   data-target="#">F.A.Q. </a>
+<a itemprop='url' class=""  href="/domande-frequenti-f-a-q.html"   data-target="#">F.A.Q. </a>
 
 </li>
 <li itemprop='name' class="dropdown mega" data-id="121" data-level="1">
-<a itemprop='url' class=" dropdown-toggle"  href="/contattaci.php"  title="Contatti – Avvocato Martinelli"   data-target="#" data-toggle="dropdown">Contattaci <em class="caret"></em></a>
+<a itemprop='url' class=" dropdown-toggle"  href="/contattaci.html"  title="Contatti – Avvocato Martinelli"   data-target="#" data-toggle="dropdown">Contattaci <em class="caret"></em></a>
 
 <div class="nav-child dropdown-menu mega-dropdown-menu"  ><div class="mega-dropdown-inner">
 <div class="row">
 <div class="col-xs-12 mega-col-nav" data-width="12"><div class="mega-inner">
 <ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="mega-nav level1">
 <li itemprop='name'  data-id="160" data-level="2">
-<a itemprop='url' class=""  href="/contattaci.php"  title="Contatti – Avvocato Martinelli"   data-target="#">Chiama o richiedi richiamata</a>
+<a itemprop='url' class=""  href="/contattaci.html"  title="Contatti – Avvocato Martinelli"   data-target="#">Chiama o richiedi richiamata</a>
 
 </li>
 <li itemprop='name'  data-id="162" data-level="2">
-<a itemprop='url' class=""  href="/contattaci/privacy-cookies.php"   data-target="#">Privacy &amp; Cookies </a>
+<a itemprop='url' class=""  href="/contattaci/privacy-cookies.html"   data-target="#">Privacy &amp; Cookies </a>
 
 </li>
 </ul>

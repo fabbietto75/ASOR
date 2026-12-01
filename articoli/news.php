@@ -54,7 +54,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/introduzione-diritto-della-famiglia.php"><img
+      <a href="/articoli/introduzione-diritto-della-famiglia.html"><img
         src="/images/4-immagini-principali-home/adozioni-internazionali-e-nazionalitempi-e-requisiti---4-img-cima-home.jpg" alt="Introduzione al Diritto di Famiglia" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -67,7 +67,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/introduzione-diritto-della-famiglia.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/introduzione-diritto-della-famiglia.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -78,7 +78,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url" title="Diritto di Famiglia">
+					<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url" title="Diritto di Famiglia">
 				Diritto di Famiglia</a>
 			</h2>
 
@@ -93,7 +93,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/introduzione-diritto-della-famiglia.php">
+					<a href="/articoli/introduzione-diritto-della-famiglia.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -115,7 +115,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.php"><img
+      <a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.html"><img
         src="/images/news/Sicurezza-stradale-in-moto-il-colpevole-non-e-solo-la-velocita.jpg" alt="Sicurezza stradale - Incidenti in moto: la velocità" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -128,7 +128,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -139,7 +139,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.php" itemprop="url" title="Sicurezza stradale - Incidenti in moto: la velocità non è l'unica colpevole">
+					<a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.html" itemprop="url" title="Sicurezza stradale - Incidenti in moto: la velocità non è l'unica colpevole">
 				Sicurezza stradale - Incidenti in moto: la velocità non è l'unica colpevole</a>
 			</h2>
 
@@ -155,7 +155,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.php">
+					<a href="/articoli/news/44-sicurezza-stradale-incidenti-in-moto-la-velocita-non-e-l-unica-colpevole.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -179,7 +179,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/introduzione-diritto-del-lavoro.php"><img
+      <a href="/articoli/introduzione-diritto-del-lavoro.html"><img
         src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="Introduzione al Diritto del Lavoro" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -192,7 +192,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/introduzione-diritto-del-lavoro.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/introduzione-diritto-del-lavoro.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -203,7 +203,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url" title="Diritto del Lavoro">
+					<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url" title="Diritto del Lavoro">
 				Diritto del Lavoro</a>
 			</h2>
 
@@ -218,7 +218,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/introduzione-diritto-del-lavoro.php">
+					<a href="/articoli/introduzione-diritto-del-lavoro.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -240,7 +240,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.php"><img
+      <a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.html"><img
         src="/images/news/morti-motocicletta-in-crescita-attesi-benefici-da-nuovi-guardrail.jpg" alt="Moto: morti in crescita, attesi benefici da nuovi guardrail" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -253,7 +253,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -264,7 +264,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.php" itemprop="url" title="Moto: morti in crescita, attesi benefici da nuovi guardrail">
+					<a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.html" itemprop="url" title="Moto: morti in crescita, attesi benefici da nuovi guardrail">
 				Moto: morti in crescita, attesi benefici da nuovi guardrail</a>
 			</h2>
 
@@ -281,7 +281,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.php">
+					<a href="/articoli/news/41-moto-morti-in-crescita-attesi-benefici-da-nuovi-guardrail.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -305,7 +305,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/introduzione-diritto-civile.php"><img
+      <a href="/articoli/introduzione-diritto-civile.html"><img
         src="/images/4-immagini-principali-home/diritto-civile---4img-cima-home.jpg" alt="Introduzione al Diritto Civile" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -318,7 +318,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/introduzione-diritto-civile.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/introduzione-diritto-civile.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -329,7 +329,7 @@ $page_keywords = 'notizie legali, attualità giuridica, sicurezza stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/introduzione-diritto-civile.php" itemprop="url" title="Diritto Civile">
+					<a href="/articoli/introduzione-diritto-civile.html" itemprop="url" title="Diritto Civile">
 				Diritto Civile</a>
 			</h2>
 
@@ -345,7 +345,7 @@ Questo è sicuramente l'ambito del diritto a più stretto contatto con la vita q
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/introduzione-diritto-civile.php">
+					<a href="/articoli/introduzione-diritto-civile.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -367,7 +367,7 @@ Questo è sicuramente l'ambito del diritto a più stretto contatto con la vita q
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.php"><img
+      <a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.html"><img
         src="/images/news/Helsinki-come-Oslo-zero-pedoni-e_zero-ciclisti-morti-nel-2019.jpg" alt="Helsinki come Oslo: zero pedoni e zero ciclisti morti nel 2019" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -380,7 +380,7 @@ Questo è sicuramente l'ambito del diritto a più stretto contatto con la vita q
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -391,7 +391,7 @@ Questo è sicuramente l'ambito del diritto a più stretto contatto con la vita q
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.php" itemprop="url" title="Helsinki come Oslo: zero pedoni e zero ciclisti morti nel 2019">
+					<a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.html" itemprop="url" title="Helsinki come Oslo: zero pedoni e zero ciclisti morti nel 2019">
 				Helsinki come Oslo: zero pedoni e zero ciclisti morti nel 2019</a>
 			</h2>
 
@@ -410,7 +410,7 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.php">
+					<a href="/articoli/news/40-helsinki-come-oslo-zero-pedoni-e-zero-ciclisti-morti-nel-2019.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -433,11 +433,11 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 	<h3>Altri articoli...</h3>
 	<ol class="nav">
 					<li>
-				<a href="/articoli/news/35-educazione-dei-giovani-alla-sicurezza-stradale.php">
+				<a href="/articoli/news/35-educazione-dei-giovani-alla-sicurezza-stradale.html">
 					Educazione dei giovani alla sicurezza stradale</a>
 			</li>
 					<li>
-				<a href="/articoli/news/31-muore-dopo-l-intervento-chiesti-900-mila-euro-di-risarcimento-al-medico.php">
+				<a href="/articoli/news/31-muore-dopo-l-intervento-chiesti-900-mila-euro-di-risarcimento-al-medico.html">
 					Muore dopo l’intervento, chiesti 900 mila euro di risarcimento al medico</a>
 			</li>
 			</ol>
@@ -447,7 +447,7 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 	
 		<div class="pagination-wrap">
 				<div class="counter"> Pagina 1 di 2</div>
-				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/news.php?start=6">2</a></li><li><a title="Avanti" href="/articoli/news.php?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/news.php?start=6">Fine</a></li></ul> </div>
+				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/news.html?start=6">2</a></li><li><a title="Avanti" href="/articoli/news.html?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/news.html?start=6">Fine</a></li></ul> </div>
 	</div>
 
 		</div>
@@ -461,7 +461,7 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -470,14 +470,14 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 </div></div></div><div class="t3-module module " id="Mod108"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/adozioni-internazionali-e-nazionalitempi-e-requisiti---4-img-cima-home.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url">
 			<span itemprop="name">
 				Diritto di Famiglia			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url">
 			<span itemprop="name">
 				Diritto del Lavoro			</span>
 		</a>
@@ -486,28 +486,28 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
 </div></div></div><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -547,7 +547,7 @@ Helsinki, la Capitale della Finlandia insegue i cugini della Norvegia, in partic
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

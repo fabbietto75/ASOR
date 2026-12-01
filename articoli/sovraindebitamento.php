@@ -48,7 +48,7 @@ $page_keywords = 'sovraindebitamento, debiti familiari, esdebitazione, piano del
 		</p>
 		<p style="text-align: justify;">
 			<strong>Guida prioritaria:</strong>
-			<a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php">Come funziona il sovraindebitamento per un privato a Roma</a> &middot;
+			<a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html">Come funziona il sovraindebitamento per un privato a Roma</a> &middot;
 			<a href="/avvocato-sovraindebitamento-roma/">Avvocato sovraindebitamento Roma</a>
 		</p>
 	</section>
@@ -68,7 +68,7 @@ $page_keywords = 'sovraindebitamento, debiti familiari, esdebitazione, piano del
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php"><img
+      <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html"><img
         src="/images/blog/guida-al-sovraindebitamento--mini.png" alt="Guida al sovraindebitamento" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -81,7 +81,7 @@ $page_keywords = 'sovraindebitamento, debiti familiari, esdebitazione, piano del
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -92,7 +92,7 @@ $page_keywords = 'sovraindebitamento, debiti familiari, esdebitazione, piano del
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php" itemprop="url" title="Guida al sovraindebitamento">
+					<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html" itemprop="url" title="Guida al sovraindebitamento">
 				Guida al sovraindebitamento</a>
 			</h2>
 
@@ -111,7 +111,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php">
+					<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -133,7 +133,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.php"><img
+      <a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.html"><img
         src="/images/blog/Sovraindebitamento-familiare-ed-esecuzioni-forzate.jpg" alt="Sovraindebitamento familiare ed esecuzioni forzate" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -146,7 +146,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -157,7 +157,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.php" itemprop="url" title="Sovraindebitamento familiare ed esecuzioni forzate">
+					<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.html" itemprop="url" title="Sovraindebitamento familiare ed esecuzioni forzate">
 				Sovraindebitamento familiare ed esecuzioni forzate</a>
 			</h2>
 
@@ -173,7 +173,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.php">
+					<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -197,7 +197,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php"><img
+      <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html"><img
         src="/images/blog/Come-ottenere_lesdebitazione.jpg" alt="Come ottenere l’esdebitazione" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -210,7 +210,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -221,7 +221,7 @@ Il sovraindebitamento può derivare, per esempio, da diversi acquisti rateizzati
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php" itemprop="url" title="Come ottenere l’esdebitazione ">
+					<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html" itemprop="url" title="Come ottenere l’esdebitazione ">
 				Come ottenere l’esdebitazione </a>
 			</h2>
 
@@ -237,7 +237,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php">
+					<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -259,7 +259,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.php"><img
+      <a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.html"><img
         src="/images/blog/Le-famiglie-possono-liberarsi-dei-debiti.png" alt="Le famiglie possono liberarsi dei debiti grazie alla procedura di sovraindebitamento" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -272,7 +272,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -283,7 +283,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.php" itemprop="url" title="Le famiglie possono liberarsi dei debiti grazie alla procedura di sovraindebitamento">
+					<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.html" itemprop="url" title="Le famiglie possono liberarsi dei debiti grazie alla procedura di sovraindebitamento">
 				Le famiglie possono liberarsi dei debiti grazie alla procedura di sovraindebitamento</a>
 			</h2>
 
@@ -299,7 +299,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.php">
+					<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -323,7 +323,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.php"><img
+      <a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.html"><img
         src="/images/blog/Piano-del-consumatore-guida-alla-rinegoziazione-del-debito.jpg" alt="Piano del consumatore: guida alla rinegoziazione del debito" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -336,7 +336,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -347,7 +347,7 @@ Stai cercando informazioni sulla possibilità di ottenere l‘esdebitazione? Vu
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.php" itemprop="url" title="Piano del consumatore: guida alla rinegoziazione del debito">
+					<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.html" itemprop="url" title="Piano del consumatore: guida alla rinegoziazione del debito">
 				Piano del consumatore: guida alla rinegoziazione del debito</a>
 			</h2>
 
@@ -363,7 +363,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.php">
+					<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -385,7 +385,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.php"><img
+      <a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.html"><img
         src="/images/blog/sovraindebitamento-familiare.jpg" alt="Il sovraindebitamento familiare" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -398,7 +398,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -409,7 +409,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.php" itemprop="url" title="Il sovraindebitamento familiare">
+					<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.html" itemprop="url" title="Il sovraindebitamento familiare">
 				Il sovraindebitamento familiare</a>
 			</h2>
 
@@ -424,7 +424,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.php">
+					<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -444,7 +444,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 	
 		<div class="pagination-wrap">
 				<div class="counter"> Pagina 1 di 2</div>
-				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/sovraindebitamento.php?start=6">2</a></li><li><a title="Avanti" href="/articoli/sovraindebitamento.php?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/sovraindebitamento.php?start=6">Fine</a></li></ul> </div>
+				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/sovraindebitamento.html?start=6">2</a></li><li><a title="Avanti" href="/articoli/sovraindebitamento.html?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/sovraindebitamento.html?start=6">Fine</a></li></ul> </div>
 	</div>
 
 		</div>
@@ -458,7 +458,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -467,49 +467,49 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
 </div></div></div><div class="t3-module module " id="Mod142"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli Sovraindebitamento</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/blog/guida-al-sovraindebitamento--mini.png" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Guida al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/Come-ottenere_lesdebitazione.jpg" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html" itemprop="url">
 			<span itemprop="name">
 				Come ottenere l’esdebitazione 			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/Piano-del-consumatore-guida-alla-rinegoziazione-del-debito.jpg" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/87-piano-del-consumatore-guida-alla-rinegoziazione-del-debito.html" itemprop="url">
 			<span itemprop="name">
 				Piano del consumatore: guida alla rinegoziazione del debito			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/Sovraindebitamento-familiare-ed-esecuzioni-forzate.jpg" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/86-sovraindebitamento-familiare-ed-esecuzioni-forzate.html" itemprop="url">
 			<span itemprop="name">
 				Sovraindebitamento familiare ed esecuzioni forzate			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/Le-famiglie-possono-liberarsi-dei-debiti.png" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/85-le-famiglie-possono-liberarsi-dei-debiti-grazie-alla-procedura-di-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Le famiglie possono liberarsi dei debiti grazie alla procedura di sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/sovraindebitamento-familiare.jpg" alt="" loading="lazy" />
-		<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.php" itemprop="url">
+		<a href="/articoli/sovraindebitamento/84-il-sovraindebitamento-familiare.html" itemprop="url">
 			<span itemprop="name">
 				Il sovraindebitamento familiare			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
@@ -569,7 +569,7 @@ Il vantaggio principale di questa soluzione è dato dal fatto che il debitore p
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

@@ -54,7 +54,7 @@ $asor_landing = array(
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
     array('href' => '/avvocato-sovraindebitamento-roma/', 'label' => 'Avvocato sovraindebitamento Roma'),
     array('href' => '/avvocato-incidenti-stradali-roma/', 'label' => 'Avvocato incidenti stradali Roma'),
-    array('href' => '/contattaci.php', 'label' => 'Contatti e richiamata')
+    array('href' => '/contattaci.html', 'label' => 'Contatti e richiamata')
   )
 );
 

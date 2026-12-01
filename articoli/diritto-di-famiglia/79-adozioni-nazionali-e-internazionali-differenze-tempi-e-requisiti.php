@@ -66,7 +66,7 @@ $page_keywords = 'diritto di famiglia, avvocato matrimonialista roma, separazion
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -77,7 +77,7 @@ $page_keywords = 'diritto di famiglia, avvocato matrimonialista roma, separazion
 	
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php" itemprop="url" title="Adozioni nazionali e internazionali: differenze, tempi e requisiti ">
+					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html" itemprop="url" title="Adozioni nazionali e internazionali: differenze, tempi e requisiti ">
 				Adozioni nazionali e internazionali: differenze, tempi e requisiti </a>
 			</h1>
 
@@ -135,7 +135,7 @@ Con l’adozione cessano i rapporti dell’adottato con la famiglia di origine. 
 <div class="asor-seo-links-box" style="margin-top:28px; padding:16px; border:1px solid #e6e6e6; border-radius:8px;">
   <h2 style="font-size:22px; margin:0 0 10px;">avvocato matrimonialista Roma: supporto immediato</h2>
   <p style="text-align:justify; margin-bottom:10px;">Se stai cercando <strong>avvocato matrimonialista Roma</strong>, dopo questo approfondimento su "Adozioni nazionali e internazionali: differenze, tempi e requisiti" puoi parlare subito con un legale ASOR per valutare tempi, costi e strategia del tuo caso.</p>
-  <p style="margin:0 0 10px;"><a href="/articoli/diritto-di-famiglia.php">Vai alla sezione diritto di famiglia</a> · <a href="/contattaci.php">Richiedi consulenza online</a></p>
+  <p style="margin:0 0 10px;"><a href="/articoli/diritto-di-famiglia.html">Vai alla sezione diritto di famiglia</a> · <a href="/contattaci.html">Richiedi consulenza online</a></p>
   <p style="margin:0;"><a href="tel:+390686872978" style="display:inline-block; background:#1f7a3a; color:#fff; padding:10px 14px; border-radius:6px; text-decoration:none; font-weight:700;">Chiama ora l'avvocato: 06 8687 2978</a></p>
 </div>
 </section>
@@ -163,7 +163,7 @@ Con l’adozione cessano i rapporti dell’adottato con la famiglia di origine. 
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -203,7 +203,7 @@ Con l’adozione cessano i rapporti dell’adottato con la famiglia di origine. 
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

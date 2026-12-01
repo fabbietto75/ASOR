@@ -250,7 +250,7 @@ articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php -> /component/ma
 articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php -> /images/riquadro-contattaci-subito-534x400.jpg
 articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php -> /03cedimnewtemplate/images/stretta-di-mano-footer.jpg
 articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php -> /component/mailto/?tmpl=component&amp;template=ja_lawfirm&amp;link=056c3f1990f16bc783820e4fa61074029e90afc7
-articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php -> /../contattaci.php
+articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php -> /../contattaci.html
 articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php -> /images/riquadro-contattaci-subito-534x400.jpg
 articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php -> /03cedimnewtemplate/images/stretta-di-mano-footer.jpg
 articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php -> /component/mailto/?tmpl=component&amp;template=ja_lawfirm&amp;link=d80167754c45e6b1be05a21c1af115776b7bdcda
@@ -324,8 +324,8 @@ index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/risarcimento-d
 index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/risarcimento-da-trasfusione-sangue-infetto.php
 index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/errata-diagnosi.php
 index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/errata-diagnosi.php
-index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/domande-frequenti-f-a-q.php
-index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/domande-frequenti-f-a-q.php
+index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/domande-frequenti-f-a-q.html
+index.php -> https://www.odgraphic.com/03cedimnewtemplate/servizi/domande-frequenti-f-a-q.html
 funzionamento.php -> https://www.associazioneaira.it/associazione/codice-etico.php
 contattaci.php -> https://goo.gl/maps/vDk18Tj8tndDFKVj6
 contattaci.php -> https://goo.gl/maps/vDk18Tj8tndDFKVj6
@@ -335,7 +335,7 @@ articoli/normativa.php -> https://www.odgraphic.com/04aira/associazione/normativ
 includes/head.php -> https://use.fontawesome.com/releases/v5.5.0/css/all.css
 includes/head.php -> https://fonts.googleapis.com/icon?family=Material+Icons
 includes/footer.php -> https://www.facebook.com/asor/
-includes/footer.php -> https://www.associazionecedim.it/contattaci/privacy-cookies.php
+includes/footer.php -> https://www.associazionecedim.it/contattaci/privacy-cookies.html
 articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php -> https://www.odgraphic.com/04aira/associazione/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php
 articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php -> https://www.odgraphic.com/04aira/associazione/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php
 articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php -> https://www.odgraphic.com/04aira/associazione/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php

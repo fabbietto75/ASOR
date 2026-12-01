@@ -54,7 +54,7 @@ $page_keywords = 'normativa legale, aggiornamenti giuridici, diritto civile, dir
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.php"><img
+      <a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.html"><img
         src="/images/normativa/colpevole-automobilista-che-investe-pedone-fuori-dalle-strisce.jpg" alt="Incidente stradale, anche se il pedone non usa le strisce automobilista condannato" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -67,7 +67,7 @@ $page_keywords = 'normativa legale, aggiornamenti giuridici, diritto civile, dir
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -78,7 +78,7 @@ $page_keywords = 'normativa legale, aggiornamenti giuridici, diritto civile, dir
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.php" itemprop="url" title="Incidente stradale, anche se il pedone non usa le strisce automobilista condannato">
+					<a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.html" itemprop="url" title="Incidente stradale, anche se il pedone non usa le strisce automobilista condannato">
 				Incidente stradale, anche se il pedone non usa le strisce automobilista condannato</a>
 			</h2>
 
@@ -96,7 +96,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.php">
+					<a href="/articoli/normativa/59-incidente-stradale-anche-se-il-pedone-non-usa-le-strisce-automobilista-condannato.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -118,7 +118,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php"><img
+      <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.html"><img
         src="/images/normativa/Legge-124.jpg" alt="Legge n. 124 del 4 agosto 2017 (parte 1) - AIRA" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -131,7 +131,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -142,7 +142,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php" itemprop="url" title="Legge n. 124 del 4 agosto 2017 (parte 1)">
+					<a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.html" itemprop="url" title="Legge n. 124 del 4 agosto 2017 (parte 1)">
 				Legge n. 124 del 4 agosto 2017 (parte 1)</a>
 			</h2>
 
@@ -158,7 +158,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php">
+					<a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -182,7 +182,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.php"><img
+      <a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.html"><img
         src="/images/blog/Buche-stradali-quando-e-colpa-delgestore---AIRA.jpg" alt="Buche stradali: quando la colpa è del gestore" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -195,7 +195,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -206,7 +206,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.php" itemprop="url" title="Buche stradali: quando la colpa è del gestore">
+					<a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.html" itemprop="url" title="Buche stradali: quando la colpa è del gestore">
 				Buche stradali: quando la colpa è del gestore</a>
 			</h2>
 
@@ -221,7 +221,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.php">
+					<a href="/articoli/normativa/47-buche-stradali-quando-la-colpa-e-del-gestore.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -243,7 +243,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php"><img
+      <a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.html"><img
         src="/images/normativa/Sicurezza-stradale-le-nuove-norme-europee.jpg" alt="Sicurezza stradale: le nuove norme europee per ridurre il numero degli incidenti d’auto " itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -256,7 +256,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -267,7 +267,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php" itemprop="url" title="Sicurezza stradale: le nuove norme europee per ridurre il numero degli incidenti d’auto ">
+					<a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.html" itemprop="url" title="Sicurezza stradale: le nuove norme europee per ridurre il numero degli incidenti d’auto ">
 				Sicurezza stradale: le nuove norme europee per ridurre il numero degli incidenti d’auto </a>
 			</h2>
 
@@ -283,7 +283,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.php">
+					<a href="/articoli/normativa/38-sicurezza-stradale-le-nuove-norme-europee-per-ridurre-il-numero-degli-incidenti-d-auto.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -307,7 +307,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php"><img
+      <a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.html"><img
         src="/images/normativa/Legge-124-parte2.jpg" alt="Legge n. 124 del 4 agosto 2017 (parte 2) - AIRA" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -320,7 +320,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -331,7 +331,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php" itemprop="url" title="Legge n. 124 del 4 agosto 2017 (parte 2) ">
+					<a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.html" itemprop="url" title="Legge n. 124 del 4 agosto 2017 (parte 2) ">
 				Legge n. 124 del 4 agosto 2017 (parte 2) </a>
 			</h2>
 
@@ -341,7 +341,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 			
 			<p style="text-align: justify;">La Legge 124 del 2017 prende sul punto una posizione rivoluzionaria,  riconoscendo alle predette registrazioni l’efficacia di piena prova;  sicchè d’ora innanzi nei processi civili  verrà riconosciuta ai dati ricavabili dalla “ scatola nera”  efficacia di  prova legale a tutti gli effetti, per i quali  non sono ammesse controprove a meno che il danneggiato non dimostri il mancato funzionamento del dispositivo  elettronico oppure la manomissione.</p>
  
-  <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.php">La prima parte di questo articolo la trovi qui</a>
+  <a href="/articoli/normativa/39-legge-n-124-del-4-agosto-2017-parte-1.html">La prima parte di questo articolo la trovi qui</a>
 
 
 			<!-- footer -->
@@ -349,7 +349,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.php">
+					<a href="/articoli/normativa/42-legge-n-124-del-4-agosto-2017-parte-2.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -371,7 +371,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/normativa/36-la-responsabilita-contrattuale.php"><img
+      <a href="/articoli/normativa/36-la-responsabilita-contrattuale.html"><img
         src="/images/blog/responsabilita-contrattuale-mini.png" alt=" La responsabilità contrattuale" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -384,7 +384,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/normativa/36-la-responsabilita-contrattuale.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/normativa/36-la-responsabilita-contrattuale.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -395,7 +395,7 @@ La Cassazione ha chiarito che il conducente del veicolo ha l'obbligo di preveder
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/normativa/36-la-responsabilita-contrattuale.php" itemprop="url" title=" La responsabilità contrattuale">
+					<a href="/articoli/normativa/36-la-responsabilita-contrattuale.html" itemprop="url" title=" La responsabilità contrattuale">
 				 La responsabilità contrattuale</a>
 			</h2>
 
@@ -411,7 +411,7 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/normativa/36-la-responsabilita-contrattuale.php">
+					<a href="/articoli/normativa/36-la-responsabilita-contrattuale.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -434,7 +434,7 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 	<h3>Altri articoli...</h3>
 	<ol class="nav">
 					<li>
-				<a href="/articoli/normativa/32-la-responsabilita-extracontrattuale.php">
+				<a href="/articoli/normativa/32-la-responsabilita-extracontrattuale.html">
 					La responsabilità extracontrattuale</a>
 			</li>
 			</ol>
@@ -444,7 +444,7 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 	
 		<div class="pagination-wrap">
 				<div class="counter"> Pagina 1 di 2</div>
-				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/normativa.php?start=6">2</a></li><li><a title="Avanti" href="/articoli/normativa.php?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/normativa.php?start=6">Fine</a></li></ul> </div>
+				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/normativa.html?start=6">2</a></li><li><a title="Avanti" href="/articoli/normativa.html?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/normativa.html?start=6">Fine</a></li></ul> </div>
 	</div>
 
 		</div>
@@ -458,7 +458,7 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -467,14 +467,14 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 </div></div></div><div class="t3-module module " id="Mod108"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/adozioni-internazionali-e-nazionalitempi-e-requisiti---4-img-cima-home.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url">
 			<span itemprop="name">
 				Diritto di Famiglia			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url">
 			<span itemprop="name">
 				Diritto del Lavoro			</span>
 		</a>
@@ -483,28 +483,28 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
 </div></div></div><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -544,7 +544,7 @@ L'ordinamento giuridico italiano è connotato da due differenti ipotesi di <str
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

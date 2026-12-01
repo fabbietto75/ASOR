@@ -1,7 +1,7 @@
 <?php
 $page_title = 'Avvocati – Avv. Domenico Martinelli | ASOR Avvocati Solidali Riuniti';
 $page_description = 'Team legale ASOR guidato dall\'Avvocato Domenico Martinelli a Roma: professionisti in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni.';
-$canonical_url = 'https://asor.info/lo-studio/avvocati.php';
+$canonical_url = 'https://asor.info/lo-studio/avvocati.html';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
 <body class="asor-page-avvocati">
@@ -55,7 +55,7 @@ $canonical_url = 'https://asor.info/lo-studio/avvocati.php';
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/lo-studio/avvocati.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/lo-studio/avvocati.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -128,7 +128,7 @@ $canonical_url = 'https://asor.info/lo-studio/avvocati.php';
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

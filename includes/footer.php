@@ -83,7 +83,7 @@
       <a id="cookiehintsubmit" href="#" role="button" class="btn">Ok</a>
       <a id="cookiehintsubmitno" href="#" role="button" class="btn">Rifiuta</a>
       <div class="text-center" id="cookiehintinfo">
-        <a target="_self" href="/contattaci/privacy-cookies.php">Maggiori informazioni</a>
+        <a target="_self" href="/contattaci/privacy-cookies.html">Maggiori informazioni</a>
       </div>
     </div>
     <div class="clr"></div>

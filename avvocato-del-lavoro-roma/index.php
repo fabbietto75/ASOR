@@ -46,10 +46,10 @@ $asor_landing = array(
     )
   ),
   'related' => array(
-    array('href' => '/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php', 'label' => 'Cosa fare dopo un licenziamento a Roma'),
-    array('href' => '/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.php', 'label' => 'Stipendio non pagato a Roma'),
+    array('href' => '/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html', 'label' => 'Cosa fare dopo un licenziamento a Roma'),
+    array('href' => '/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html', 'label' => 'Stipendio non pagato a Roma'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
-    array('href' => '/articoli/lavoro.php', 'label' => 'Articoli di diritto del lavoro')
+    array('href' => '/articoli/lavoro.html', 'label' => 'Articoli di diritto del lavoro')
   )
 );
 

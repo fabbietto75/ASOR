@@ -8,11 +8,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 JS = 'includes/asor-assistente.js'
 SALTA = {
-    '/articoli/introduzione-diritto-civile.php', '/articoli/introduzione-diritto-del-lavoro.php',
-    '/articoli/introduzione-diritto-della-famiglia.php', '/servizi/ci-occupiamo-di-tutto-noi.php',
-    '/domande-frequenti-f-a-q.php',
-    '/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.php',
-    '/articoli/diritto-civile/75-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce-2.php',
+    '/articoli/introduzione-diritto-civile.html', '/articoli/introduzione-diritto-del-lavoro.html',
+    '/articoli/introduzione-diritto-della-famiglia.html', '/servizi/ci-occupiamo-di-tutto-noi.html',
+    '/domande-frequenti-f-a-q.html',
+    '/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.html',
+    '/articoli/diritto-civile/75-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce-2.html',
 }
 NOMI = {'diritto-civile': 'Diritto civile', 'diritto-di-famiglia': 'Famiglia', 'infortunistica-stradale': 'Incidenti stradali',
         'lavoro': 'Lavoro', 'news': 'News', 'normativa': 'Normativa', 'sovraindebitamento': 'Debiti', 'area': 'Area legale',

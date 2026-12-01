@@ -48,8 +48,8 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 		</p>
 		<p style="text-align: justify;">
 			<strong>Guide urgenti:</strong>
-			<a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php">Cosa fare dopo un licenziamento a Roma</a> &middot;
-			<a href="/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.php">Stipendio non pagato: cosa fare</a> &middot;
+			<a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">Cosa fare dopo un licenziamento a Roma</a> &middot;
+			<a href="/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html">Stipendio non pagato: cosa fare</a> &middot;
 			<a href="/avvocato-del-lavoro-roma/">Avvocato del lavoro Roma</a>
 		</p>
 	</section>
@@ -69,7 +69,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php"><img
+      <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html"><img
         src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -82,7 +82,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -93,7 +93,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url" title="Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire">
+					<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url" title="Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire</a>
 			</h2>
 
@@ -109,7 +109,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php">
+					<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -131,7 +131,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/lavoro/70-causa-di-servizio.php"><img
+      <a href="/articoli/lavoro/70-causa-di-servizio.html"><img
         src="/images/blog/causa-diservizio.jpg" alt="Causa di Servizio" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -144,7 +144,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/lavoro/70-causa-di-servizio.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/lavoro/70-causa-di-servizio.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -155,7 +155,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/lavoro/70-causa-di-servizio.php" itemprop="url" title="Causa di Servizio">
+					<a href="/articoli/lavoro/70-causa-di-servizio.html" itemprop="url" title="Causa di Servizio">
 				Causa di Servizio</a>
 			</h2>
 
@@ -171,7 +171,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/lavoro/70-causa-di-servizio.php">
+					<a href="/articoli/lavoro/70-causa-di-servizio.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -195,7 +195,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.php"><img
+      <a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.html"><img
         src="/images/blog/TFRlavoro.jpg" alt="Trattamento di Fine Rapporto (TFR): cos’è e come si calcola la liquidazione" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -208,7 +208,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -219,7 +219,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.php" itemprop="url" title="Trattamento di Fine Rapporto (TFR): cos’è e come si calcola la liquidazione">
+					<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.html" itemprop="url" title="Trattamento di Fine Rapporto (TFR): cos’è e come si calcola la liquidazione">
 				Trattamento di Fine Rapporto (TFR): cos’è e come si calcola la liquidazione</a>
 			</h2>
 
@@ -236,7 +236,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.php">
+					<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -258,7 +258,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php"><img
+      <a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html"><img
         src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -271,7 +271,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -282,7 +282,7 @@ L'art. 6 del Decreto Legge 201/2011 (decreto Salva Italia) ha abrogato gli ist
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url" title="Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi">
+					<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url" title="Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi</a>
 			</h2>
 
@@ -299,7 +299,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php">
+					<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -323,7 +323,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.php"><img
+      <a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.html"><img
         src="/images/blog/decreto-rilancio-diritto-del-lavoro.jpg" alt="Decreto Rilancio, finché non arriva le aziende possono licenziare" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -336,7 +336,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -347,7 +347,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.php" itemprop="url" title="Decreto Rilancio, finché non arriva le aziende possono licenziare">
+					<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.html" itemprop="url" title="Decreto Rilancio, finché non arriva le aziende possono licenziare">
 				Decreto Rilancio, finché non arriva le aziende possono licenziare</a>
 			</h2>
 
@@ -361,7 +361,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.php">
+					<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -392,7 +392,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -401,14 +401,14 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 </div></div></div><div class="t3-module module " id="Mod108"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/adozioni-internazionali-e-nazionalitempi-e-requisiti---4-img-cima-home.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url">
 			<span itemprop="name">
 				Diritto di Famiglia			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url">
 			<span itemprop="name">
 				Diritto del Lavoro			</span>
 		</a>
@@ -417,28 +417,28 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
 </div></div></div><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -498,7 +498,7 @@ La vertenza sindacale è lo strumento con cui il dipendente rivendica i propri d
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

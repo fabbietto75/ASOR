@@ -161,6 +161,6 @@ if (!$sent) {
     redirect_to($redirectBase, 'error', $fragment, 'send');
 }
 
-$thanks = (string) ($config['thanks_redirect'] ?? '/grazie.php');
+$thanks = (string) ($config['thanks_redirect'] ?? '/grazie.html');
 header('Location: ' . $thanks . '?status=ok', true, 302);
 exit;

@@ -46,9 +46,9 @@ $asor_landing = array(
     )
   ),
   'related' => array(
-    array('href' => '/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php', 'label' => 'Separazione e divorzio a Roma: documenti e primi passi'),
+    array('href' => '/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html', 'label' => 'Separazione e divorzio a Roma: documenti e primi passi'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
-    array('href' => '/articoli/diritto-di-famiglia.php', 'label' => 'Articoli di diritto di famiglia')
+    array('href' => '/articoli/diritto-di-famiglia.html', 'label' => 'Articoli di diritto di famiglia')
   )
 );
 

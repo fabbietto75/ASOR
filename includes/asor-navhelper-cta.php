@@ -26,7 +26,7 @@ define('ASOR_NAVHELPER_CTA_RENDERED', true);
 									<div class="hero-line-1">Chiama l&rsquo;Avvocato Martinelli: ti seguiremo con chiarezza in ogni fase</div>
 									<br>
 									<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include __DIR__ . '/numero-blu-header.php'; ?>
-									<p class="text-center asor-navhelper-cta-btn-wrap"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Richiedi di essere ricontattato</a></p>
+									<p class="text-center asor-navhelper-cta-btn-wrap"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Richiedi di essere ricontattato</a></p>
 								</div>
 							</div>
 						</div>

@@ -5,7 +5,7 @@ $asor_article = array(
   'title' => 'Separazione e divorzio a Roma: documenti e primi passi | Avv. Martinelli',
   'description' => 'Separazione e divorzio a Roma: documenti, affidamento, mantenimento e primi passi. Parla con l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
   'keywords' => 'avvocato divorzista Roma, avvocato diritto di famiglia Roma, separazione Roma, divorzio Roma, affidamento figli, avvocato Martinelli',
-  'canonical' => 'https://asor.info/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php',
+  'canonical' => 'https://asor.info/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html',
   'h1' => 'Separazione e divorzio a Roma: documenti e primi passi',
   'masthead' => 'Separazione e divorzio',
   'masthead_desc' => 'Cosa preparare e come parlare con l\'Avvocato Martinelli',
@@ -61,7 +61,7 @@ $asor_article = array(
 <h3>Devo scrivere i dettagli familiari nel form?</h3>
 <p style="text-align:justify">No. Basta indicare &ldquo;diritto di famiglia&rdquo; o &ldquo;separazione&rdquo;. I dettagli riservati si affrontano direttamente con il professionista.</p>
 
-<p style="text-align:justify">Correlati: <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.php">differenza tra separazione e divorzio</a>, <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php">assegno di mantenimento</a>.</p>
+<p style="text-align:justify">Correlati: <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html">differenza tra separazione e divorzio</a>, <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html">assegno di mantenimento</a>.</p>
 HTML
 );
 

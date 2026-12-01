@@ -10,7 +10,7 @@
  */
 $asor_whatsapp_number = '';
 $asor_whatsapp_text = rawurlencode('Buongiorno Avvocato, vorrei un primo contatto per una questione legale.');
-$asor_contact_url = !empty($asor_is_home) ? '#ja_quicks_contact' : '/contattaci.php';
+$asor_contact_url = !empty($asor_is_home) ? '#ja_quicks_contact' : '/contattaci.html';
 ?>
 <nav class="asor-pro-actionbar" aria-label="Contatti rapidi">
   <a class="asor-pro-actionbar__btn asor-pro-actionbar__btn--call" href="tel:+390686872978" data-asor-cta="call_bar">

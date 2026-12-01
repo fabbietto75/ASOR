@@ -1,7 +1,7 @@
 <?php
 $page_title = 'Grazie – richiesta ricevuta | Avv. Domenico Martinelli – ASOR';
 $page_description = 'La tua richiesta è stata ricevuta. L\'Avvocato Domenico Martinelli – ASOR ti ricontatterà al più presto. Per urgenze chiama 06 86872978.';
-$canonical_url = 'https://asor.info/grazie.php';
+$canonical_url = 'https://asor.info/grazie.html';
 $page_keywords = 'contatto asor, avvocato martinelli, richiamata';
 ?>
 <?php include __DIR__ . '/includes/head.php'; ?>

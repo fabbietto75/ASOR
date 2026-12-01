@@ -209,7 +209,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 			<p class="short-title">Una storia unica</p>
 			<div class="block-divider" role="presentation" aria-hidden="true"></div>
 			<p class="block-title" role="heading" aria-level="3">UNA ESPERIENZA TRENTENNALE AL VOSTRO SERVIZIO</p>
-			<p class="block-intro">ASOR &quot;Avvocati Solidali Riuniti&quot; offre assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php">separazione e divorzio</a>.</p>
+			<p class="block-intro">ASOR &quot;Avvocati Solidali Riuniti&quot; offre assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html">separazione e divorzio</a>.</p>
 			<div class="relative">
 				<div class="swiper-container">
 					<div class="swiper-wrapper equal-height">
@@ -241,11 +241,11 @@ body.itemid-101 #acm-features-129 .swiper-container,
 							<span class="count">3</span>
 						</div>
 						<div class="swiper-slide col">
-							<a href="/domande-frequenti-f-a-q.php" title="Domande Frequenti / F.A.Q.">
+							<a href="/domande-frequenti-f-a-q.html" title="Domande Frequenti / F.A.Q.">
 								<img src="/images/4-immagini-principali-home/faq-art4-home-big.jpg" alt="Domande Frequenti / F.A.Q." class="features-image" loading="lazy" />
 							</a>
 							<div class="features-item">
-								<h3 class="features-title"><a href="/domande-frequenti-f-a-q.php" title="Domande Frequenti / F.A.Q.">Domande Frequenti / F.A.Q.</a></h3>
+								<h3 class="features-title"><a href="/domande-frequenti-f-a-q.html" title="Domande Frequenti / F.A.Q.">Domande Frequenti / F.A.Q.</a></h3>
 							</div>
 							<span class="count">4</span>
 						</div>
@@ -280,7 +280,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 						<span class="features-icon icofont icofont-car" aria-hidden="true"></span>
 						<h3 class="features-title">Infortunistica stradale</h3>
 						<p>Aggiornamenti sull&rsquo;infortunistica stradale e sulle pronunce dei giudici in materia di risarcimento dei danni da incidente.</p>
-						<a class="btn btn-primary" href="/articoli/infortunistica-stradale.php" title="Infortunistica stradale">Scopri di pi&ugrave;</a>
+						<a class="btn btn-primary" href="/articoli/infortunistica-stradale.html" title="Infortunistica stradale">Scopri di pi&ugrave;</a>
 					</div>
 					<div class="features-item col-md-6 asor-94-card asor-94-card--malasanita">
 						<span class="features-icon icofont icofont-stethoscope" aria-hidden="true"></span>
@@ -400,7 +400,7 @@ if ($asor_form_alert !== '') {
 							<input type="checkbox" name="term_condition" id="term_condition" value="1"  />
 							<label>
 							<!-- Incase already Translated -->
-															Ho letto e accettato la <a href="/contattaci/privacy-cookies.php">privacy policy</a>														</label>
+															Ho letto e accettato la <a href="/contattaci/privacy-cookies.html">privacy policy</a>														</label>
 						</div>
 					</li>
 					
@@ -445,7 +445,7 @@ if ($asor_form_alert !== '') {
 									<div class="hero-line-1">Chiama l&rsquo;Avvocato Martinelli: ti seguiremo con chiarezza in ogni fase</div>
 									<br>
 									<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include __DIR__ . '/includes/numero-blu-header.php'; ?>
-									<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+									<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
 								</div>
 							</div>
 						</div>

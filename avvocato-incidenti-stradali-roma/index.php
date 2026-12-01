@@ -46,8 +46,8 @@ $asor_landing = array(
     )
   ),
   'related' => array(
-    array('href' => '/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php', 'label' => 'Cosa fare dopo un incidente stradale a Roma'),
-    array('href' => '/servizi/sinistro-stradale-solo-danni.php', 'label' => 'Sinistro stradale solo danni'),
+    array('href' => '/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html', 'label' => 'Cosa fare dopo un incidente stradale a Roma'),
+    array('href' => '/servizi/sinistro-stradale-solo-danni.html', 'label' => 'Sinistro stradale solo danni'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli')
   )
 );

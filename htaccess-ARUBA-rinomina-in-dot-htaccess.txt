@@ -1,0 +1,30 @@
+# ASOR — indirizzi pubblici .html (richiede mod_rewrite su Apache/Aruba)
+# I file restano .php sul server; il visitatore e Google vedono solo .html.
+# I vecchi indirizzi .php fanno redirect permanente (301) al .html.
+#
+# ATTENZIONE: se sul server esiste già un .htaccess, scaricarne una copia
+# e aggiungere queste regole IN CIMA alle sue (non cancellare il resto).
+
+DirectoryIndex index.php index.html
+Options +FollowSymLinks -MultiViews
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # --- 301: home ---
+  RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/+index\.(php|html)[\s?] [NC]
+  RewriteRule ^ / [R=301,L]
+
+  # --- 301: vecchi indirizzi .php -> .html (solo GET/HEAD: il modulo contatti non viene toccato) ---
+  RewriteCond %{THE_REQUEST} ^(GET|HEAD)\s/+(articoli/[a-z0-9-]+(/[a-z0-9-]+)?|chi-siamo|contattaci|contattaci/privacy-cookies|domande-frequenti-f-a-q|funzionamento|funzionamento/codice-etico|grazie|lo-studio/[a-z0-9-]+|servizi/[a-z0-9-]+|component/tags/tag/[a-z0-9-]+)\.php[\s?] [NC]
+  RewriteRule ^ /%2.html [R=301,L]
+
+  # --- Riscrittura interna .html -> .php (l'indirizzo resta .html) ---
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)\.html$ $1.php [L,QSA]
+</IfModule>
+
+# Paracadute: se mod_rewrite non fosse attivo, le pagine .html vengono servite da qui
+ErrorDocument 404 /asor-fallback-router.php

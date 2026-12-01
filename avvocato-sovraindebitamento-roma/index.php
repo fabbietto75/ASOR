@@ -46,9 +46,9 @@ $asor_landing = array(
     )
   ),
   'related' => array(
-    array('href' => '/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php', 'label' => 'Come funziona il sovraindebitamento per un privato a Roma'),
+    array('href' => '/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html', 'label' => 'Come funziona il sovraindebitamento per un privato a Roma'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
-    array('href' => '/articoli/sovraindebitamento.php', 'label' => 'Articoli sul sovraindebitamento')
+    array('href' => '/articoli/sovraindebitamento.html', 'label' => 'Articoli sul sovraindebitamento')
   )
 );
 

@@ -5,7 +5,7 @@ $asor_article = array(
   'title' => 'Cosa fare dopo un incidente stradale a Roma | Risarcimento – Avv. Martinelli',
   'description' => 'Incidente stradale a Roma: cosa fare subito, CAI, documenti e risarcimento danni. Chiama l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
   'keywords' => 'avvocato incidente stradale Roma, risarcimento danni Roma, cosa fare dopo incidente, CAI, avvocato Martinelli, infortunistica stradale Roma',
-  'canonical' => 'https://asor.info/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php',
+  'canonical' => 'https://asor.info/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html',
   'h1' => 'Cosa fare dopo un incidente stradale a Roma',
   'masthead' => 'Incidente stradale',
   'masthead_desc' => 'Primi passi, documenti e risarcimento con l\'Avvocato Martinelli',
@@ -64,7 +64,7 @@ $asor_article = array(
 <h3>Posso chiamare anche giorni dopo?</h3>
 <p style="text-align:justify">Sì, ma più attendi più rischi di perdere prove. Meglio contattare lo studio appena possibile.</p>
 
-<p style="text-align:justify">Correlati: <a href="/servizi/sinistro-stradale-solo-danni.php">sinistro solo danni</a>, <a href="/articoli/infortunistica-stradale.php">articoli di infortunistica</a>.</p>
+<p style="text-align:justify">Correlati: <a href="/servizi/sinistro-stradale-solo-danni.html">sinistro solo danni</a>, <a href="/articoli/infortunistica-stradale.html">articoli di infortunistica</a>.</p>
 HTML
 );
 

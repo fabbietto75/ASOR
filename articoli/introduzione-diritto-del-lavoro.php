@@ -65,7 +65,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/introduzione-diritto-del-lavoro.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/introduzione-diritto-del-lavoro.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -76,7 +76,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 	
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
-					<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url" title="Diritto del Lavoro">
+					<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url" title="Diritto del Lavoro">
 				Diritto del Lavoro</a>
 			</h1>
 
@@ -136,7 +136,7 @@ Solitamente i patronati di riferimento, offrono un servizio di scarsa qualità e
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -148,35 +148,35 @@ Solitamente i patronati di riferimento, offrono un servizio di scarsa qualità e
 </div></div></div><div class="t3-module module " id="Mod140"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli Diritto del Lavoro</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/TFRlavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.php" itemprop="url">
+		<a href="/articoli/lavoro/72-trattamento-di-fine-rapporto-tfr-cos-e-e-come-si-calcola-la-liquidazione.html" itemprop="url">
 			<span itemprop="name">
 				Trattamento di Fine Rapporto (TFR): cos’è e come si calcola la liquidazione			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/decreto-rilancio-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.php" itemprop="url">
+		<a href="/articoli/lavoro/71-decreto-rilancio-finche-non-arriva-le-aziende-possono-licenziare.html" itemprop="url">
 			<span itemprop="name">
 				Decreto Rilancio, finché non arriva le aziende possono licenziare			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/causa-diservizio.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/70-causa-di-servizio.php" itemprop="url">
+		<a href="/articoli/lavoro/70-causa-di-servizio.html" itemprop="url">
 			<span itemprop="name">
 				Causa di Servizio			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -185,28 +185,28 @@ Solitamente i patronati di riferimento, offrono un servizio di scarsa qualità e
 </div></div></div><?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/asor-sidebar-ultimi-articoli.php'; ?><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -246,7 +246,7 @@ Solitamente i patronati di riferimento, offrono un servizio di scarsa qualità e
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

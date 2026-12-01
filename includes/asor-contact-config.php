@@ -14,8 +14,8 @@ $defaults = [
     'recaptcha_site_key' => '6Lfo8essAAAAAD69ZzvuXtwMHDppi48pj_66HNDq',
     'recaptcha_secret' => '',
     'home_redirect' => '/',
-    'contact_redirect' => '/contattaci.php',
-    'thanks_redirect' => '/grazie.php',
+    'contact_redirect' => '/contattaci.html',
+    'thanks_redirect' => '/grazie.html',
     'captcha_hmac_secret' => ''  /* impostare in asor-contact-config.local.php */,
 ];
 

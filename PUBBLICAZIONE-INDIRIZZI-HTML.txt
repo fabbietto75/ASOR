@@ -1,0 +1,33 @@
+ASOR — PASSAGGIO A INDIRIZZI .html (dicembre 2026)
+===================================================
+
+Cosa cambia
+- Tutti i link interni (menu, footer, home, articoli, assistente virtuale, sitemap) sono .html.
+- Il canonical di ogni pagina è .html (anche se la pagina viene aperta come .php).
+- I vecchi indirizzi .php fanno redirect permanente (301) al .html: Google trasferisce
+  il posizionamento senza perdite.
+- Le pagine "avvocato-...-roma/" restano cartelle con la barra finale (già perfette).
+- Il modulo contatti (send-contact.php) non cambia; la pagina di ringraziamento è /grazie.html.
+- Sitemap: 85 indirizzi, tolto il doppio "contattaci", aggiunte Cittadinanza e Immigrazione.
+
+Pubblicazione su Aruba (FTP) — in quest'ordine
+1. PRIMA scaricare una copia del .htaccess attuale del sito (se esiste).
+2. Caricare tutti i file del repository (sovrascrivendo), compreso
+   asor-fallback-router.php (paracadute se il .htaccess non venisse letto).
+3. .htaccess:
+   - se sul server NON c'è un .htaccess: rinominare
+     htaccess-ARUBA-rinomina-in-dot-htaccess.txt  in  .htaccess
+   - se c'è già: incollare le regole del file .txt IN CIMA al .htaccess esistente.
+4. router.php serve solo per le prove in locale: caricarlo o no è indifferente.
+
+Verifica (2 minuti, dal browser)
+- https://asor.info/chi-siamo.html              -> pagina normale
+- https://asor.info/chi-siamo.php               -> nella barra deve diventare .html
+- https://asor.info/articoli/lavoro/70-causa-di-servizio.php -> deve diventare .html
+- https://asor.info/index.php                   -> deve diventare https://asor.info/
+- Inviare un messaggio di prova dal modulo contatti: deve arrivare su /grazie.html.
+
+Google Search Console
+- Sitemap: inviare di nuovo https://asor.info/sitemap.xml
+- Controllo URL: chiedere l'indicizzazione di home, contattaci.html e delle pagine avvocato-...-roma/.
+- Nelle settimane successive i vecchi .php vengono sostituiti dai .html nei risultati.

@@ -5,7 +5,7 @@ $asor_article = array(
   'title' => 'Stipendio non pagato a Roma: cosa fare | Avvocato del lavoro Martinelli',
   'description' => 'Stipendio non pagato a Roma: diffida, decreto ingiuntivo, documenti e tempi. Contatta l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
   'keywords' => 'stipendio non pagato Roma, avvocato del lavoro Roma, recupera stipendio, TFR non pagato, decreto ingiuntivo lavoro, avvocato Martinelli',
-  'canonical' => 'https://asor.info/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.php',
+  'canonical' => 'https://asor.info/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html',
   'h1' => 'Stipendio non pagato a Roma: cosa fare',
   'masthead' => 'Stipendi non pagati',
   'masthead_desc' => 'Come tutelarti e quando chiamare l\'Avvocato Martinelli',
@@ -69,7 +69,7 @@ $asor_article = array(
 <h3>Devo scrivere tutto nel modulo online?</h3>
 <p style="text-align:justify">No. Indica solo &ldquo;stipendi non pagati&rdquo; o &ldquo;diritto del lavoro&rdquo;. I dettagli riservati si affrontano a voce con l&rsquo;Avvocato Martinelli.</p>
 
-<p style="text-align:justify">Vedi anche: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php">cosa fare dopo un licenziamento a Roma</a>.</p>
+<p style="text-align:justify">Vedi anche: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">cosa fare dopo un licenziamento a Roma</a>.</p>
 HTML
 );
 

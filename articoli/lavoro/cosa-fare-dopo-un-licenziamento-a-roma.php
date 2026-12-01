@@ -5,7 +5,7 @@ $asor_article = array(
   'title' => 'Cosa fare dopo un licenziamento a Roma | Termini 60 giorni – Avv. Martinelli',
   'description' => 'Licenziamento a Roma: cosa fare subito, termini di 60 giorni per impugnare, documenti utili. Chiama l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
   'keywords' => 'cosa fare dopo un licenziamento Roma, impugnazione licenziamento Roma, avvocato del lavoro Roma, licenziamento illegittimo Roma, avvocato Martinelli, termini licenziamento 60 giorni',
-  'canonical' => 'https://asor.info/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php',
+  'canonical' => 'https://asor.info/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html',
   'h1' => 'Cosa fare dopo un licenziamento a Roma',
   'masthead' => 'Licenziamento a Roma',
   'masthead_desc' => 'Tempi, documenti e primo contatto con l\'Avvocato Martinelli',
@@ -82,7 +82,7 @@ $asor_article = array(
 <h3>Dove si trova lo studio?</h3>
 <p style="text-align:justify">Roma, <strong>Viale delle Medaglie d&rsquo;Oro 175</strong>. Telefono <a href="tel:+390686872978">06 86872978</a>.</p>
 
-<p style="text-align:justify">Approfondimenti correlati: <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php">mobbing sul lavoro</a>, <a href="/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.php">stipendio non pagato a Roma</a>, <a href="/articoli/lavoro.php">tutti gli articoli di diritto del lavoro</a>.</p>
+<p style="text-align:justify">Approfondimenti correlati: <a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html">mobbing sul lavoro</a>, <a href="/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html">stipendio non pagato a Roma</a>, <a href="/articoli/lavoro.html">tutti gli articoli di diritto del lavoro</a>.</p>
 HTML
 );
 

@@ -49,7 +49,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 		</p>
 		<p style="text-align: justify;">
 			<strong>Guida prioritaria:</strong>
-			<a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php">Separazione e divorzio a Roma: documenti e primi passi</a> &middot;
+			<a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html">Separazione e divorzio a Roma: documenti e primi passi</a> &middot;
 			<a href="/avvocato-diritto-famiglia-roma/">Avvocato diritto di famiglia Roma</a>
 		</p>
 	</section>
@@ -69,7 +69,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.php"><img
+      <a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.html"><img
         src="/images/blog/cos-e-il-divorzio-giudiziale.jpg" alt="Cos’è il divorzio giudiziale dei coniugi: tempi e procedura" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -82,7 +82,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -93,7 +93,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.php" itemprop="url" title="Cos’è il divorzio giudiziale dei coniugi: tempi e procedura">
+					<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.html" itemprop="url" title="Cos’è il divorzio giudiziale dei coniugi: tempi e procedura">
 				Cos’è il divorzio giudiziale dei coniugi: tempi e procedura</a>
 			</h2>
 
@@ -109,7 +109,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.php">
+					<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -131,7 +131,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.php"><img
+      <a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.html"><img
         src="/images/blog/come-nominare-un-amministratore-di-sostegno.jpg" alt="Nomina dell’Amministratore di Sostegno, criteri oggettivi per operare la scelta " itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -144,7 +144,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -155,7 +155,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.php" itemprop="url" title="Nomina dell’Amministratore di Sostegno, criteri oggettivi per operare la scelta ">
+					<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.html" itemprop="url" title="Nomina dell’Amministratore di Sostegno, criteri oggettivi per operare la scelta ">
 				Nomina dell’Amministratore di Sostegno, criteri oggettivi per operare la scelta </a>
 			</h2>
 
@@ -170,7 +170,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.php">
+					<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -194,7 +194,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php"><img
+      <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html"><img
         src="/images/blog/assegno-di-mantenimento.jpg" alt="L’assegno di mantenimento in sede di separazione e divorzio" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -207,7 +207,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -218,7 +218,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php" itemprop="url" title="L’assegno di mantenimento in sede di separazione e divorzio">
+					<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html" itemprop="url" title="L’assegno di mantenimento in sede di separazione e divorzio">
 				L’assegno di mantenimento in sede di separazione e divorzio</a>
 			</h2>
 
@@ -238,7 +238,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php">
+					<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -260,7 +260,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php"><img
+      <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html"><img
         src="/images/blog/adozioni-internazionali-e-nazionalitempi-e-requisiti.jpg" alt="Adozioni nazionali e internazionali: differenze, tempi e requisiti " itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -273,7 +273,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -284,7 +284,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php" itemprop="url" title="Adozioni nazionali e internazionali: differenze, tempi e requisiti ">
+					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html" itemprop="url" title="Adozioni nazionali e internazionali: differenze, tempi e requisiti ">
 				Adozioni nazionali e internazionali: differenze, tempi e requisiti </a>
 			</h2>
 
@@ -299,7 +299,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php">
+					<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -330,7 +330,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -390,7 +390,7 @@ $page_keywords = 'diritto di famiglia, separazione consensuale, separazione giud
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

@@ -2,7 +2,7 @@
 $page_title = 'Contatti - Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti';
 $page_description = 'Contatta l\'Avvocato Domenico Martinelli a Roma: chiama 06 86872978 o richiedi di essere ricontattato. Studio in Viale delle Medaglie d\'Oro 175.';
 $page_keywords = 'contatti avvocato martinelli, chiama asor, avvocato roma telefono';
-$canonical_url = 'https://asor.info/contattaci.php';
+$canonical_url = 'https://asor.info/contattaci.html';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
 <body class="asor-page-contatti">
@@ -40,7 +40,7 @@ $canonical_url = 'https://asor.info/contattaci.php';
 
 <!-- Article -->
 <article itemscope itemtype="http://schema.org/Article">
-  <meta itemscope itemprop="mainEntityOfPage" itemType="https://schema.org/WebPage" itemid="https://asor.info/contattaci.php"/>
+  <meta itemscope itemprop="mainEntityOfPage" itemType="https://schema.org/WebPage" itemid="https://asor.info/contattaci.html"/>
 	<meta itemprop="inLanguage" content="it-IT" />
 
 	
@@ -51,7 +51,7 @@ $canonical_url = 'https://asor.info/contattaci.php';
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/contattaci.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/contattaci.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -62,7 +62,7 @@ $canonical_url = 'https://asor.info/contattaci.php';
 	
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
-					<a href="/contattaci.php" itemprop="url" title="Contattaci per richiedere informazioni">
+					<a href="/contattaci.html" itemprop="url" title="Contattaci per richiedere informazioni">
 				Contatta l&rsquo;Avvocato Martinelli</a>
 			</h1>
 
@@ -113,7 +113,7 @@ if ($asor_form_alert !== '') {
 <input placeholder="" name="telefono" id="telefono" value="" type="text" /></div><div class="field " ><label for="indirizzo" >Indirizzo</label>
 <input placeholder="" name="indirizzo" id="indirizzo" value="" type="text" /></div><div class="field " ><label for="oggetto" >Oggetto</label>
 <input data-validationrules='{"identifier":"oggetto-main","rules":[{"type":"required","prompt":"Errore nel campo del titolo del messaggio"},{"type":"minLength[3]","prompt":"Errore nel campo del titolo del messaggio"},{"type":"maxLength[80]","prompt":"Errore nel campo del titolo del messaggio"}]}' data-validate="oggetto-main" placeholder="" name="oggetto" id="oggetto" value="" type="text" /></div><div class="field " ><label for="messaggio" >Messaggio</label>
-<textarea data-validationrules='{"identifier":"messaggio-main","rules":[{"type":"required","prompt":"Errore nel campo messaggio"},{"type":"minLength[4]","prompt":"Errore nel campo messaggio"},{"type":"maxLength[1000]","prompt":"Errore nel campo messaggio"}]}' data-validate="messaggio-main" rows="6" name="messaggio" id="messaggio" placeholder="" type="textarea" data-rows="6" ></textarea></div><p>Leggi l'<a href="/contattaci/privacy-cookies.php">informativa sulla privacy</a></p><div class="field " ><div class="ui checkbox" ><input type="hidden" name="accetto_linformativa_sulla_privacy" value="" data-ghost="1" />
+<textarea data-validationrules='{"identifier":"messaggio-main","rules":[{"type":"required","prompt":"Errore nel campo messaggio"},{"type":"minLength[4]","prompt":"Errore nel campo messaggio"},{"type":"maxLength[1000]","prompt":"Errore nel campo messaggio"}]}' data-validate="messaggio-main" rows="6" name="messaggio" id="messaggio" placeholder="" type="textarea" data-rows="6" ></textarea></div><p>Leggi l'<a href="/contattaci/privacy-cookies.html">informativa sulla privacy</a></p><div class="field " ><div class="ui checkbox" ><input type="hidden" name="accetto_linformativa_sulla_privacy" value="" data-ghost="1" />
 <input data-validationrules="{&quot;identifier&quot;:&quot;accetto_linformativa_sulla_privacy-main&quot;,&quot;rules&quot;:[{&quot;type&quot;:&quot;checked&quot;,&quot;prompt&quot;:&quot;E' necessario accettare l'informativa sulla privacy&quot;}]}" data-validate="accetto_linformativa_sulla_privacy-main" name="accetto_linformativa_sulla_privacy" id="accetto_linformativa_sulla_privacy" value="Accetto l'informativa sulla privacy" data-value="" type="checkbox" />
 <label for="accetto_linformativa_sulla_privacy" >Accetto l'informativa sulla privacy</label></div></div><div class="field required" ><label for="asor_math_answer">Verifica anti-spam</label>
 <div id="google_nocaptcha8" ><?php include __DIR__ . '/includes/asor-captcha-widget.php'; ?><div id="error_captcha_code" class="jl_error"></div></div><button class="ui button yellow" type="submit" name="Invia Messaggio" id="button7" value="" data-selections="0" data-message="Seleziona un'opzione dalla lista" >Invia Messaggio</button>	</form>

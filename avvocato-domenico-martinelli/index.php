@@ -50,8 +50,8 @@ $asor_landing = array(
     array('href' => '/avvocato-del-lavoro-roma/', 'label' => 'Avvocato del lavoro Roma'),
     array('href' => '/avvocato-sovraindebitamento-roma/', 'label' => 'Avvocato sovraindebitamento Roma'),
     array('href' => '/avvocato-incidenti-stradali-roma/', 'label' => 'Avvocato incidenti stradali Roma'),
-    array('href' => '/chi-siamo.php', 'label' => 'Chi siamo'),
-    array('href' => '/contattaci.php', 'label' => 'Contatti')
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo'),
+    array('href' => '/contattaci.html', 'label' => 'Contatti')
   )
 );
 

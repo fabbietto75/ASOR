@@ -21,6 +21,8 @@ $request_path = preg_replace('/\?.*/', '', $request_uri);
 if ($request_path === '/index.php' || $request_path === '/index.html') {
     $request_path = '/';
 }
+// Indirizzi pubblici sempre .html (anche se la pagina viene aperta come .php)
+$request_path = preg_replace('/\.php$/', '.html', $request_path);
 // Opzionale: nelle singole pagine puoi impostare $canonical_url prima di include head.php
 if (empty($canonical_url)) {
     $canonical_url = $site_url . $request_path;

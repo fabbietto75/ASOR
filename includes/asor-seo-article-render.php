@@ -57,7 +57,7 @@ Chiama l&rsquo;<strong>Avvocato Domenico Martinelli</strong> &ndash; ASOR Avvoca
 Studio a Roma: Viale delle Medaglie d&rsquo;Oro 175<br />
 <a href="<?php echo htmlspecialchars($cta_service, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($cta_service_label, ENT_QUOTES, 'UTF-8'); ?></a>
 &nbsp;|&nbsp;
-<a href="/contattaci.php">Richiedi di essere ricontattato</a>
+<a href="/contattaci.html">Richiedi di essere ricontattato</a>
 </p>
 
 <p style="text-align:justify"><em>Informazioni generali a scopo orientativo. Nessuna promessa di risultato. I dettagli del caso si affrontano direttamente con il professionista, nel rispetto del Codice Deontologico Forense.</em></p>

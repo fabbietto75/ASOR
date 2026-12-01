@@ -49,7 +49,7 @@ $asor_landing = array(
     array('href' => '/avvocato-diritto-civile-roma/', 'label' => 'Avvocato diritto civile Roma'),
     array('href' => '/avvocato-del-lavoro-roma/', 'label' => 'Avvocato del lavoro Roma'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
-    array('href' => '/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.php', 'label' => 'Recuperare un credito in 4 passi')
+    array('href' => '/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html', 'label' => 'Recuperare un credito in 4 passi')
   )
 );
 

@@ -48,7 +48,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 		</p>
 		<p style="text-align: justify;">
 			<strong>Guida prioritaria:</strong>
-			<a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php">Cosa fare dopo un incidente stradale a Roma</a> &middot;
+			<a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html">Cosa fare dopo un incidente stradale a Roma</a> &middot;
 			<a href="/avvocato-incidenti-stradali-roma/">Avvocato incidenti stradali Roma</a>
 		</p>
 	</section>
@@ -68,7 +68,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.php"><img
+      <a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.html"><img
         src="/images/news/buche-stradali-risarcimento-AIRA.it.jpg" alt="Risarcimento per buche stradali" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -81,7 +81,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -92,7 +92,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.php" itemprop="url" title="Risarcimento per buche stradali: quando è possibile e come chiederlo">
+					<a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.html" itemprop="url" title="Risarcimento per buche stradali: quando è possibile e come chiederlo">
 				Risarcimento per buche stradali: quando è possibile e come chiederlo</a>
 			</h2>
 
@@ -107,7 +107,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.php">
+					<a href="/articoli/infortunistica-stradale/91-risarcimento-per-buche-stradali-quando-e-possibile-e-come-chiederlo.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -129,7 +129,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.php"><img
+      <a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.html"><img
         src="/images/news/Incidenti-con-motociclisti.jpg" alt="Incidenti con motociclisti motociclisti" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -142,7 +142,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -153,7 +153,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.php" itemprop="url" title="Incidenti motociclisti: Nel secondo fine settimana di febbraio si sono verificati tre incidenti mortali con tre vittime">
+					<a href="/articoli/infortunistica-stradale/45-incidenti-motociclisti-nel-secondo-fine-settimana-di-febbraio-si-sono-verificati-tre-incidenti-mortali-con-tre-vittime.html" itemprop="url" title="Incidenti motociclisti: Nel secondo fine settimana di febbraio si sono verificati tre incidenti mortali con tre vittime">
 				Incidenti motociclisti: Nel secondo fine settimana di febbraio si sono verificati tre incidenti mortali con tre vittime</a>
 			</h2>
 
@@ -185,7 +185,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php"><img
+      <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html"><img
         src="/images/blog/Richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada.jpg" alt="Come Richiedere risarcimento per incidenti causati dalle buche sulla strada" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -198,7 +198,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -209,7 +209,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
+					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
 				Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come</a>
 			</h2>
 
@@ -225,7 +225,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php">
+					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -247,7 +247,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.php"><img
+      <a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.html"><img
         src="/images/blog/Guard-rail-ghigliottina.jpg" alt="pericoli del guard rail" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -260,7 +260,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -271,7 +271,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.php" itemprop="url" title="LOTTA AI GUARD-RAIL GHIGLIOTTINA">
+					<a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.html" itemprop="url" title="LOTTA AI GUARD-RAIL GHIGLIOTTINA">
 				LOTTA AI GUARD-RAIL GHIGLIOTTINA</a>
 			</h2>
 
@@ -291,7 +291,7 @@ Ci auguriamo che queste proposte vengano tenute in considerazione al momento del
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.php">
+					<a href="/articoli/infortunistica-stradale/43-lotta-ai-guard-rail-ghigliottina.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -314,15 +314,15 @@ Ci auguriamo che queste proposte vengano tenute in considerazione al momento del
 	<h3>Altri articoli...</h3>
 	<ol class="nav">
 					<li>
-				<a href="/articoli/infortunistica-stradale/37-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce.php">
+				<a href="/articoli/infortunistica-stradale/37-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce.html">
 					Truffa alle assicurazioni e falsi incidenti: 14 denunce</a>
 			</li>
 					<li>
-				<a href="/servizi/sinistro-stradale-solo-danni.php">
+				<a href="/servizi/sinistro-stradale-solo-danni.html">
 					Sinistro stradale solo danni</a>
 			</li>
 					<li>
-				<a href="/servizi/sinistro-stradale-e-omicidio-colposo.php">
+				<a href="/servizi/sinistro-stradale-e-omicidio-colposo.html">
 					Sinistro stradale e omicidio colposo</a>
 			</li>
 			</ol>
@@ -332,7 +332,7 @@ Ci auguriamo che queste proposte vengano tenute in considerazione al momento del
 	
 		<div class="pagination-wrap">
 				<div class="counter"> Pagina 1 di 2</div>
-				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/infortunistica-stradale.php?start=4">2</a></li><li><a title="Avanti" href="/articoli/infortunistica-stradale.php?start=4">Avanti</a></li><li><a title="Fine" href="/articoli/infortunistica-stradale.php?start=4">Fine</a></li></ul> </div>
+				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/infortunistica-stradale.html?start=4">2</a></li><li><a title="Avanti" href="/articoli/infortunistica-stradale.html?start=4">Avanti</a></li><li><a title="Fine" href="/articoli/infortunistica-stradale.html?start=4">Fine</a></li></ul> </div>
 	</div>
 
 		</div>
@@ -391,7 +391,7 @@ Ci auguriamo che queste proposte vengano tenute in considerazione al momento del
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

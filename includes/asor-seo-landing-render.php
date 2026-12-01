@@ -66,7 +66,7 @@ $cta_label = (string) ($L['cta_label'] ?? 'Chiama l\'Avvocato Martinelli');
 		</div>
 		<div class="asor-pro-cta-box__actions">
 			<a class="asor-pro-btn asor-pro-btn--gold" href="tel:+390686872978" data-asor-cta="call_landing_top"><span class="asor-pro-ico" aria-hidden="true">&#9742;</span> <?php echo htmlspecialchars($cta_label, ENT_QUOTES, 'UTF-8'); ?>: 06 86872978</a>
-			<a class="asor-pro-btn asor-pro-btn--outline" href="/contattaci.php" data-asor-cta="form_landing_top">Richiedi di essere ricontattato</a>
+			<a class="asor-pro-btn asor-pro-btn--outline" href="/contattaci.html" data-asor-cta="form_landing_top">Richiedi di essere ricontattato</a>
 		</div>
 	</div>
 
@@ -147,7 +147,7 @@ $cta_label = (string) ($L['cta_label'] ?? 'Chiama l\'Avvocato Martinelli');
 	<p style="text-align: justify;">
 		<a class="btn btn-primary" href="tel:+390686872978"><?php echo htmlspecialchars($cta_label, ENT_QUOTES, 'UTF-8'); ?></a>
 		&nbsp;
-		<a class="btn btn-success" href="/contattaci.php">Richiedi di essere ricontattato</a>
+		<a class="btn btn-success" href="/contattaci.html">Richiedi di essere ricontattato</a>
 	</p>
 
 	<p style="text-align: justify;"><em>La comunicazione rispetta trasparenza e correttezza deontologica: nessuna promessa di risultato e nessun riferimento a clienti identificabili.</em></p>

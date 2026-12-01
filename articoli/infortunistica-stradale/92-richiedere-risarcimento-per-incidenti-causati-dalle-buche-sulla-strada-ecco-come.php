@@ -67,7 +67,7 @@ $page_keywords = 'risarcimento incidente stradale, risarcimento danni, buche str
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -78,7 +78,7 @@ $page_keywords = 'risarcimento incidente stradale, risarcimento danni, buche str
 	
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
-					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.php" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
+					<a href="/articoli/infortunistica-stradale/92-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come.html" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
 				Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come</a>
 			</h1>
 
@@ -132,7 +132,7 @@ Per supportare la propria richiesta di risarcimento per un’insufficiente manut
 <div class="asor-seo-links-box" style="margin-top:28px; padding:16px; border:1px solid #e6e6e6; border-radius:8px;">
   <h2 style="font-size:22px; margin:0 0 10px;">avvocato risarcimento danni Roma: supporto immediato</h2>
   <p style="text-align:justify; margin-bottom:10px;">Se stai cercando <strong>avvocato risarcimento danni Roma</strong>, dopo questo approfondimento su "Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come" puoi parlare subito con un legale ASOR per valutare tempi, costi e strategia del tuo caso.</p>
-  <p style="margin:0 0 10px;"><a href="/articoli/infortunistica-stradale.php">Vai alla sezione infortunistica stradale</a> · <a href="/contattaci.php">Richiedi consulenza online</a></p>
+  <p style="margin:0 0 10px;"><a href="/articoli/infortunistica-stradale.html">Vai alla sezione infortunistica stradale</a> · <a href="/contattaci.html">Richiedi consulenza online</a></p>
   <p style="margin:0;"><a href="tel:+390686872978" style="display:inline-block; background:#1f7a3a; color:#fff; padding:10px 14px; border-radius:6px; text-decoration:none; font-weight:700;">Chiama ora l'avvocato: 06 8687 2978</a></p>
 </div>
 </section>
@@ -186,7 +186,7 @@ Per supportare la propria richiesta di risarcimento per un’insufficiente manut
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

@@ -63,7 +63,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.php"><img
+      <a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.html"><img
         src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="Gli elementi essenziali del contratto" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -76,7 +76,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -87,7 +87,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.php" itemprop="url" title="Gli elementi essenziali del contratto">
+					<a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.html" itemprop="url" title="Gli elementi essenziali del contratto">
 				Gli elementi essenziali del contratto</a>
 			</h2>
 
@@ -104,7 +104,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.php">
+					<a href="/articoli/diritto-civile/68-gli-elementi-essenziali-del-contratto.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -126,7 +126,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.php"><img
+      <a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html"><img
         src="/images/blog/recuperare-il-credito.jpg" alt="Recuperare un credito in 4 passi" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -139,7 +139,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -150,7 +150,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.php" itemprop="url" title="Recuperare un credito in 4 passi">
+					<a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html" itemprop="url" title="Recuperare un credito in 4 passi">
 				Recuperare un credito in 4 passi</a>
 			</h2>
 
@@ -166,7 +166,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.php">
+					<a href="/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -190,7 +190,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.php"><img
+      <a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.html"><img
         src="/images/blog/come-funziona-una-causa-civile.jpg" alt="Come funziona una causa civile?" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -203,7 +203,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -214,7 +214,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.php" itemprop="url" title="Come funziona una causa civile?">
+					<a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.html" itemprop="url" title="Come funziona una causa civile?">
 				Come funziona una causa civile?</a>
 			</h2>
 
@@ -229,7 +229,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.php">
+					<a href="/articoli/diritto-civile/67-come-funziona-una-causa-civile.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -251,7 +251,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php"><img
+      <a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html"><img
         src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="Sfratto per morosità: una guida rapida" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -264,7 +264,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -275,7 +275,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url" title="Sfratto per morosità: una guida rapida">
+					<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url" title="Sfratto per morosità: una guida rapida">
 				Sfratto per morosità: una guida rapida</a>
 			</h2>
 
@@ -297,7 +297,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php">
+					<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -321,7 +321,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.php"><img
+      <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html"><img
         src="/images/blog/differenza-fra-separazione-e-divorzio.jpg" alt="Che differenza c'è tra separazione e divorzio" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -334,7 +334,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -345,7 +345,7 @@ $page_keywords = 'diritto civile, avvocato civilista roma, causa civile, respons
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.php" itemprop="url" title="Che differenza c'è tra separazione e divorzio">
+					<a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html" itemprop="url" title="Che differenza c'è tra separazione e divorzio">
 				Che differenza c'è tra separazione e divorzio</a>
 			</h2>
 
@@ -361,7 +361,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.php">
+					<a href="/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -383,7 +383,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 	<article>
 
 		    <div class="pull-left item-image">
-      <a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.php"><img
+      <a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.html"><img
         src="/images/blog/Richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada.jpg" alt="Come Richiedere risarcimento per incidenti causati dalle buche sulla strada" itemprop="thumbnailUrl" loading="lazy" /></a>
     </div>
 
@@ -396,7 +396,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.php?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.html?tmpl=component&amp;print=1&amp;layout=default&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -407,7 +407,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 							
 <header class="article-header clearfix">
 	<h2 class="article-title" itemprop="headline">
-					<a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.php" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
+					<a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.html" itemprop="url" title="Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come">
 				Richiedere risarcimento per incidenti causati dalle buche sulla strada: ecco come</a>
 			</h2>
 
@@ -423,7 +423,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 
 			<!-- read more -->
 							<div class="readmore">
-					<a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.php">
+					<a href="/articoli/diritto-civile/74-richiedere-risarcimento-per-incidenti-causati-dalle-buche-sulla-strada-ecco-come-2.html">
 						<span>
 						Leggi tutto...						</span>
 					</a>
@@ -446,15 +446,15 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 	<h3>Altri articoli...</h3>
 	<ol class="nav">
 					<li>
-				<a href="/articoli/diritto-civile/75-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce-2.php">
+				<a href="/articoli/diritto-civile/75-truffa-alle-assicurazioni-e-falsi-incidenti-14-denunce-2.html">
 					Truffa alle assicurazioni e falsi incidenti: 14 denunce</a>
 			</li>
 					<li>
-				<a href="/articoli/diritto-civile/77-risarcimento-del-danno-per-errata-diagnosi-2.php">
+				<a href="/articoli/diritto-civile/77-risarcimento-del-danno-per-errata-diagnosi-2.html">
 					RISARCIMENTO DEL DANNO PER ERRATA DIAGNOSI</a>
 			</li>
 					<li>
-				<a href="/articoli/diritto-civile/76-diritto-ad-un-giusto-risarcimento-2.php">
+				<a href="/articoli/diritto-civile/76-diritto-ad-un-giusto-risarcimento-2.html">
 					Diritto ad un giusto risarcimento</a>
 			</li>
 			</ol>
@@ -464,7 +464,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 	
 		<div class="pagination-wrap">
 				<div class="counter"> Pagina 1 di 2</div>
-				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/diritto-civile.php?start=6">2</a></li><li><a title="Avanti" href="/articoli/diritto-civile.php?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/diritto-civile.php?start=6">Fine</a></li></ul> </div>
+				<ul class="pagination"><li class="disabled"><a>Inizio</a></li><li class="disabled"><a>Indietro</a></li><li class="active"><a>1</a></li><li><a title="2" href="/articoli/diritto-civile.html?start=6">2</a></li><li><a title="Avanti" href="/articoli/diritto-civile.html?start=6">Avanti</a></li><li><a title="Fine" href="/articoli/diritto-civile.html?start=6">Fine</a></li></ul> </div>
 	</div>
 
 		</div>
@@ -478,7 +478,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -487,14 +487,14 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 </div></div></div><div class="t3-module module " id="Mod108"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/adozioni-internazionali-e-nazionalitempi-e-requisiti---4-img-cima-home.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url">
 			<span itemprop="name">
 				Diritto di Famiglia			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/4-immagini-principali-home/gli-elementi-del-contratto.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-diritto-del-lavoro.php" itemprop="url">
+		<a href="/articoli/introduzione-diritto-del-lavoro.html" itemprop="url">
 			<span itemprop="name">
 				Diritto del Lavoro			</span>
 		</a>
@@ -503,28 +503,28 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
 </div></div></div><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -584,7 +584,7 @@ Nella lingua parlata di oggi, non si pone molta attenzione a considerare la diff
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

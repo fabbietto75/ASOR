@@ -65,7 +65,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 					<div class="btn-group pull-right">
 				<a class="btn dropdown-toggle" data-toggle="dropdown" href="#"> <span class="fa fa-cog"></span> <span class="caret"><span class="element-invisible">Empty</span></span> </a>
 								<ul class="dropdown-menu">
-											<li class="print-icon"> <a href="/articoli/introduzione-diritto-della-famiglia.php?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
+											<li class="print-icon"> <a href="/articoli/introduzione-diritto-della-famiglia.html?tmpl=component&amp;print=1&amp;page=" title="Stampa" onclick="window.open(this.href,'win2','status=no,toolbar=no,scrollbars=yes,titlebar=no,menubar=no,resizable=yes,width=640,height=480,directories=no,location=no'); return false;" rel="nofollow"><span class="fa fa-print"></span>&#160;Stampa&#160;</a> </li>
 																<li class="email-icon"> <a href="mailto:asor@asor.info" title="Email" onclick="window.open(this.href,'win2','width=400,height=350,menubar=yes,resizable=yes'); return false;"><span class="fa fa-envelope"></span> Email</a> </li>
 														</ul>
 			</div>
@@ -76,7 +76,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 	
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
-					<a href="/articoli/introduzione-diritto-della-famiglia.php" itemprop="url" title="Diritto di Famiglia">
+					<a href="/articoli/introduzione-diritto-della-famiglia.html" itemprop="url" title="Diritto di Famiglia">
 				Diritto di Famiglia</a>
 			</h1>
 
@@ -120,7 +120,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 	<div class="chiamsub">
 <h3 class="text-center" style="font-family: arial; text-align: center; color: #fff !important; font-weight: 500 !Important;">Chiamaci subito: <strong>ti seguiremo in ogni fase</strong></h3>
 <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci:</p>
-<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.php">Contattaci senza impegno</a></p>
+<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-chiam btn-success btn-lg" href="/contattaci.html">Contattaci senza impegno</a></p>
   <p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Oppure chiamaci al:</p>
     <div class="asor-sidebar-numero" style="text-align:center;">
 <?php $asor_nb_modifier = 'asor-numero-blu-forma--compact'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
@@ -132,28 +132,28 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 </div></div></div><div class="t3-module module " id="Mod141"><div class="module-inner"><h3 class="module-title "><span>Ultimi articoli Diritto della Famiglia</span></h3><div class="module-ct"><ul class="latestnews">
 	<li class="clearfix" >
 		<img src="/images/blog/cos-e-il-divorzio-giudiziale.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.php" itemprop="url">
+		<a href="/articoli/diritto-di-famiglia/82-cos-e-il-divorzio-giudiziale-dei-coniugi-tempi-e-procedura.html" itemprop="url">
 			<span itemprop="name">
 				Cos’è il divorzio giudiziale dei coniugi: tempi e procedura			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/assegno-di-mantenimento.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.php" itemprop="url">
+		<a href="/articoli/diritto-di-famiglia/81-l-assegno-di-mantenimento-in-sede-di-separazione-e-divorzio.html" itemprop="url">
 			<span itemprop="name">
 				L’assegno di mantenimento in sede di separazione e divorzio			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/come-nominare-un-amministratore-di-sostegno.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.php" itemprop="url">
+		<a href="/articoli/diritto-di-famiglia/80-nomina-dell-amministratore-di-sostegno-criteri-oggettivi-per-operare-la-scelta.html" itemprop="url">
 			<span itemprop="name">
 				Nomina dell’Amministratore di Sostegno, criteri oggettivi per operare la scelta 			</span>
 		</a>
 	</li>
 	<li class="clearfix" >
 		<img src="/images/blog/adozioni-internazionali-e-nazionalitempi-e-requisiti.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.php" itemprop="url">
+		<a href="/articoli/diritto-di-famiglia/79-adozioni-nazionali-e-internazionali-differenze-tempi-e-requisiti.html" itemprop="url">
 			<span itemprop="name">
 				Adozioni nazionali e internazionali: differenze, tempi e requisiti 			</span>
 		</a>
@@ -162,28 +162,28 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
 </div></div></div><?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/asor-sidebar-ultimi-articoli.php'; ?><div class="t3-module module " id="Mod110"><div class="module-inner"><h3 class="module-title "><span>Più letti</span></h3><div class="module-ct"><ul class="mostread">
 	<li class="clearfix">
 		<img src="/images/4-immagini-principali-home/sovraindebitamento-4-anteprime.jpg" alt="" loading="lazy" />
-		<a href="/articoli/introduzione-al-sovraindebitamento.php" itemprop="url">
+		<a href="/articoli/introduzione-al-sovraindebitamento.html" itemprop="url">
 			<span itemprop="name">
 				Introduzione al sovraindebitamento			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/mobbing-diritto-del-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.php" itemprop="url">
+		<a href="/articoli/lavoro/73-mobbing-sul-lavoro-cos-e-come-difendersi-e-farsi-risarcire.html" itemprop="url">
 			<span itemprop="name">
 				Mobbing sul lavoro: cos’è, come difendersi e farsi risarcire			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/sfratto-da-casa-per-morosita---h480px.jpg" alt="" loading="lazy" />
-		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.php" itemprop="url">
+		<a href="/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html" itemprop="url">
 			<span itemprop="name">
 				Sfratto per morosità: una guida rapida			</span>
 		</a>
 	</li>
 	<li class="clearfix">
 		<img src="/images/blog/vertenza-sindacale-contro-datore-di-lavoro.jpg" alt="" loading="lazy" />
-		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.php" itemprop="url">
+		<a href="/articoli/lavoro/69-vertenza-sindacale-contro-il-datore-di-lavoro-quando-farla-tempi-e-costi.html" itemprop="url">
 			<span itemprop="name">
 				Vertenza sindacale contro il datore di lavoro: quando farla, tempi e costi			</span>
 		</a>
@@ -223,7 +223,7 @@ $page_keywords = 'diritto civile, diritto del lavoro, diritto di famiglia, avvoc
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

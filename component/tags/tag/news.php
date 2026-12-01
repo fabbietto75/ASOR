@@ -86,7 +86,7 @@ $page_title = 'news';
 					</div>
 										<div class="tag-body">
 						<h2 class="title">
-							<a href="/servizi/ci-occupiamo-di-tutto-noi.php">
+							<a href="/servizi/ci-occupiamo-di-tutto-noi.html">
 								Ci occupiamo di tutto NOI...							</a>
 						</h2>
 						<p style="text-align: justify;">
@@ -102,7 +102,7 @@ Lo studio legale <strong>A.SO.R. (Avvocati Solidali Riuniti)</strong> collabora 
 					</div>
 										<div class="tag-body">
 						<h2 class="title">
-							<a href="/servizi/sinistro-stradale-e-omicidio-colposo.php">
+							<a href="/servizi/sinistro-stradale-e-omicidio-colposo.html">
 								Sinistro stradale e omicidio colposo							</a>
 						</h2>
 						<p style="text-align: justify;">La morte improvvisa di un proprio caro è sempre un evento che lascia un vuoto e apre un dramma insostenibile dal punto di vista psicologico e a volte anche economico. La legge riconosce ai prossimi congiunti di una vittima di omicidio colposo (incidente stradale, sul lavoro o malasanità), <strong>il diritto ad ottenere il risarcimento dei danni subiti</strong>.
@@ -117,7 +117,7 @@ Lo studio legale <strong>A.SO.R. (Avvocati Solidali Riuniti)</strong> collabora 
 					</div>
 										<div class="tag-body">
 						<h2 class="title">
-							<a href="/servizi/sinistro-stradale-solo-danni.php">
+							<a href="/servizi/sinistro-stradale-solo-danni.html">
 								Sinistro stradale solo danni							</a>
 						</h2>
 						<p style="text-align: justify;">A seguito di un incidente stradale o altro tipo di sinistro in cui è stato danneggiato un qualsiasi bene materiale, spetta al responsabile civile o, se assicurato, alla compagnia assicurativa, risarcire l'intero danno.</p>
@@ -163,7 +163,7 @@ Lo studio legale <strong>A.SO.R. (Avvocati Solidali Riuniti)</strong> collabora 
           			<!--Per far riapparire la scritta, scrivere: <div class="hero-line-2">Contattaci senza impegno</div>--> <br>
           			<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include ASOR_SITE_ROOT . '/includes/numero-blu-header.php'; ?>
           			<!--<p class="text-center" style="text-align: center; color: #fff !important; font-weight: bold;">Clicca qui sotto per contattarci: </p>-->
-					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.php">Contattaci senza impegno</a></p>
+					<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
           
                     <!--<div class="hero-line-3">
             Siamo pronti a combattere per i nostri clienti!          </div>

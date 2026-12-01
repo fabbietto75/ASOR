@@ -49,7 +49,7 @@ $asor_landing = array(
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
     array('href' => '/avvocato-recupero-crediti-roma/', 'label' => 'Avvocato recupero crediti Roma'),
     array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
-    array('href' => '/articoli/diritto-civile.php', 'label' => 'Articoli di diritto civile')
+    array('href' => '/articoli/diritto-civile.html', 'label' => 'Articoli di diritto civile')
   )
 );
 

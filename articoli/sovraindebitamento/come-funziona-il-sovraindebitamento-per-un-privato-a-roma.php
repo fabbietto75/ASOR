@@ -5,7 +5,7 @@ $asor_article = array(
   'title' => 'Sovraindebitamento Roma: come funziona per un privato | Avv. Martinelli',
   'description' => 'Sovraindebitamento a Roma per privati e famiglie: rate, pignoramenti, esdebitazione. Guida chiara. Chiama l\'Avvocato Domenico Martinelli: 06 86872978.',
   'keywords' => 'avvocato sovraindebitamento Roma, sovraindebitamento privato, esdebitazione Roma, pignoramento Roma, rate non sostenibili, avvocato Martinelli',
-  'canonical' => 'https://asor.info/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php',
+  'canonical' => 'https://asor.info/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html',
   'h1' => 'Come funziona il sovraindebitamento per un privato a Roma',
   'masthead' => 'Sovraindebitamento',
   'masthead_desc' => 'Debiti, rate e pignoramenti: cosa sapere e chi chiamare',
@@ -64,7 +64,7 @@ $asor_article = array(
 <h3>Devo raccontare tutto online?</h3>
 <p style="text-align:justify">No. Nel form basta l&rsquo;area generale. I dettagli riservati si affrontano con il professionista.</p>
 
-<p style="text-align:justify">Approfondimenti: <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.php">guida al sovraindebitamento</a>, <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.php">esdebitazione</a>, <a href="/articoli/sovraindebitamento.php">tutti gli articoli</a>.</p>
+<p style="text-align:justify">Approfondimenti: <a href="/articoli/sovraindebitamento/89-guida-al-sovraindebitamento.html">guida al sovraindebitamento</a>, <a href="/articoli/sovraindebitamento/88-come-ottenere-l-esdebitazione.html">esdebitazione</a>, <a href="/articoli/sovraindebitamento.html">tutti gli articoli</a>.</p>
 HTML
 );
 
