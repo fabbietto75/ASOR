@@ -104,3 +104,37 @@ html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-but
     height: 100% !important; min-height: 100% !important; max-height: none !important; object-fit: cover !important;
   }
 }
+
+/* ---------- 4) "Ultime novità": 4 riquadri (2 + 2) con lo stile del riquadro originale ---------- */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid.tab-pane.active {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  flex-wrap: wrap !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card.features-item.col-md-6 {
+  width: auto !important; max-width: none !important; flex: none !important;
+  height: auto !important; min-height: 0 !important; margin: 0 !important;
+  display: flex !important; flex-direction: column !important; align-items: flex-start !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card .btn.btn-primary { margin-top: auto !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card p { margin-bottom: 26px !important; text-align: left !important; }
+/* Icona di ogni argomento dentro il quadrato blu (stesso quadrato del giornale) */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon.icofont-car::before { content: "\efa4" !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon.icofont-stethoscope::before { content: "\ed0f" !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon.icofont-id-card::before { content: "\ea79" !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon.icofont-world::before { content: "\f114" !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before {
+  font-family: "IcoFont" !important; font-weight: normal !important; color: #fff !important; display: inline-block !important;
+}
+@media (max-width: 991px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before { font-size: 28px !important; line-height: 56px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card.features-item.col-md-6 { display: block !important; }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card .btn.btn-primary { margin-top: 6px !important; }
+}
+@media (max-width: 991px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid.tab-pane.active { display: grid !important; }
+}
+@media (max-width: 599px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid.tab-pane.active { grid-template-columns: 1fr !important; }
+}

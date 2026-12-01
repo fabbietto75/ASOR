@@ -209,7 +209,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 			<p class="short-title">Una storia unica</p>
 			<div class="block-divider" role="presentation" aria-hidden="true"></div>
 			<p class="block-title" role="heading" aria-level="3">UNA ESPERIENZA TRENTENNALE AL VOSTRO SERVIZIO</p>
-			<p class="block-intro">L&rsquo;<strong>Avvocato Domenico Martinelli</strong> e ASOR &quot;Avvocati Solidali Riuniti&quot; offrono assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php">separazione e divorzio</a>.</p>
+			<p class="block-intro">ASOR &quot;Avvocati Solidali Riuniti&quot; offre assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.php">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.php">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.php">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.php">separazione e divorzio</a>.</p>
 			<div class="relative">
 				<div class="swiper-container">
 					<div class="swiper-wrapper equal-height">
@@ -275,26 +275,33 @@ body.itemid-101 #acm-features-129 .swiper-container,
 							</ul>
 			<!-- END: TAB NAV -->
 			<div class="tab-content">
-							<div id="features-0" class="features-item-wrap v-equal-row tab-pane fade active in">
-					<div class="features-item col-md-6">
-
-						<div class="features-image visible-sm visible-xs">
-							<img src="/images/notizie-infortuni-stradali.jpg" alt="Notizie su infortunistica stradale"  loading="lazy" />
-						</div>
-
-						<span class="features-icon icofont icofont-newspaper hidden-sm hidden-xs" aria-hidden="true"></span>
-						
-													<h3 class="features-title">Notizie su infortunistica stradale</h3>
-
-													<p>In questa sezione puoi leggere i principali aggiornamenti sulla Infortunistica stradale, le pronuncie giurisprudenziali attinenti casi di risarcimento </p>
-						
-													<a class="btn btn-primary" href="/articoli/infortunistica-stradale.php" title="Notizie su infortunistica stradale">Scopri di più</a>
-											</div>
-										<div class="col-md-6 features-image hidden-sm hidden-xs">
-						<img src="/images/notizie-infortuni-stradali.jpg" alt="Notizie su infortunistica stradale" width="696" height="380" decoding="async" />
+							<div id="features-0" class="features-item-wrap v-equal-row tab-pane fade active in asor-94-grid">
+					<div class="features-item col-md-6 asor-94-card asor-94-card--strada">
+						<span class="features-icon icofont icofont-car" aria-hidden="true"></span>
+						<h3 class="features-title">Infortunistica stradale</h3>
+						<p>Aggiornamenti sull&rsquo;infortunistica stradale e sulle pronunce dei giudici in materia di risarcimento dei danni da incidente.</p>
+						<a class="btn btn-primary" href="/articoli/infortunistica-stradale.php" title="Infortunistica stradale">Scopri di pi&ugrave;</a>
 					</div>
-									</div>
-						</div>
+					<div class="features-item col-md-6 asor-94-card asor-94-card--malasanita">
+						<span class="features-icon icofont icofont-stethoscope" aria-hidden="true"></span>
+						<h3 class="features-title">Malasanit&agrave;</h3>
+						<p>Errori medici, diagnosi sbagliate e responsabilit&agrave; delle strutture sanitarie: cosa sapere se hai subito un danno.</p>
+						<a class="btn btn-primary" href="/avvocato-malasanita-roma/" title="Malasanit&agrave;">Scopri di pi&ugrave;</a>
+					</div>
+					<div class="features-item col-md-6 asor-94-card asor-94-card--cittadinanza">
+						<span class="features-icon icofont icofont-id-card" aria-hidden="true"></span>
+						<h3 class="features-title">Cittadinanza</h3>
+						<p>Riconoscimento della cittadinanza italiana per residenza, matrimonio o discendenza: requisiti, documenti e tempi.</p>
+						<a class="btn btn-primary" href="/avvocato-cittadinanza-roma/" title="Cittadinanza">Scopri di pi&ugrave;</a>
+					</div>
+					<div class="features-item col-md-6 asor-94-card asor-94-card--immigrazione">
+						<span class="features-icon icofont icofont-world" aria-hidden="true"></span>
+						<h3 class="features-title">Immigrazione</h3>
+						<p>Permessi di soggiorno, rinnovi e ricongiungimento familiare: assistenza per orientarsi tra le pratiche.</p>
+						<a class="btn btn-primary" href="/avvocato-immigrazione-roma/" title="Immigrazione">Scopri di pi&ugrave;</a>
+					</div>
+				</div>
+			</div>
 		</div>
 	</div>
 </div>

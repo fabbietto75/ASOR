@@ -46,6 +46,7 @@ $asor_landing = array(
     )
   ),
   'related' => array(
+    array('href' => '/articoli/diritto-civile/77-risarcimento-del-danno-per-errata-diagnosi-2.php', 'label' => 'Articolo: risarcimento del danno per errata diagnosi'),
     array('href' => '/avvocato-incidenti-stradali-roma/', 'label' => 'Avvocato incidenti stradali Roma'),
     array('href' => '/avvocato-diritto-civile-roma/', 'label' => 'Avvocato diritto civile Roma'),
     array('href' => '/lo-studio/partners-aira.php', 'label' => 'Partners ASOR'),
