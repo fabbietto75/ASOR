@@ -138,3 +138,39 @@ html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card 
 @media (max-width: 599px) {
   html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid.tab-pane.active { grid-template-columns: 1fr !important; }
 }
+
+/* ---------- 5) Fascia "Richiedi di essere ricontattato": più compatta e con sfondo leggibile ---------- */
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form {
+  background: rgba(255, 255, 255, .97) !important;
+  box-shadow: 0 18px 48px rgba(16, 24, 33, .28) !important;
+  border-radius: 4px !important;
+  position: relative !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form > * { position: relative; z-index: 1; }
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .block-title,
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .asor-form-phone-hint,
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form label,
+html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form p { text-shadow: none !important; }
+@media (min-width: 992px) {
+  html:not(#a1):not(#a2):not(#a3) body #ja-form { min-height: 0 !important; background-size: cover !important; background-position: left center !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form {
+    width: 470px !important; max-width: 470px !important;
+    margin-top: 36px !important; margin-bottom: 36px !important;
+    padding: 34px 38px 26px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .block-title {
+    font-size: 30px !important; margin-bottom: 10px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .asor-form-phone-hint {
+    font-size: 14.5px !important; line-height: 1.5 !important; margin: 0 0 10px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list li { margin-bottom: 0 !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="text"],
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="email"] {
+    height: 42px !important; padding-top: 8px !important; padding-bottom: 8px !important; margin-bottom: 6px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form textarea {
+    height: 86px !important; min-height: 86px !important; margin-bottom: 6px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list li .btn-primary { margin-top: 14px !important; }
+}
