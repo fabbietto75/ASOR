@@ -34,6 +34,8 @@
 					<li><a href="/avvocato-incidenti-stradali-roma/">Incidenti stradali</a></li>
 					<li><a href="/avvocato-malasanita-roma/">Malasanit&agrave;</a></li>
 					<li><a href="/avvocato-recupero-crediti-roma/">Recupero crediti</a></li>
+					<li><a href="/avvocato-cittadinanza-roma/">Cittadinanza</a></li>
+					<li><a href="/avvocato-immigrazione-roma/">Immigrazione</a></li>
 				</ul>
 			</div>
 
@@ -56,6 +58,12 @@
 				<p class="asor-footer-copy-line asor-footer-copy-line--lead">Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti</p>
 				<p class="asor-footer-copy-line">© 2026 – Tutti i diritti riservati.<br />P.IVA 01388210666</p>
 				<p class="asor-footer-copy-line">Viale delle Medaglie d&rsquo;Oro 175, Roma (RM) · <a href="tel:+390686872978">06 86872978</a></p>
+				<p class="asor-footer-copy-line asor-footer-linkedin-line">
+					<a class="asor-footer-linkedin" href="https://www.linkedin.com/in/domenico-martinelli-98b375bb/" target="_blank" rel="noopener" title="Avv. Domenico Martinelli su LinkedIn" aria-label="Profilo LinkedIn dell&#39;Avv. Domenico Martinelli (si apre in una nuova finestra)" data-asor-cta="linkedin_footer">
+						<svg class="asor-footer-linkedin__ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+						<span>Avv. Domenico Martinelli su LinkedIn</span>
+					</a>
+				</p>
 			</div>
 		</div>
 	</section>
@@ -63,7 +71,7 @@
 </footer>
 <!-- //FOOTER -->
 <?php include __DIR__ . '/asor-pro-cta.php'; ?>
-<script src="/includes/asor-assistente.js?v=20261201-2" data-wa="<?php echo htmlspecialchars(isset($asor_whatsapp_number) ? (string) $asor_whatsapp_number : '', ENT_QUOTES, 'UTF-8'); ?>" defer></script>
+<script src="/includes/asor-assistente.js?v=20261201-4" data-wa="<?php echo htmlspecialchars(isset($asor_whatsapp_number) ? (string) $asor_whatsapp_number : '', ENT_QUOTES, 'UTF-8'); ?>" defer></script>
 
 
 <div id="redim-cookiehint-bottom">

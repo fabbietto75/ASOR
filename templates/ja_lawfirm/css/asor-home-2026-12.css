@@ -275,3 +275,16 @@ html:not(#a1):not(#a2):not(#a3) body .asor-numero-blu-forma.asor-numero-blu-form
   html:not(#a1):not(#a2):not(#a3) body #t3-header [class*="cta"] { pointer-events: auto !important; }
 }
 
+
+/* ---------- 8) LinkedIn dell'Avv. Martinelli in fondo al footer (tutte le pagine) ---------- */
+html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin-line { margin-top: 14px !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin {
+  display: inline-flex !important; align-items: center !important; gap: 10px !important;
+  padding: 8px 16px 8px 10px !important; border-radius: 999px !important;
+  border: 1px solid rgba(255, 255, 255, .28) !important; background: rgba(255, 255, 255, .06) !important;
+  color: #fff !important; text-decoration: none !important; font-size: 14px !important; line-height: 1.2 !important;
+  transition: background .2s ease, border-color .2s ease !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin:hover,
+html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin:focus-visible { background: #0a66c2 !important; border-color: #0a66c2 !important; color: #fff !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin__ico { display: block; width: 22px; height: 22px; color: #fff; flex: 0 0 auto; }
