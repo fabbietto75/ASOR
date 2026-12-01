@@ -174,3 +174,36 @@ html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form p { text-shadow: 
   }
   html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list li .btn-primary { margin-top: 14px !important; }
 }
+
+/* 5b) Modulo ancora più compatto (richiesta 1/12 ore 15) */
+@media (min-width: 992px) {
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form {
+    width: 450px !important; max-width: 450px !important;
+    margin-top: 28px !important; margin-bottom: 28px !important;
+    padding: 26px 32px 20px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .block-title { font-size: 25px !important; line-height: 1.2 !important; margin-bottom: 8px !important; white-space: nowrap; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .asor-form-phone-hint { font-size: 13.5px !important; line-height: 1.45 !important; margin-bottom: 8px !important; }
+  /* nome ed email affiancati */
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list { display: flex !important; flex-wrap: wrap !important; column-gap: 8px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list > li { flex: 0 0 100% !important; width: 100% !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list > li:nth-child(1),
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list > li:nth-child(2) { flex: 1 1 calc(50% - 4px) !important; width: auto !important; min-width: 0 !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="text"],
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="email"] { height: 40px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form textarea { height: 64px !important; min-height: 64px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form label { margin-bottom: 0 !important; font-size: 13.5px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form .input-box { margin-bottom: 4px !important; }
+  /* verifica anti-spam su una riga */
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .asor-math-captcha-wrap {
+    display: flex !important; flex-wrap: wrap !important; align-items: center !important; gap: 4px 10px !important;
+    padding: 6px 10px !important; margin: 6px 0 2px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .asor-math-captcha-wrap * { margin-top: 0 !important; margin-bottom: 0 !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .asor-math-captcha-wrap .asor-math-captcha-label { display: inline-block !important; width: auto !important; flex: 0 1 auto !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .asor-math-captcha-wrap .asor-math-captcha-input { display: inline-block !important; width: 100px !important; flex: 0 0 100px !important; height: 32px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="text"],
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form input[type="email"],
+  html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form textarea { font-size: 14px !important; }
+  html:not(#a1):not(#a2):not(#a3) body #ja-form ul.form-list li .btn-primary { margin-top: 8px !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+}
