@@ -249,3 +249,29 @@ html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form p { text-shadow: 
 @media (min-width: 992px) and (max-width: 1024px) {
   html:not(#a1):not(#a2):not(#a3) body #acm-slideshow-89 .slider-content { padding-top: 70px !important; }
 }
+
+/* ---------- 7) Numero in alto: più grande dentro lo stesso riquadro ----------
+   L'immagine ha molto bianco sopra e sotto: la facciamo riempire il riquadro
+   (tagliando solo il bianco) senza cambiare la misura del riquadro. */
+html:not(#a1):not(#a2):not(#a3) body .asor-numero-blu-forma:not([class*="--"]) img.asor-numero-blu-img,
+html:not(#a1):not(#a2):not(#a3) body .asor-numero-blu-forma.asor-numero-blu-forma--compact img.asor-numero-blu-img {
+  object-fit: cover !important; object-position: center 47% !important;
+}
+/* Il numero deve essere sempre cliccabile: in home la barra del menu (trasparente)
+   copriva la parte bassa del riquadro. Il riquadro va sopra la barra del menu. */
+@media (min-width: 992px) {
+  html:not(#a1):not(#a2):not(#a3) body #t3-header,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header > .container,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header .row,
+  html:not(#a1):not(#a2):not(#a3) body #t3-mainnav,
+  html:not(#a1):not(#a2):not(#a3) body #t3-mainnav .t3-navbar,
+  html:not(#a1):not(#a2):not(#a3) body #t3-mainnav .t3-megamenu { pointer-events: none !important; }
+  html:not(#a1):not(#a2):not(#a3) body #t3-header li,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header a,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header button,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header input,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header .dropdown-menu,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header .logo,
+  html:not(#a1):not(#a2):not(#a3) body #t3-header [class*="cta"] { pointer-events: auto !important; }
+}
+
