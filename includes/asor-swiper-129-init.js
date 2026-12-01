@@ -76,6 +76,18 @@
 
     clearEqualHeightOn129();
 
+    /* Dic 2026: le 4 schede sono sempre visibili insieme (griglia CSS in
+       asor-home-2026-12.css) su PC, tablet e telefono: niente carosello. */
+    var root129 = document.querySelector('#acm-features-129');
+    if (root129 && root129.classList.contains('asor-129-grid')) {
+      if (swiper129Instance && typeof swiper129Instance.destroy === 'function') {
+        swiper129Instance.destroy(true, true);
+        swiper129Instance = null;
+      }
+      root129.classList.add('asor-129-swiper-ready');
+      return;
+    }
+
     if (swiper129Instance && typeof swiper129Instance.destroy === 'function') {
       swiper129Instance.destroy(true, true);
       swiper129Instance = null;

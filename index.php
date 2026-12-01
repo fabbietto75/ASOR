@@ -31,10 +31,10 @@ $canonical_url = 'https://asor.info/';
             <div class="slider-content-inner container asor-hero-cedim">
               <img class="hero-logo asor-hero-logo" src="/images/Logo-ASOR-200px.png" alt="ASOR - Avvocati Solidali Riuniti – Avv. Domenico Martinelli" width="200" height="200" loading="eager" fetchpriority="high" decoding="async" />
               <h1 class="item-title">
-                <span class="asor-hero-brand">Avvocato Roma</span>
-                Parla con l&rsquo;Avvocato Martinelli
+                <span class="asor-hero-brand">A.SO.R</span>
+                Avvocati Solidali Riuniti
               </h1>
-              <p class="item-desc asor-pro-hero-sub"><strong>Avv. Domenico Martinelli</strong> &ndash; assistenza legale a Roma in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni. Primo contatto senza impegno.</p>
+              <p class="item-desc asor-pro-hero-sub"><strong>A.SO.R &ldquo;Avvocati Solidali Riuniti&rdquo;</strong> si avvale di esperti professionisti specializzati nelle varie branche del diritto ed offre consulenza ed assistenza legale di alto livello, in tempi rapidi ed a costi contenuti. I nostri avvocati risponderanno ad ogni vostro quesito consentendovi di risparmiare tempo e garantendo la massima professionalit&agrave;.</p>
               <div class="asor-pro-hero-ctas">
                 <a class="asor-pro-btn asor-pro-btn--gold" href="tel:+390686872978" data-asor-cta="call_hero" aria-label="Chiama l&#39;Avvocato Martinelli allo 06 86872978"><span class="asor-pro-ico" aria-hidden="true">&#9742;</span> Chiama 06 86872978</a>
                 <a class="asor-pro-btn asor-pro-btn--ghost" href="#ja_quicks_contact" data-asor-cta="form_hero">Richiedi di essere ricontattato</a>
@@ -66,7 +66,7 @@ $canonical_url = 'https://asor.info/';
 
 <div class="section-inner">
 
-	<div class="acm-features style-1" id="acm-features-129">
+	<div class="acm-features style-1 asor-129-grid" id="acm-features-129">
 		<div class="container">
 			<div class="relative">
 				<div class="swiper-container">
@@ -470,7 +470,7 @@ if ($asor_form_alert !== '') {
 
 
 <script data-cfasync="false" src="/includes/asor-home-swiper-init.js?v=20260604-perf-seo" defer></script>
-<script data-cfasync="false" src="/includes/asor-swiper-129-init.js?v=20260604-mobile-1slide" defer></script>
+<script data-cfasync="false" src="/includes/asor-swiper-129-init.js?v=20261201-griglia" defer></script>
 <?php include __DIR__ . "/includes/footer.php"; ?>
 </body>
 </html>
