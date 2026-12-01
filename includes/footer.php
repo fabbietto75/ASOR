@@ -63,6 +63,7 @@
 </footer>
 <!-- //FOOTER -->
 <?php include __DIR__ . '/asor-pro-cta.php'; ?>
+<script src="/includes/asor-assistente.js?v=20261201-1" data-wa="<?php echo htmlspecialchars(isset($asor_whatsapp_number) ? (string) $asor_whatsapp_number : '', ENT_QUOTES, 'UTF-8'); ?>" defer></script>
 
 
 <div id="redim-cookiehint-bottom">
