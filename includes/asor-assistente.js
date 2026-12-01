@@ -182,6 +182,8 @@
     '.asor-va__form button{border:0;background:var(--va-gold);color:#fff;border-radius:8px;padding:0 14px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer}' +
     '.asor-va__note{font-size:11px;color:var(--va-muted);text-align:center;padding:0 10px 8px;background:#fff}' +
     '@media (max-width:912px){.asor-va{right:12px;bottom:84px}.asor-va__launcher{padding:6px;}.asor-va__launcher-label{display:none}.asor-va__panel{position:fixed;right:8px;left:8px;bottom:80px;width:auto;max-width:none;height:min(560px,calc(100vh - 100px))}}' +
+    '@media (min-width:913px) and (max-width:1499px),(min-width:913px) and (max-height:859px){.asor-va__launcher{padding:6px}.asor-va__launcher .asor-va__launcher-label{display:none}.asor-va__launcher:hover .asor-va__launcher-label{display:inline;padding-right:10px}}' +
+    '.asor-va.is-attesa:not(.is-open){opacity:0;pointer-events:none;transform:translateY(12px)}.asor-va{transition:opacity .25s ease,transform .25s ease}' +
     '@media print{.asor-va{display:none!important}}';
 
   /* ---------- Interfaccia ---------- */
@@ -287,6 +289,16 @@
         chips(r.slice(1).map(function (x) { return { label: x.f.q, go: function () { me(x.f.q); rispondi(x.f); } }; }), 'asor-va__chip--q');
       }
     });
+    /* In home, su schermi stretti, il pulsante compare dopo aver iniziato a scorrere
+       (in apertura coprirebbe la quarta scheda delle aree legali). */
+    function attesa() {
+      var home = document.body.classList.contains('asor-home');
+      var w = window.innerWidth || 0;
+      root.classList.toggle('is-attesa', home && w > 912 && w < 1200 && (window.pageYOffset || 0) < 120);
+    }
+    attesa();
+    window.addEventListener('scroll', attesa, { passive: true });
+    window.addEventListener('resize', attesa);
     window.asorAssistenteApri = apri;
   }
 
