@@ -1,0 +1,250 @@
+.slideshow {
+  position: relative;
+  overflow: hidden;
+  background-color: #171717;
+}
+.slideshow .swiper-thumbs-wraper,
+.slideshow .swiper-container {
+  -webkit-transition: 700ms all;
+  -o-transition: 700ms all;
+  transition: 700ms all;
+  opacity: 1;
+  filter: alpha(opacity=100);
+}
+.slideshow .swiper-slide {
+  background-color: #171717;
+}
+.slideshow .img-bg {
+  opacity: 0.2;
+  filter: alpha(opacity=20);
+}
+.slideshow .img-bg img {
+  width: 100%;
+}
+.slideshow .slider-content-inner {
+  color: #ffffff;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.slideshow .slider-content-inner .item-title {
+  font-size: 90px;
+  color: #c29032;
+  margin-top: 0;
+}
+@media (max-width: 1281px) {
+  .slideshow .slider-content-inner .item-title {
+    font-size: 36px;
+  }
+}
+@media (max-width: 1199px) {
+  .slideshow .slider-content-inner .item-title {
+    font-size: 36px;
+  }
+}
+@media (max-width: 991px) {
+  .slideshow .slider-content-inner .item-title {
+    font-size: 30px;
+  }
+}
+@media (max-width: 767px) {
+  .slideshow .slider-content-inner .item-title {
+    font-size: 24px;
+  }
+}
+.slideshow .slider-content-inner .item-group {
+  font-size: 24px;
+}
+@media (max-width: 1199px) {
+  .slideshow .slider-content-inner .item-group {
+    font-size: 18px;
+  }
+}
+@media (max-width: 991px) {
+  .slideshow .slider-content-inner .item-group {
+    font-size: 14px;
+  }
+}
+.slideshow .slider-content-inner .item-desc {
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 26px;
+}
+.slideshow .slider-content-inner .group-action {
+  margin-top: 78px;
+}
+@media (max-width: 1199px) {
+  .slideshow .slider-content-inner .group-action {
+    margin-top: 52px;
+  }
+}
+@media (max-width: 991px) {
+  .slideshow .slider-content-inner .group-action {
+    margin-top: 39px;
+  }
+}
+@media (max-width: 767px) {
+  .slideshow .slider-content-inner .group-action {
+    margin-top: 26px;
+  }
+}
+@media (max-width: 480px) {
+  .slideshow .slider-content-inner .group-action {
+    display: none;
+  }
+}
+.slideshow .slider-content-inner .group-action .btn + .btn {
+  margin-left: 15px;
+}
+.slideshow .swiper-thumbs-wraper {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .slideshow .swiper-thumbs-wraper {
+    bottom: 26px;
+  }
+}
+.slideshow .swiper-thumbs-wraper .container {
+  position: relative;
+}
+.slideshow .swiper-thumbs-wraper .swiper-wrapper {
+  padding-top: 3px;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs {
+  display: flex;
+  -webkit-display: flex;
+  border-radius: 0;
+  height: 156px;
+  overflow: hidden;
+  -webkit-transition: all 200ms;
+  -o-transition: all 200ms;
+  transition: all 200ms;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs:before,
+.slideshow .swiper-thumbs-wraper .swiper-thumbs:after {
+  content: " ";
+  display: table;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs:after {
+  clear: both;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs span {
+  color: #c29032;
+  padding: 26px;
+  float: left;
+  max-width: 55%;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs:hover {
+  color: #ffffff;
+  cursor: pointer;
+  margin-top: -3px;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs:hover span {
+  color: #ffffff;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs .item-image {
+  float: right;
+  max-width: 45%;
+  height: 156px;
+}
+.slideshow .swiper-thumbs-wraper .swiper-thumbs .item-image img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+}
+.slideshow .swiper-button-white {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  left: 0;
+  top: 50%;
+  margin-top: -25px;
+}
+.slideshow .swiper-button-white.swiper-button-disabled {
+  opacity: 1;
+  filter: alpha(opacity=100);
+}
+.slideshow .swiper-button-white.swiper-button-next {
+  background: url(../../../../acm/slideshow/images/next_ltr.png) no-repeat center center #1e1e1e;
+  right: 0;
+  left: auto;
+}
+.slideshow .swiper-button-white.swiper-button-prev {
+  background: url(../../../../acm/slideshow/images/next_rtl.png) no-repeat center center #1e1e1e;
+}
+.slideshow .swiper-pagination {
+  bottom: auto;
+  left: 50%;
+  display: none;
+  transform: translateX(-50%);
+  -webkit-transform: translateX(-50%);
+  z-index: 1;
+}
+@media (max-width: 1199px) {
+  .slideshow .swiper-pagination {
+    display: block;
+  }
+}
+.slideshow .swiper-pagination .swiper-pagination-bullet {
+  background: #ffffff;
+  margin: 0 2.6px;
+}
+.slideshow .swiper-pagination .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background: #428bca;
+}
+.slideshow .slider-content-inner[data-type-animation="left-right"] .ja-animation {
+  transform: translateX(20%);
+  -webkit-transform: translateX(20%);
+  opacity: 0;
+  filter: alpha(opacity=0);
+  -webkit-transition: all 700ms;
+  -o-transition: all 700ms;
+  transition: all 700ms;
+}
+.slideshow .slider-content-inner[data-type-animation="bottom-top"] .ja-animation {
+  transform: translateY(50%);
+  -webkit-transform: translateY(50%);
+  opacity: 0;
+  filter: alpha(opacity=0);
+  -webkit-transition: all 700ms;
+  -o-transition: all 700ms;
+  transition: all 700ms;
+}
+.slideshow .swiper-slide-active .slider-content-inner[data-type-animation="bottom-top"] .ja-animation {
+  transform: translateY(0px);
+  -webkit-transform: translateY(0px);
+  opacity: 1;
+  filter: alpha(opacity=100);
+}
+.slideshow .swiper-slide-active .slider-content-inner[data-type-animation="left-right"] .ja-animation {
+  transform: translateX(0px);
+  -webkit-transform: translateX(0px);
+  opacity: 1;
+  filter: alpha(opacity=100);
+}
+.slideshow .swiper-slide-active .swiper-thumbs .item-title {
+  color: #428bca;
+}
+.slideshow .ja-animation[data-delay-transtion="1"] {
+  -webkit-transition-delay: 250ms !important;
+  
+  transition-delay: 250ms !important;
+}
+.slideshow .ja-animation[data-delay-transtion="2"] {
+  -webkit-transition-delay: 350ms !important;
+  
+  transition-delay: 350ms !important;
+}
+.slideshow .ja-animation[data-delay-transtion="3"] {
+  -webkit-transition-delay: 450ms !important;
+  
+  transition-delay: 450ms !important;
+}
+.slideshow .ja-animation[data-delay-transtion="4"] {
+  -webkit-transition-delay: 600ms !important;
+  
+  transition-delay: 600ms !important;
+}

@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Copia questo file in asor-contact-config.local.php (sul server, NON su GitHub)
+ * e inserisci le chiavi reali.
+ */
+return [
+    'recaptcha_site_key'  => 'INSERIRE_SITE_KEY',
+    'recaptcha_secret'    => 'INSERIRE_SECRET_KEY',
+    'captcha_hmac_secret' => 'INSERIRE_UNA_STRINGA_CASUALE_LUNGA',
+];

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Frammenti PHP condivisi: non servono in SERP
+Disallow: /includes/
+Disallow: /send-contact.php
+
+Sitemap: https://asor.info/sitemap.xml

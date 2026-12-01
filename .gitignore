@@ -1,0 +1,14 @@
+# Segreti: restano solo sul server e nei backup privati
+includes/asor-contact-config.local.php
+# Log del modulo contatti (possibili dati personali dei clienti)
+logs/
+*.log
+# Documenti interni (strategia Google Ads, piani)
+seo/
+# File di sistema / hosting / copie duplicate del Mac
+.ftpquota
+.well-known/
+.DS_Store
+* 2/
+* 2.*
+__testfonts/
