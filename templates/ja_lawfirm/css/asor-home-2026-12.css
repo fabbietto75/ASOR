@@ -1,0 +1,106 @@
+/* ==========================================================================
+   ASOR – modifiche home dicembre 2026 (Cavalieri Design)
+   1) Logo in apertura più grande
+   2) Voci del menu desktop più grandi
+   3) Le 4 schede "aree legali" sempre in fila, uguali su ogni schermo
+   Caricato per ultimo da includes/head.php: togliendo il <link> si torna
+   alla versione del 30/11/2026.
+   ========================================================================== */
+
+/* ---------- 1) Apertura home: logo e testo ---------- */
+html:not(#a1):not(#a2):not(#a3) body .asor-hero-cedim .asor-hero-logo {
+  width: 150px !important; height: auto !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-hero-cedim .asor-pro-hero-sub {
+  max-width: 1000px !important;
+}
+@media (max-width: 912px) {
+  html:not(#a1):not(#a2):not(#a3) body .asor-hero-cedim .asor-hero-logo { width: 110px !important; }
+}
+
+/* ---------- 2) Menu desktop: voci più grandi ---------- */
+@media (min-width: 992px) {
+  html:not(#a1):not(#a2):not(#a3) body .t3-megamenu > ul.level0 > li > a,
+  html:not(#a1):not(#a2):not(#a3) body .t3-megamenu > ul.level0 > li > span,
+  html:not(#a1):not(#a2):not(#a3) body .asor-pro-sticky__nav > ul.level0 > li > a,
+  html:not(#a1):not(#a2):not(#a3) body .asor-pro-sticky__nav > ul.level0 > li > span {
+    font-size: clamp(12.5px, 1.02vw, 16.5px) !important;
+    padding-left: clamp(6px, .7vw, 16px) !important;
+    padding-right: clamp(6px, .7vw, 16px) !important;
+  }
+}
+
+/* ---------- 3) Schede aree legali: sempre 4 in fila ---------- */
+/* Larghezza della fascia: come su un monitor Full HD (circa 1110 px),
+   più stretta sugli schermi piccoli, un po' più larga sui monitor molto grandi. */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .container {
+  width: min(94vw, max(1110px, 58vw)) !important;
+  max-width: none !important; padding-left: 0 !important; padding-right: 0 !important;
+  margin-left: auto !important; margin-right: auto !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-container {
+  overflow: visible !important; width: 100% !important; padding: 0 !important; margin: 0 !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-wrapper {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0 !important;
+  transform: none !important; width: 100% !important; height: auto !important;
+  box-sizing: border-box !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-slide,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-slide {
+  width: auto !important; min-width: 0 !important; max-width: none !important; margin: 0 !important; padding: 0 !important;
+  float: none !important; height: auto !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important;
+}
+/* Foto: 72% della scheda (come i 200 px su 278 px del Full HD) */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-photo {
+  width: 72% !important; max-width: none !important; margin: 0 auto !important;
+  overflow: hidden !important; line-height: 0 !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-photo a { display: block !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-photo img,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .features-image {
+  width: 100% !important; max-width: none !important; height: auto !important;
+  aspect-ratio: 200 / 175 !important; object-fit: cover !important; display: block !important; margin: 0 !important;
+}
+/* Fascia blu continua sotto le foto */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-label {
+  width: 100% !important; min-width: 0 !important; max-width: none !important; margin: 0 !important; box-sizing: border-box !important;
+  left: auto !important; right: auto !important; position: static !important; transform: none !important;
+  padding: clamp(14px, 1.6vw, 30px) 8px clamp(18px, 2vw, 38px) !important;
+  text-align: center !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-label .features-title {
+  margin: 0 !important; line-height: 1.25 !important;
+  font-size: clamp(13px, 1.1vw, 22px) !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-label .features-title a {
+  font-size: inherit !important; white-space: normal !important;
+}
+/* Niente frecce e pallini del vecchio carosello */
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-pagination,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-button-next,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-button-prev {
+  display: none !important;
+}
+
+/* Telefoni: 4 in fila sarebbero troppo piccole, quindi 2 + 2 */
+@media (max-width: 599px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .swiper-wrapper {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important; row-gap: 14px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-photo { width: 86% !important; }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .asor-129-label .features-title { font-size: 14px !important; }
+}
+
+/* Telefoni: la foto di sfondo dell'apertura arriva fino sotto la seconda fila di schede */
+@media (max-width: 599px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-slideshow-89 .img-bg {
+    top: 0 !important; bottom: -600px !important; height: auto !important; min-height: 0 !important; max-height: none !important; overflow: hidden !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #acm-slideshow-89 .img-bg img.asor-hero-lcp {
+    height: 100% !important; min-height: 100% !important; max-height: none !important; object-fit: cover !important;
+  }
+}
