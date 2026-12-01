@@ -4622,7 +4622,7 @@ html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero {
   overflow: hidden !important;
   min-height: clamp(300px, 36vw, 460px) !important;
   padding: clamp(18px, 3vw, 32px) clamp(12px, 3vw, 36px) !important;
-  background: transparent url("/asor-avvocato-martinelli/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
+  background: transparent url("/ASOR/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
 }
 html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero .hero-bg,
 html:not(.itemid-101.home) nav.wrap.t3-navhelper .container .custom .acm-hero .hero-bg {
@@ -5150,7 +5150,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-description{
 }
 /* Logo seconda fascia home — non sulla home statica (Safari non gestisce bene content:url su ::before) */
 #acm-features-92:not(.asor-home-storia-unica) h3.block-title:before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     width: 150px !important;
     max-width: 150px !important;
     margin-top: 7px;
@@ -6620,7 +6620,7 @@ body > #t3-footer.asor-footer {
     width: 56px;
     height: 56px;
     min-width: 56px;
-    background: url("/asor-avvocato-martinelli/templates/ja_lawfirm/images/logo.png") center center / contain no-repeat;
+    background: url("/ASOR/templates/ja_lawfirm/images/logo.png") center center / contain no-repeat;
     order: 1;
   }
 
@@ -7908,7 +7908,7 @@ html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero .hero-bg {
     transform: none;
     width: 30px;
     height: 30px;
-    background-image: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png");
+    background-image: url("/ASOR/images/logo-mobile-header-asor.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -8014,7 +8014,7 @@ html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero .hero-bg {
     transform: translateY(-50%);
     width: 44px;
     height: 44px;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat;
     border-radius: 50%;
     z-index: 2;
   }
@@ -8401,7 +8401,7 @@ html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero .hero-bg {
     z-index: 10001 !important;
     pointer-events: auto !important;
     border-radius: 50% !important;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
   }
 
   /* Mantiene rimosso il contenitore tra email e hamburger */
@@ -8660,7 +8660,7 @@ html:not(.itemid-101.home) nav.wrap.t3-navhelper .acm-hero .hero-bg {
     margin: 0 !important;
     z-index: 10020 !important;
     border-radius: 50% !important;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
   }
 
   .ja-topbar .topbar-left.pull-left .customtopbar-max912px .orari-e-email-max992px {
@@ -9970,7 +9970,7 @@ body.asor-home #ja-form .asor-home-form-visual {
       rgba(255, 255, 255, 0.92) 95%,
       #ffffff 100%
     ),
-    url("/asor-avvocato-martinelli/images/form-home-bilancia-stretta-mano.png");
+    url("/ASOR/images/form-home-bilancia-stretta-mano.png");
   background-size: cover;
   background-position: left center;
   background-repeat: no-repeat;
@@ -10112,7 +10112,7 @@ body.asor-home #ja-form #ac-submit {
   body.asor-home #ja-form {
     padding: 36px 15px 48px !important;
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.92)),
-      url("/asor-avvocato-martinelli/images/form-home-bilancia-stretta-mano.png") !important;
+      url("/ASOR/images/form-home-bilancia-stretta-mano.png") !important;
     background-size: cover !important;
     background-position: center center !important;
   }
@@ -10710,7 +10710,7 @@ body.asor-page-contatti .asor-contatti-map-caption {
     margin: 0 !important;
     transform: none !important;
     border-radius: 50% !important;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
   }
 
   body .ja-topbar .asor-mobile-numero-floating {
@@ -11406,7 +11406,7 @@ body.asor-page-contatti .asor-math-captcha-label {
     justify-self: start !important;
     align-self: center !important;
     border-radius: 50% !important;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
     z-index: 2 !important;
   }
 
@@ -11670,7 +11670,7 @@ body.asor-page-contatti .asor-math-captcha-label {
    ============================================================================= */
 body.asor-home.itemid-101 #ja-form {
   height: 670px;
-  background-image: url("/asor-avvocato-martinelli/images/scontro-automobilistico-fascia-contatti-home-ASOR-03.jpg");
+  background-image: url("/ASOR/images/scontro-automobilistico-fascia-contatti-home-ASOR-03.jpg");
   background-repeat: no-repeat;
   background-size: auto 100%;
   background-color: #fff !important;
@@ -11707,7 +11707,7 @@ body.asor-home.itemid-101 .asor-hero-seal {
 }
 
 body.asor-home.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before {
-  content: url("/asor-avvocato-martinelli/images/Logo-ASOR-200px.png");
+  content: url("/ASOR/images/Logo-ASOR-200px.png");
   text-align: center;
   margin-left: auto;
   margin-right: auto;
@@ -11730,7 +11730,7 @@ body.asor-home.itemid-101 #acm-slideshow-89 h1::before {
 
 /* Stesso selettore di Joomla: itemid-101 su <html> */
 html.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before {
-  content: url("/asor-avvocato-martinelli/images/Logo-ASOR-200px.png");
+  content: url("/ASOR/images/Logo-ASOR-200px.png");
   text-align: center;
   margin-left: auto;
   margin-right: auto;
@@ -11840,7 +11840,7 @@ html.itemid-101 #acm-slideshow-89 h1::before {
 }
 
 html.itemid-101 #acm-slideshow-89 .slider-content-inner.container::before {
-  content: url("/asor-avvocato-martinelli/images/Logo-ASOR-200px.png") !important;
+  content: url("/ASOR/images/Logo-ASOR-200px.png") !important;
   display: block !important;
   text-align: center;
   margin-left: auto;
@@ -12147,7 +12147,7 @@ html.itemid-101.home nav.wrap.t3-navhelper .acm-hero {
   overflow: hidden !important;
   min-height: clamp(300px, 36vw, 460px) !important;
   padding: clamp(18px, 3vw, 32px) clamp(12px, 3vw, 36px) !important;
-  background: transparent url("/asor-avvocato-martinelli/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
+  background: transparent url("/ASOR/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
 }
 
 html.itemid-101.home nav.wrap.t3-navhelper .acm-hero .hero-bg,

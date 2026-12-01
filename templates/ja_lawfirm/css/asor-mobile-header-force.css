@@ -200,7 +200,7 @@
     transform: none !important;
     z-index: 2 !important;
     grid-column: 1 !important;
-    background: url("/asor-avvocato-martinelli/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
+    background: url("/ASOR/images/logo-mobile-header-asor.png") center/cover no-repeat !important;
   }
 
   html body .ja-topbar .asor-mobile-numero-floating {

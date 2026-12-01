@@ -47,7 +47,7 @@ nav.t3-navhelper .asor-numero-blu-img,
 @media (min-width: 992px) {
   html.itemid-101 #acm-slideshow-89 .slider-content-inner.container:not(.asor-hero-cedim)::before,
   body.asor-home #acm-slideshow-89 .slider-content-inner.container:not(.asor-hero-cedim)::before {
-    content: url("/asor-avvocato-martinelli/images/Logo-ASOR-200px.png") !important;
+    content: url("/ASOR/images/Logo-ASOR-200px.png") !important;
   }
 }
 

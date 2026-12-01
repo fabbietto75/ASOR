@@ -3,7 +3,7 @@
  */
 html:not(.itemid-101.home) body nav.wrap.t3-navhelper .acm-hero,
 html body:not(.asor-home) nav.wrap.t3-navhelper .acm-hero {
-  background: transparent url("/asor-avvocato-martinelli/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
+  background: transparent url("/ASOR/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
 }
 
 html:not(.itemid-101.home) body nav.wrap.t3-navhelper .container .custom .acm-hero .hero-bg img {

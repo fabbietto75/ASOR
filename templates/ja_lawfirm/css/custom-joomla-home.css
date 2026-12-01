@@ -33,7 +33,7 @@ body{
 }
 /*logo in cima alla home (al di fuori dei mediaquery successivi)*/
 #acm-slideshow-89 .slider-content-inner.container:before{
-	content:url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+	content:url(/ASOR/images/Logo-ASOR-200px.png);
 	text-align:center;
 	margin-left:auto;
 	margin-right:auto;
@@ -95,11 +95,11 @@ body{
 }
 /*colore bottone dx slideshow*/
 #acm-slideshow-89 .swiper-button-white.swiper-button-next {
-    background: url(/asor-avvocato-martinelli/templates/ja_lawfirm/acm/slideshowimages/next_ltr.png) no-repeat center center #225377;
+    background: url(/ASOR/templates/ja_lawfirm/acm/slideshowimages/next_ltr.png) no-repeat center center #225377;
 }
 /*colore bottone sx slideshow*/
 #acm-slideshow-89 .swiper-button-white.swiper-button-prev {
-    background: url(/asor-avvocato-martinelli/templates/ja_lawfirm/acm/slideshowimages/next_rtl.png) no-repeat center center #225377;
+    background: url(/ASOR/templates/ja_lawfirm/acm/slideshowimages/next_rtl.png) no-repeat center center #225377;
 }
 /*sfondo numeri statistici*/
 .uber-stats .stats-list {
@@ -640,7 +640,7 @@ display:none !important;
 }
 /*sfondo riquadro*/
 .acm-features.style-2 .features-item{
-	background-image:url(/asor-avvocato-martinelli/images/Logo-AIRA-sfondo-riquadro-Ultime-novita.jpg)
+	background-image:url(/ASOR/images/Logo-AIRA-sfondo-riquadro-Ultime-novita.jpg)
 }
 
 /*fascia "Perché affidarsi a noi" in home*/
@@ -727,7 +727,7 @@ div#ja-form #ja_quicks_contact {
 }
 /*sfondo fascia modulo contatti valutazione del caso in home*/
 #ja-form{
-background-image: url('/asor-avvocato-martinelli/images/scontro-automobilistico-fascia-contatti-home-ASOR-03.jpg'); 
+background-image: url('/ASOR/images/scontro-automobilistico-fascia-contatti-home-ASOR-03.jpg'); 
 background-repeat: no-repeat;
 background-size: auto 100%;
 background-color: #fff !Important;
@@ -737,7 +737,7 @@ background-color: #fff !Important;
 /*******INIZIO SLIDESHOW FOOTER DELLA HOME***************/
 /*logo nel footer della home*/
 #acm-slideshow-130 .slider-content-inner.container::before{
-	content:url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+	content:url(/ASOR/images/Logo-ASOR-150px.png);
 	text-align:center;
 	margin-left:auto;
 	margin-right:auto;
@@ -905,7 +905,7 @@ div.ja-masthead {
     float: left;
     display: block;
     margin-left: -115px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -60px !important; /*era -20px*/
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -957,7 +957,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 0px;	
 }
 /*4 immagini anteprime articoli*/
@@ -969,7 +969,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -115px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -60px !important;/*era -20px*/
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1030,7 +1030,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 90px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1042,7 +1042,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -115px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -60px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1103,7 +1103,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 185px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1115,7 +1115,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -50px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -58px !important;/*era -20px*/
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1172,7 +1172,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 280px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1189,7 +1189,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -50px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -60px !important;/*era -30px*/
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine (era 245px)*/
@@ -1252,7 +1252,7 @@ height:670px;
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 280px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1276,7 +1276,7 @@ height:670px;
     float: left;
     display: block;
     margin-left: -50px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-110px.png) !important;
     margin-top: -60px !important; /*era -30px*/
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine (era 245px)*/
@@ -1332,7 +1332,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     width: 120%;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 280px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1356,7 +1356,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -50px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1420,7 +1420,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     width: 1430px;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 500px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1453,7 +1453,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -40px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1513,7 +1513,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     width: 1450px;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     margin-top: 500px !Important;	
 }
 /*4 immagini anteprime articoli*/
@@ -1546,7 +1546,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -40px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1603,7 +1603,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo ASOR*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 230px;	
 }
 /*allargamento immagine slideshow per estenderla sotto le scritte*/
@@ -1640,7 +1640,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -40px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1710,7 +1710,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
 }
 /*logo home*/
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 455px;	
 }
 /*allargamento immagine slideshow per estenderla sotto le scritte*/
@@ -1751,7 +1751,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -47px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1807,7 +1807,7 @@ swiper-container slideshow-top swiper-container-horizontal swiper-container-andr
 	margin-top: -55px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 130px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1845,7 +1845,7 @@ swiper-container slideshow-top swiper-container-horizontal swiper-container-andr
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -47px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -1909,7 +1909,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -290px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 140px;	
 }
 /*4 immagini anteprime articoli*/
@@ -1951,7 +1951,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -47px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2010,7 +2010,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -290px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 80px;	
 }
 /*4 immagini anteprime articoli*/
@@ -2041,7 +2041,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -47px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2106,7 +2106,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -310px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-150px.png);
+    content: url(/ASOR/images/Logo-ASOR-150px.png);
     margin-top: 40px;	
 }
 /*4 immagini anteprime articoli*/
@@ -2136,7 +2136,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -63px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2203,7 +2203,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -290px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png);
+    content: url(/ASOR/images/Logo-ASOR-85px.png);
     margin-top: -25px;
 	margin-bottom: 0px;	
 }
@@ -2267,7 +2267,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2375,7 +2375,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -290px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png);
+    content: url(/ASOR/images/Logo-ASOR-85px.png);
     margin-top: -25px;
 	margin-bottom: 0px;	
 }
@@ -2452,7 +2452,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2524,7 +2524,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -290px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png);
+    content: url(/ASOR/images/Logo-ASOR-85px.png);
     margin-top: -58px;
 	margin-bottom: 3px;	
 }
@@ -2601,7 +2601,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2678,7 +2678,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -330px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png);
+    content: url(/ASOR/images/Logo-ASOR-85px.png);
     margin-top: -66px;
 	margin-bottom: 3px;	
 }
@@ -2782,7 +2782,7 @@ line-height: 1.4;
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -2878,7 +2878,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -330px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-70px.png);
+    content: url(/ASOR/images/Logo-ASOR-70px.png);
     margin-top: -117px;
 	margin-bottom: 9px;	
 }
@@ -2985,7 +2985,7 @@ line-height: 1.4;
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -3098,7 +3098,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     margin-top: -330px !important;
 }
 #acm-slideshow-89 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-70px.png);
+    content: url(/ASOR/images/Logo-ASOR-70px.png);
     margin-top: -83px;
 	margin-bottom: 3px;	
 }
@@ -3204,7 +3204,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -28px !important;
 }
 /*diminuzione altezza seconda fascia blu testata sottopagine*/
@@ -3323,7 +3323,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -140px !important;
 }
 /*diminuzione altezza seconda fascia blu testata*/
@@ -3361,7 +3361,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-75px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-75px.png) !important;
     margin-top: -140px !important;
 }
 /*diminuzione altezza seconda fascia blu testata*/
@@ -3403,7 +3403,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-title {
     float: left;
     display: block;
     margin-left: -15px !important;
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-85px.png) !important;
+    content: url(/ASOR/images/Logo-ASOR-85px.png) !important;
     margin-top: -124px !important;
 }
 /*diminuzione altezza seconda fascia blu testata*/
@@ -4454,7 +4454,7 @@ width: 100%;
     margin-top: 220px !important;
 }
 #acm-slideshow-130 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png);
+    content: url(/ASOR/images/Logo-ASOR-110px.png);
 }
 /*titolo*/
 #acm-slideshow-130 h1{
@@ -4479,7 +4479,7 @@ width: 100%;
     width: 140%;
 }
 #acm-slideshow-130 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png);
+    content: url(/ASOR/images/Logo-ASOR-110px.png);
 }
 /*titolo*/
 #acm-slideshow-130 h1{
@@ -4503,7 +4503,7 @@ width: 100%;
     width: 250%;
 }
 #acm-slideshow-130 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png);
+    content: url(/ASOR/images/Logo-ASOR-110px.png);
 }
 /*titolo*/
 #acm-slideshow-130 h1{
@@ -4527,7 +4527,7 @@ width: 100%;
     width: 310%;
 }
 #acm-slideshow-130 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png);
+    content: url(/ASOR/images/Logo-ASOR-110px.png);
 }
 /*titolo*/
 #acm-slideshow-130 h1{
@@ -4551,7 +4551,7 @@ width: 100%;
     width: 390%;
 }
 #acm-slideshow-130 .slider-content-inner.container::before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-110px.png);
+    content: url(/ASOR/images/Logo-ASOR-110px.png);
 }
 /*titolo*/
 #acm-slideshow-130 h1{
@@ -4681,7 +4681,7 @@ div.ja-masthead .ja-masthead-detail .ja-masthead-description{
 }
 /* Logo seconda fascia — esclusa home statica (vedi asor-legacy-browser-fix.css) */
 #acm-features-92:not(.asor-home-storia-unica) h3.block-title:before {
-    content: url(/asor-avvocato-martinelli/images/Logo-ASOR-200px.png);
+    content: url(/ASOR/images/Logo-ASOR-200px.png);
     width: 150px !important;
     max-width: 150px !important;
     margin-top: 7px;
@@ -4867,7 +4867,7 @@ html.itemid-101.home nav.wrap.t3-navhelper .acm-hero {
   overflow: hidden !important;
   min-height: clamp(300px, 36vw, 460px) !important;
   padding: clamp(18px, 3vw, 32px) clamp(12px, 3vw, 36px) !important;
-  background: transparent url("/asor-avvocato-martinelli/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
+  background: transparent url("/ASOR/images/stretta-di-mano-cover.png") center center / cover no-repeat !important;
 }
 
 html.itemid-101.home nav.wrap.t3-navhelper .acm-hero .hero-bg,
