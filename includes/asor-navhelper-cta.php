@@ -23,7 +23,7 @@ define('ASOR_NAVHELPER_CTA_RENDERED', true);
 									<span class="icofont icofont-ui-dial-phone"></span>
 								</div>
 								<div class="hero-content-inner">
-									<div class="hero-line-1">Chiama l&rsquo;Avvocato Martinelli: ti seguiremo con chiarezza in ogni fase</div>
+									<div class="hero-line-1 asor-cta-brand"><span class="asor-cta-brand__mark">A.SO.R</span><span class="asor-cta-brand__name">Avvocati Solidali Riuniti</span></div>
 									<br>
 									<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include __DIR__ . '/numero-blu-header.php'; ?>
 									<p class="text-center asor-navhelper-cta-btn-wrap"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Richiedi di essere ricontattato</a></p>
