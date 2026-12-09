@@ -341,3 +341,86 @@ html:not(#a1):not(#a2):not(#a3) body .hero-line-1.asor-cta-brand .asor-cta-brand
   display: block !important; font-family: "Playfair Display", Georgia, "Times New Roman", serif !important; font-weight: 400 !important;
   font-size: clamp(24px, 2.6vw, 40px) !important; letter-spacing: .01em !important; line-height: 1.2 !important;
 }
+
+/* ---------- 11) Fascia "A.SO.R" prima del piè di pagina: a tutta larghezza anche su FAQ e articoli ---------- */
+html:not(#a1):not(#a2):not(#a3) body .t3-mainbody > nav.t3-navhelper.asor-navhelper-cta {
+  width: 100vw !important; max-width: 100vw !important; position: relative !important;
+  left: 50% !important; margin-left: -50vw !important; margin-right: 0 !important; margin-bottom: 0 !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .t3-mainbody:has(> nav.t3-navhelper.asor-navhelper-cta) { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+html:not(#a1):not(#a2):not(#a3) body { overflow-x: clip; }
+/* stessa resa della home su ogni pagina: foto piena, velo scuro sotto e testo sopra */
+html:not(#a1):not(#a2):not(#a3) body nav.asor-navhelper-cta .acm-hero > .container { position: relative !important; z-index: 2 !important; }
+html:not(#a1):not(#a2):not(#a3) body nav.asor-navhelper-cta .acm-hero .hero-bg img { opacity: 1 !important; filter: none !important; }
+@media (max-width: 767px) {
+  html:not(#a1):not(#a2):not(#a3) body nav.asor-navhelper-cta .btn-chiam-bottom {
+    width: 280px !important; max-width: 100% !important; font-size: 20px !important; letter-spacing: 1.2px !important; line-height: 26px !important;
+    justify-content: center !important; text-align: center !important;
+  }
+}
+
+/* ---------- 12) "Leggi anche": articoli collegati in fondo ad articoli e FAQ ----------
+   Fondo tra bianco e avorio con il logo ASOR appena accennato; colori del sito (blu #243b55, oro #c29032). */
+html:not(#a1):not(#a2):not(#a3) body section.asor-correlati {
+  position: relative !important; overflow: hidden !important; clear: both !important;
+  width: 100vw !important; max-width: 100vw !important; left: 50% !important; margin: 40px 0 0 -50vw !important;
+  padding: 64px 20px 72px !important; box-sizing: border-box !important;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f4ee 55%, #f3efe6 100%) !important;
+  border-top: 1px solid #ece6da !important;
+}
+html:not(#a1):not(#a2):not(#a3) body section.asor-correlati::before {
+  content: "" !important; position: absolute !important; z-index: 0 !important; pointer-events: none !important;
+  width: 460px !important; height: 460px !important; right: -90px !important; top: 50% !important; transform: translateY(-50%) !important;
+  background: url(../../../images/Logo-ASOR-200px.png) center / contain no-repeat !important; opacity: .06 !important; filter: grayscale(1) !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__inner { position: relative !important; z-index: 1 !important; max-width: 1140px !important; margin: 0 auto !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__kicker {
+  margin: 0 0 6px !important; text-align: center !important; color: #c29032 !important;
+  font-size: 13px !important; font-weight: 600 !important; letter-spacing: .16em !important; text-transform: uppercase !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__title {
+  margin: 0 0 36px !important; text-align: center !important; color: #1c2b3a !important;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif !important; font-weight: 400 !important;
+  font-size: clamp(30px, 3vw, 42px) !important; line-height: 1.2 !important; border: 0 !important; padding: 0 !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__title::after {
+  content: "" !important; display: block !important; width: 56px !important; height: 3px !important; background: #c29032 !important; margin: 14px auto 0 !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 28px !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card {
+  margin: 0 !important; background: #fff !important; border: 1px solid #e8e2d6 !important; border-radius: 6px !important; overflow: hidden !important;
+  box-shadow: 0 10px 28px rgba(28, 43, 58, .08) !important; transition: transform .25s ease, box-shadow .25s ease !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:hover { transform: translateY(-4px) !important; box-shadow: 0 16px 36px rgba(28, 43, 58, .14) !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__link { display: flex !important; flex-direction: column !important; height: 100% !important; text-decoration: none !important; color: inherit !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__img { display: block !important; aspect-ratio: 16 / 10 !important; overflow: hidden !important; background: #e9e4da !important; border-bottom: 3px solid #c29032 !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__img img {
+  width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; display: block !important; margin: 0 !important;
+  transition: transform .5s ease !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:hover .asor-correlati__img img { transform: scale(1.04) !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__body { display: flex !important; flex-direction: column !important; flex: 1 !important; padding: 20px 22px 22px !important; text-align: left !important; }
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__cat {
+  color: #c29032 !important; font-size: 12px !important; font-weight: 600 !important; letter-spacing: .12em !important; text-transform: uppercase !important; margin-bottom: 8px !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__name {
+  color: #1c2b3a !important; font-family: "Playfair Display", Georgia, "Times New Roman", serif !important;
+  font-size: 21px !important; line-height: 1.3 !important; margin-bottom: 18px !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__more {
+  margin-top: auto !important; color: #243b55 !important; font-size: 14px !important; font-weight: 600 !important; letter-spacing: .04em !important;
+}
+html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:hover .asor-correlati__more { color: #c29032 !important; }
+/* la fascia A.SO.R segue subito i riquadri */
+html:not(#a1):not(#a2):not(#a3) body section.asor-correlati + nav.asor-navhelper-cta { margin-top: 0 !important; }
+@media (max-width: 991px) {
+  html:not(#a1):not(#a2):not(#a3) body .asor-correlati__grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 20px !important; }
+  html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:nth-child(3) { display: none !important; }
+}
+@media (max-width: 599px) {
+  html:not(#a1):not(#a2):not(#a3) body section.asor-correlati { padding: 44px 16px 48px !important; margin-top: 28px !important; }
+  html:not(#a1):not(#a2):not(#a3) body section.asor-correlati::before { width: 300px !important; height: 300px !important; right: -110px !important; }
+  html:not(#a1):not(#a2):not(#a3) body .asor-correlati__grid { grid-template-columns: 1fr !important; gap: 18px !important; }
+  html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:nth-child(3) { display: block !important; }
+  html:not(#a1):not(#a2):not(#a3) body .asor-correlati__name { font-size: 19px !important; }
+}
