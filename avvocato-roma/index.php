@@ -9,7 +9,7 @@ $asor_landing = array(
   'h1' => '',
   'masthead' => 'Avvocato Roma',
   'cta_label' => 'Chiama ASOR',
-  'intro' => 'Cerchi un <strong>avvocato a Roma</strong>? L\'<strong>Avvocato Domenico Martinelli</strong> – ASOR Avvocati Solidali Riuniti offre assistenza legale chiara, concreta e tempestiva per privati, famiglie e lavoratori. Studio in <strong>Viale delle Medaglie d\'Oro 175, Roma</strong>. Telefono <a href="tel:+390686872978"><strong>06 86872978</strong></a>.',
+  'intro' => 'Cerchi un <strong>avvocato a Roma</strong>? <strong>ASOR – Avvocati Solidali Riuniti</strong> offre assistenza legale chiara, concreta e tempestiva per privati, famiglie e lavoratori. Studio in <strong>Viale delle Medaglie d\'Oro 175, Roma</strong>. Telefono <a href="tel:+390686872978"><strong>06 86872978</strong></a>.',
   'problema' => 'Chi cerca “avvocato Roma” ha un problema concreto e spesso urgente: vuole un professionista affidabile, non un elenco generico. Questa pagina ti orienta sulle aree di assistenza e su come contattare subito lo studio.',
   'per_chi' => 'Persone e famiglie di Roma e provincia che cercano un avvocato per questioni civili, familiari, di lavoro, debiti, incidenti o risarcimento danni.',
   'casi' => array(
