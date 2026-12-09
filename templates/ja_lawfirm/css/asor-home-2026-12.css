@@ -142,8 +142,12 @@ html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card-
 }
 html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--strada .features-icon { background-image: url(../../../images/home-novita/infortunistica-stradale.jpg) !important; }
 html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon { background-image: url(../../../images/home-novita/malasanita.jpg) !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--cittadinanza .features-icon { background-image: url(../../../images/home-novita/cittadinanza.jpg) !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--immigrazione .features-icon { background-image: url(../../../images/home-novita/immigrazione.jpg) !important; }
 html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--strada .features-icon.icofont-car::before,
-html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon.icofont-stethoscope::before { content: none !important; display: none !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon.icofont-stethoscope::before,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--cittadinanza .features-icon.icofont-id-card::before,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--immigrazione .features-icon.icofont-world::before { content: none !important; display: none !important; }
 @media (max-width: 991px) {
   html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before { font-size: 28px !important; line-height: 56px !important; }
   html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card.features-item.col-md-6 { display: block !important; }
