@@ -71,6 +71,7 @@ Studio a Roma: Viale delle Medaglie d&rsquo;Oro 175<br />
 	</div>
 </div>
 
+<?php include ASOR_SITE_ROOT . '/includes/asor-correlati.php'; ?>
 <?php include ASOR_SITE_ROOT . '/includes/asor-navhelper-cta.php'; ?>
 <?php include ASOR_SITE_ROOT . '/includes/footer.php'; ?>
 </body>

@@ -26,7 +26,7 @@ define('ASOR_NAVHELPER_CTA_RENDERED', true);
 									<div class="hero-line-1 asor-cta-brand"><span class="asor-cta-brand__mark">A.SO.R</span><span class="asor-cta-brand__name">Avvocati Solidali Riuniti</span></div>
 									<br>
 									<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include __DIR__ . '/numero-blu-header.php'; ?>
-									<p class="text-center asor-navhelper-cta-btn-wrap"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Richiedi di essere ricontattato</a></p>
+									<p class="text-center asor-navhelper-cta-btn-wrap"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>
 								</div>
 							</div>
 						</div>
