@@ -53,9 +53,16 @@ $cta_label = (string) ($L['cta_label'] ?? 'Chiama ASOR');
 
 <?php if ($h1 !== '') : ?>
 <header class="article-header clearfix">
+	<?php if (!empty($L['h1_brand'])) : ?>
+	<h1 class="article-title asor-h1-brand" itemprop="headline">
+		<span class="asor-h1-brand__mark">A.SO.R</span>
+		<span class="asor-h1-brand__name">Avvocati Solidali Riuniti</span>
+	</h1>
+	<?php else : ?>
 	<h1 class="article-title" itemprop="headline">
 		<?php echo htmlspecialchars($h1, ENT_QUOTES, 'UTF-8'); ?>
 	</h1>
+	<?php endif; ?>
 </header>
 <?php endif; ?>
 
