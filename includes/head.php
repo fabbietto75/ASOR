@@ -760,5 +760,5 @@ div#ja-form #ac-submit {
 </style>
 	<script>!function(e){"use strict";var t=function(t,n){var o,i=e.document,r=i.createElement("link");if(n)o=n;else{var a=(i.body||i.getElementsByTagName("head")[0]).childNodes;o=a[a.length-1]}var l=i.styleSheets;r.rel="stylesheet",r.href=t,r.media="only x",function e(t){if(i.body)return t();setTimeout(function(){e(t)})}(function(){o.parentNode.insertBefore(r,n?o:o.nextSibling)});var f=function(e){for(var t=r.href,n=l.length;n--;)if(l[n].href===t)return e();setTimeout(function(){f(e)})};return r.addEventListener&&r.addEventListener("load",function(){this.media="all"}),r.onloadcssdefined=f,f(function(){r.media="all"}),r};"undefined"!=typeof exports?exports.loadCSS=t:e.loadCSS=t}("undefined"!=typeof global?global:this);</script>
 <link href="/templates/ja_lawfirm/css/asor-pro-2026.css?v=20261130-menu3" rel="stylesheet" type="text/css" />
-<link href="/templates/ja_lawfirm/css/asor-home-2026-12.css?v=20261209-1" rel="stylesheet" type="text/css" />
+<link href="/templates/ja_lawfirm/css/asor-home-2026-12.css?v=20261209-2" rel="stylesheet" type="text/css" />
 </head>
