@@ -127,6 +127,23 @@ html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card 
 html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before {
   font-family: "IcoFont" !important; font-weight: normal !important; color: #fff !important; display: inline-block !important;
 }
+/* Riquadri un po' più piccoli (desktop 120 → 100 px) con foto a colori al posto dell'icona */
+@media (min-width: 992px) {
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon {
+    width: 100px !important; height: 100px !important; line-height: 100px !important; font-size: 50px !important;
+  }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before { font-size: 50px !important; line-height: 100px !important; }
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--strada .features-icon,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--cittadinanza .features-icon,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--immigrazione .features-icon {
+  background-size: cover !important; background-position: center !important; background-repeat: no-repeat !important;
+}
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--strada .features-icon { background-image: url(../../../images/home-novita/infortunistica-stradale.jpg) !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon { background-image: url(../../../images/home-novita/malasanita.jpg) !important; }
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--strada .features-icon.icofont-car::before,
+html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card--malasanita .features-icon.icofont-stethoscope::before { content: none !important; display: none !important; }
 @media (max-width: 991px) {
   html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0 .asor-94-card .features-icon::before { font-size: 28px !important; line-height: 56px !important; }
   html:not(#a1):not(#a2):not(#a3) body #acm-features-94 #features-0.asor-94-grid .asor-94-card.features-item.col-md-6 { display: block !important; }
