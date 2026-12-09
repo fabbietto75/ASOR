@@ -14,7 +14,8 @@ $page_keywords = (string) ($L['keywords'] ?? '');
 $canonical_url = (string) ($L['canonical'] ?? '');
 $faq_schema = $L['faq'] ?? array();
 $h1 = (string) ($L['h1'] ?? $page_title);
-$masthead = (string) ($L['masthead'] ?? $h1);
+$masthead_default = $h1 !== '' ? $h1 : $page_title;
+$masthead = (string) ($L['masthead'] ?? $masthead_default);
 $intro = (string) ($L['intro'] ?? '');
 $problema = (string) ($L['problema'] ?? '');
 $per_chi = (string) ($L['per_chi'] ?? '');
@@ -22,7 +23,7 @@ $casi = isset($L['casi']) && is_array($L['casi']) ? $L['casi'] : array();
 $documenti = isset($L['documenti']) && is_array($L['documenti']) ? $L['documenti'] : array();
 $metodo = isset($L['metodo']) && is_array($L['metodo']) ? $L['metodo'] : array();
 $related = isset($L['related']) && is_array($L['related']) ? $L['related'] : array();
-$cta_label = (string) ($L['cta_label'] ?? 'Chiama l\'Avvocato Martinelli');
+$cta_label = (string) ($L['cta_label'] ?? 'Chiama ASOR');
 ?>
 <?php include ASOR_SITE_ROOT . '/includes/head.php'; ?>
 <body>
@@ -50,18 +51,20 @@ $cta_label = (string) ($L['cta_label'] ?? 'Chiama l\'Avvocato Martinelli');
   <meta itemscope itemprop="mainEntityOfPage" itemType="https://schema.org/WebPage" itemid="<?php echo htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8'); ?>"/>
 	<meta itemprop="inLanguage" content="it-IT" />
 
+<?php if ($h1 !== '') : ?>
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
 		<?php echo htmlspecialchars($h1, ENT_QUOTES, 'UTF-8'); ?>
 	</h1>
 </header>
+<?php endif; ?>
 
 <section class="article-content clearfix" itemprop="articleBody">
 	<p style="text-align: justify;"><?php echo $intro; ?></p>
 
 	<div class="asor-pro-cta-box">
 		<div class="asor-pro-cta-box__text">
-			<strong>Parla subito con l&rsquo;Avv. Martinelli</strong>
+			<strong>Chiama ASOR</strong>
 			<span>Lun&ndash;Ven 09:00&ndash;20:30 &middot; Sab 09:00&ndash;13:00 &middot; Viale delle Medaglie d&rsquo;Oro 175, Roma</span>
 		</div>
 		<div class="asor-pro-cta-box__actions">
