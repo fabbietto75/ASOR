@@ -9,7 +9,7 @@ $root = __DIR__;
 
 if ($_SERVER['REQUEST_METHOD'] === 'GET' && preg_match('#^/(.+)\.php$#', $path, $m)
     && !preg_match('#(^|/)(index|send-contact)$#', $m[1]) && is_file("$root/{$m[1]}.php")
-    && !preg_match('#^(includes|libraries|plugins|modules|templates|media|scripts)/#', $m[1])) {
+    && !preg_match('#^(includes|libraries|plugins|modules|templates|media|scripts|gestionale)/#', $m[1])) {
     $qs = $_SERVER['QUERY_STRING'] ?? '';
     header('Location: /' . $m[1] . '.html' . ($qs !== '' ? "?$qs" : ''), true, 301);
     return true;

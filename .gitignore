@@ -12,3 +12,9 @@ seo/
 * 2/
 * 2.*
 __testfonts/
+# Gestionale: database con i dati dei clienti, impostazioni private e immagini caricate restano solo sul server
+gestionale/dati/*
+!gestionale/dati/.htaccess
+gestionale/lib/config.local.php
+gestionale/upload/*
+!gestionale/upload/.htaccess

@@ -424,3 +424,11 @@ html:not(#a1):not(#a2):not(#a3) body section.asor-correlati + nav.asor-navhelper
   html:not(#a1):not(#a2):not(#a3) body .asor-correlati__card:nth-child(3) { display: block !important; }
   html:not(#a1):not(#a2):not(#a3) body .asor-correlati__name { font-size: 19px !important; }
 }
+
+/* ===== 13. Banner del gestionale e pulsante WhatsApp ===== */
+html:not(#a1):not(#a2):not(#a3) body .asor-banner{width:100%;padding:28px 16px;background:#fff;text-align:center}
+html:not(#a1):not(#a2):not(#a3) body .asor-banner__in{max-width:970px;margin:0 auto}
+html:not(#a1):not(#a2):not(#a3) body .asor-banner img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 6px 22px rgba(28,43,58,.12)}
+html:not(#a1):not(#a2):not(#a3) body .asor-wa{position:fixed;right:18px;bottom:128px;z-index:9990;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:#25d366;color:#fff!important;font:600 15px/1 "Poppins",Arial,sans-serif;text-decoration:none!important;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:transform .15s}
+html:not(#a1):not(#a2):not(#a3) body .asor-wa:hover{transform:translateY(-2px)}
+@media (max-width:767px){html:not(#a1):not(#a2):not(#a3) body .asor-wa{padding:13px;bottom:118px;right:14px}html:not(#a1):not(#a2):not(#a3) body .asor-wa span{display:none}}

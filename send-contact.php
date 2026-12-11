@@ -118,6 +118,18 @@ $body = implode("\n", $bodyLines);
 
 $sent = asor_send_mail($to, $subject, $body, $from, $fromName, $email);
 
+// Gestionale: salva il contatto con la fonte della visita (non blocca mai l'invio)
+if (is_file(__DIR__ . '/gestionale/lib/hook-contatti.php')) {
+    require_once __DIR__ . '/gestionale/lib/hook-contatti.php';
+    g_salva_contatto_dal_sito([
+        'nome' => $nome, 'telefono' => $telefono, 'email' => $email, 'oggetto' => $oggetto, 'messaggio' => $messaggio,
+        'fonte' => clean_field((string) ($_POST['asor_fonte'] ?? '')),
+        'landing' => clean_field((string) ($_POST['asor_landing'] ?? '')),
+        'termine' => clean_field((string) ($_POST['asor_termine'] ?? '')),
+        'gclid' => preg_replace('/[^A-Za-z0-9_\-]/', '', (string) ($_POST['asor_gclid'] ?? '')),
+    ]);
+}
+
 $wantsCopy = !empty($_POST['email_copy']) && (string) $_POST['email_copy'] !== '0';
 
 if ($wantsCopy && $sent) {
