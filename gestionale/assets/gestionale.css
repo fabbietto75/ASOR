@@ -135,3 +135,4 @@ textarea{min-height:90px;resize:vertical}
   .g-top__site{display:none}
 }
 .g-btn:disabled,.g-btn[disabled]{opacity:.45;cursor:not-allowed}
+.g-kpi small b{display:inline;font-size:inherit;color:var(--blu)}

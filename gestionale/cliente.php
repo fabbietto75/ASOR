@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'nome' => trim((string) ($_POST['nome'] ?? '')),
         'telefono' => trim((string) ($_POST['telefono'] ?? '')),
         'email' => trim((string) ($_POST['email'] ?? '')),
-        'area' => in_array($_POST['area'] ?? '', G_AREE, true) ? $_POST['area'] : 'Altro',
+        'area' => in_array($_POST['area'] ?? '', g_aree(), true) ? $_POST['area'] : 'Altro',
         'provenienza' => in_array($_POST['provenienza'] ?? '', G_PROVENIENZE, true) ? $_POST['provenienza'] : 'Altro',
         'stato' => array_key_exists($_POST['stato'] ?? '', G_STATI) ? $_POST['stato'] : 'nuovo',
         'richiamare' => preg_match('/^\d{4}-\d{2}-\d{2}$/', $_POST['richiamare'] ?? '') ? $_POST['richiamare'] : '',
@@ -53,8 +53,8 @@ $tel = preg_replace('/\D/', '', (string) $c['telefono']);
 if ($tel !== '' && strlen($tel) <= 10) { $tel = '39' . $tel; }
 $avv = preg_replace('/\D/', '', g_get('tel_avvocato'));
 if ($avv !== '' && strlen($avv) <= 10) { $avv = '39' . $avv; }
-$msgCli = 'Buongiorno ' . trim((string) $c['nome']) . ', sono dello Studio ASOR – Avvocati Solidali Riuniti. La contattiamo in merito alla sua richiesta. Quando possiamo sentirci?';
-$msgAvv = "Nuovo contatto ASOR\n" . ($c['nome'] ?: 'Senza nome') . "\nTel: " . ($c['telefono'] ?: '-') . "\nArea: " . $c['area'] . "\nDa: " . $c['provenienza'];
+$msgCli = 'Buongiorno ' . trim((string) $c['nome']) . ', sono di ' . g_config()['nome_esteso'] . '. La contattiamo in merito alla sua richiesta. Quando possiamo sentirci?';
+$msgAvv = "Nuovo contatto " . g_config()['nome_sito'] . "\n" . ($c['nome'] ?: 'Senza nome') . "\nTel: " . ($c['telefono'] ?: '-') . "\nArea: " . $c['area'] . "\nDa: " . $c['provenienza'];
 
 g_head($id ? ($c['nome'] ?: 'Contatto senza nome') : 'Nuovo contatto', 'clienti');
 ?>
@@ -68,7 +68,7 @@ g_head($id ? ($c['nome'] ?: 'Contatto senza nome') : 'Nuovo contatto', 'clienti'
       <label class="g-f">Nome e cognome<input type="text" name="nome" value="<?= e($c['nome']) ?>" <?= isset($_GET['nuovo']) ? 'autofocus' : '' ?>></label>
       <label class="g-f">Telefono<input type="tel" name="telefono" value="<?= e($c['telefono']) ?>"></label>
       <label class="g-f">Email<input type="email" name="email" value="<?= e($c['email']) ?>"></label>
-      <label class="g-f">Area legale<select name="area"><?php foreach (G_AREE as $x): ?><option <?= $c['area'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select></label>
+      <label class="g-f">Area legale<select name="area"><?php foreach (g_aree() as $x): ?><option <?= $c['area'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select></label>
       <label class="g-f">Provenienza<select name="provenienza"><?php foreach (G_PROVENIENZE as $x): ?><option <?= $c['provenienza'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select></label>
       <label class="g-f">Stato<select name="stato"><?php foreach (G_STATI as $k => $l): ?><option value="<?= $k ?>" <?= $c['stato'] === $k ? 'selected' : '' ?>><?= e($l) ?></option><?php endforeach; ?></select></label>
       <label class="g-f">Da richiamare il<input type="date" name="richiamare" value="<?= e($c['richiamare']) ?>"></label>

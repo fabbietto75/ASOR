@@ -33,8 +33,8 @@ if ($tutti) {
 }
 // Pulsante WhatsApp gestito dal gestionale
 $wa = preg_replace('/\D/', '', g_get('tel_whatsapp'));
-if ($wa !== '' && g_get('wa_pulsante', '1') === '1') {
+if ($wa !== '' && g_get('wa_pulsante', (string) g_config()['wa_pulsante']) === '1') {
     if (strlen($wa) <= 10) { $wa = '39' . $wa; }
-    $out['wa'] = ['n' => $wa, 'msg' => g_get('wa_messaggio', 'Buongiorno, vorrei un primo colloquio con ASOR.')];
+    $out['wa'] = ['n' => $wa, 'msg' => g_get('wa_messaggio', (string) g_config()['wa_messaggio'])];
 }
 echo json_encode($out, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);

@@ -75,12 +75,12 @@ g_head('Impostazioni', 'impostazioni');
     <p class="g-sub">Numeri dello Studio. Il fisso può essere deviato sul cellulare dell'avvocato dall'operatore telefonico.</p>
     <form method="post" class="g-form"><?= g_csrf_field() ?><input type="hidden" name="azione" value="telefoni">
       <div class="g-form g-form--2">
-        <label class="g-f">Numero fisso dello Studio<input type="tel" name="tel_fisso" value="<?= e(g_get('tel_fisso', '06 86 872 978')) ?>"></label>
+        <label class="g-f">Numero fisso dello Studio<input type="tel" name="tel_fisso" value="<?= e(g_get('tel_fisso', (string) g_config()['tel_fisso'])) ?>"></label>
         <label class="g-f">Numero WhatsApp<input type="tel" name="tel_whatsapp" value="<?= e(g_get('tel_whatsapp')) ?>" placeholder="es. 333 1234567"></label>
         <label class="g-f full">Cellulare dell'avvocato <span class="g-hint">per gli avvisi dei nuovi contatti con un clic</span><input type="tel" name="tel_avvocato" value="<?= e(g_get('tel_avvocato')) ?>"></label>
       </div>
-      <label style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" name="wa_pulsante" value="1" <?= g_get('wa_pulsante', '1') === '1' ? 'checked' : '' ?>> Mostra il pulsante verde WhatsApp su tutto il sito</label>
-      <label class="g-f">Messaggio già scritto per chi apre WhatsApp dal sito<input type="text" name="wa_messaggio" value="<?= e(g_get('wa_messaggio', 'Buongiorno, vorrei un primo colloquio con ASOR.')) ?>"></label>
+      <label style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" name="wa_pulsante" value="1" <?= g_get('wa_pulsante', (string) g_config()['wa_pulsante']) === '1' ? 'checked' : '' ?>> Mostra il pulsante verde WhatsApp su tutto il sito</label>
+      <label class="g-f">Messaggio già scritto per chi apre WhatsApp dal sito<input type="text" name="wa_messaggio" value="<?= e(g_get('wa_messaggio', (string) g_config()['wa_messaggio'])) ?>"></label>
       <button class="g-btn">Salva</button>
     </form>
   </section>
@@ -91,7 +91,7 @@ g_head('Impostazioni', 'impostazioni');
       <label class="g-f">Chiave API di Claude <span class="g-hint"><?= $haKey ? '✅ inserita' : 'non inserita' ?></span><input type="password" name="claude_api_key" value="<?= $haKey ? '••••' : '' ?>" autocomplete="off" placeholder="sk-ant-…"></label>
       <?php if ($haKey): ?><label style="display:flex;gap:8px;align-items:center;font-size:13px"><input type="checkbox" name="togli" value="1"> Rimuovi la chiave</label><?php endif; ?>
       <label class="g-f">Modello<input type="text" name="claude_modello" value="<?= e(g_get('claude_modello', 'claude-sonnet-5-5')) ?>"></label>
-      <label class="g-f">Budget mensile Google Ads ASOR (€) <span class="g-hint">compare nel report</span><input type="number" name="budget_ads" min="0" step="50" value="<?= e(g_get('budget_ads', '500')) ?>"></label>
+      <label class="g-f">Budget mensile Google Ads <?= e(g_config()['nome_sito']) ?> (€) <span class="g-hint">compare nel report</span><input type="number" name="budget_ads" min="0" step="50" value="<?= e(g_get('budget_ads', (string) g_config()['budget_ads'])) ?>"></label>
       <button class="g-btn">Salva</button>
     </form>
   </section>

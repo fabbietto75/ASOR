@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /* ============================================================
-   Gestionale ASOR – nucleo: configurazione, database, accesso
+   Gestionale ASOR / CEDIM – nucleo: configurazione, database, accesso
    ============================================================ */
 
 define('G_ROOT', dirname(__DIR__));
@@ -20,6 +20,8 @@ function g_config(): array
     }
     return $c;
 }
+
+require_once __DIR__ . '/sito-' . preg_replace('/[^a-z]/', '', (string) g_config()['sito']) . '.php';
 
 /* ---------------- Database ---------------- */
 
@@ -53,7 +55,7 @@ function g_is_mysql(): bool
 
 function g_schema(PDO $pdo): void
 {
-    $ver = 3;
+    $ver = 4;
     try {
         $cur = (int) $pdo->query("SELECT valore FROM impostazioni WHERE chiave='schema'")->fetchColumn();
         if ($cur >= $ver) {
@@ -78,6 +80,8 @@ function g_schema(PDO $pdo): void
         "CREATE TABLE IF NOT EXISTS analisi (id $id, ts VARCHAR(20), da VARCHAR(10), a VARCHAR(10), motore VARCHAR(20), sintesi $long, json $long)$eng",
         "CREATE TABLE IF NOT EXISTS clienti (id $id, creato VARCHAR(20), aggiornato VARCHAR(20), nome $txt, telefono VARCHAR(40), email $txt, area VARCHAR(60), provenienza VARCHAR(40), stato VARCHAR(30) DEFAULT 'nuovo', richiamare VARCHAR(10), note $long, messaggio $long, gclid VARCHAR(200), stato_ts VARCHAR(20), valore REAL DEFAULT 0, landing $txt, termine $txt, vid VARCHAR(16))$eng",
         "CREATE TABLE IF NOT EXISTS parole (id $id, parola $txt, area VARCHAR(30), sito VARCHAR(10), tipo VARCHAR(20), corrispondenza VARCHAR(20), priorita VARCHAR(20), note $txt, stato VARCHAR(20) DEFAULT 'attiva', creato VARCHAR(20))$eng",
+        "CREATE TABLE IF NOT EXISTS ads_azioni (id $id, ts VARCHAR(20), tipo VARCHAR(30), testo $txt, esito $txt, ok INT DEFAULT 1)$eng",
+        "CREATE TABLE IF NOT EXISTS articoli (id $id, creato VARCHAR(20), aggiornato VARCHAR(20), stato VARCHAR(20) DEFAULT 'proposta', titolo $txt, slug $txt, parola $txt, parole $txt, tipo VARCHAR(20), area VARCHAR(40), motivo $long, meta_title $txt, meta_desc $txt, masthead $txt, corpo $long, faq $long, immagine $txt, url $txt, pubblicato_ts VARCHAR(20), motore VARCHAR(20))$eng",
         "CREATE TABLE IF NOT EXISTS banner (id $id, titolo $txt, immagine $txt, link $txt, posizione VARCHAR(20), attivo INT DEFAULT 1, dal VARCHAR(10), al VARCHAR(10), viste INT DEFAULT 0, clic INT DEFAULT 0, creato VARCHAR(20))$eng",
     ];
     foreach ($q as $sql) {
@@ -120,7 +124,7 @@ function g_session(): void
         return;
     }
     $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
-    session_name('asor_gest');
+    session_name('gest_' . preg_replace('/[^a-z]/', '', (string) g_config()['sito']));
     session_set_cookie_params(['lifetime' => 0, 'path' => '/gestionale/', 'secure' => $https, 'httponly' => true, 'samesite' => 'Strict']);
     session_start();
     if (!empty($_SESSION['uid']) && (time() - ($_SESSION['attivita'] ?? 0)) > 7200) {
@@ -279,7 +283,6 @@ function g_data_it(string $d): string
     return $t ? date('d/m/Y', $t) : $d;
 }
 
-const G_AREE = ['Incidenti stradali', 'Malasanità', 'Lavoro', 'Famiglia', 'Cittadinanza', 'Immigrazione', 'Recupero crediti', 'Sovraindebitamento', 'Diritto civile', 'Altro'];
 const G_STATI = [
     'nuovo' => 'Nuovo',
     'richiamato' => 'Richiamato',
@@ -293,21 +296,15 @@ const G_PROVENIENZE = ['Google Ads', 'Modulo sito', 'Telefono', 'Passaparola', '
 function g_area(string $testo): string
 {
     $t = mb_strtolower($testo);
-    $map = [
-        'Malasanità' => 'malasanit|medic|diagnos|chirurg|trasfusion|sanitar|ospedal|parto|infezion|errore-medico|errori medici',
-        'Incidenti stradali' => 'incident|stradal|sinistr|infortunistic|tamponament|omicidio-colposo|risarcimento-danni-auto|investit',
-        'Lavoro' => 'lavoro|licenzi|mobbing|tfr|contributi|dipendent',
-        'Famiglia' => 'famiglia|divorz|separazion|affid|mantenimento|eredit|successione',
-        'Cittadinanza' => 'cittadinanz',
-        'Immigrazione' => 'immigra|permesso|soggiorno|ricongiungiment|visto',
-        'Recupero crediti' => 'recupero-crediti|recupero crediti|decreto-ingiuntivo|decreto ingiuntivo|crediti',
-        'Sovraindebitamento' => 'sovraindebit|debiti|esdebitazion|pignorament',
-        'Diritto civile' => 'civile|contratt|condominio|sfratt|locazion',
-    ];
-    foreach ($map as $area => $re) {
+    foreach (sito_area_regex() as $area => $re) {
         if (preg_match('/' . $re . '/u', $t)) {
             return $area;
         }
     }
     return 'Generale';
+}
+
+function g_aree(): array
+{
+    return sito_aree();
 }

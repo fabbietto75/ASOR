@@ -8,7 +8,7 @@ $pdo = db();
 $f = [
     'cerca' => trim((string) ($_GET['cerca'] ?? '')),
     'stato' => array_key_exists($_GET['stato'] ?? '', G_STATI) ? $_GET['stato'] : '',
-    'area' => in_array($_GET['area'] ?? '', G_AREE, true) ? $_GET['area'] : '',
+    'area' => in_array($_GET['area'] ?? '', g_aree(), true) ? $_GET['area'] : '',
     'prov' => in_array($_GET['prov'] ?? '', G_PROVENIENZE, true) ? $_GET['prov'] : '',
 ];
 $w = [];
@@ -24,7 +24,7 @@ if (($_GET['esporta'] ?? '') === '1') {
     $q = $pdo->prepare('SELECT * FROM clienti' . $where . ' ORDER BY creato DESC');
     $q->execute($p);
     header('Content-Type: text/csv; charset=utf-8');
-    header('Content-Disposition: attachment; filename="contatti-asor-' . date('Y-m-d') . '.csv"');
+    header('Content-Disposition: attachment; filename="contatti-' . strtolower(g_config()['nome_sito']) . '-' . date('Y-m-d') . '.csv"');
     $o = fopen('php://output', 'w');
     fwrite($o, "\xEF\xBB\xBF");
     fputcsv($o, ['Data', 'Nome', 'Telefono', 'Email', 'Area', 'Provenienza', 'Stato', 'Da richiamare', 'Pagina di arrivo', 'Parola cercata', 'Note'], ';', '"', '');
@@ -53,7 +53,7 @@ g_head('Clienti e contatti', 'clienti');
   <form method="get" class="g-actions" style="margin-bottom:14px">
     <input type="hidden" name="stato" value="<?= e($f['stato']) ?>">
     <input type="text" name="cerca" value="<?= e($f['cerca']) ?>" placeholder="Cerca nome, telefono, email, note…" style="max-width:300px">
-    <select name="area" style="max-width:200px"><option value="">Tutte le aree</option><?php foreach (G_AREE as $x): ?><option <?= $f['area'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select>
+    <select name="area" style="max-width:200px"><option value="">Tutte le aree</option><?php foreach (g_aree() as $x): ?><option <?= $f['area'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select>
     <select name="prov" style="max-width:200px"><option value="">Tutte le provenienze</option><?php foreach (G_PROVENIENZE as $x): ?><option <?= $f['prov'] === $x ? 'selected' : '' ?>><?= e($x) ?></option><?php endforeach; ?></select>
     <button class="g-btn g-btn--ghost">Filtra</button>
     <a class="g-btn g-btn--ghost" href="?<?= e(http_build_query(array_merge($f, ['esporta' => 1]))) ?>">⬇ Esporta in Excel</a>

@@ -4,10 +4,14 @@ require __DIR__ . '/lib/bootstrap.php';
 require __DIR__ . '/lib/layout.php';
 require __DIR__ . '/lib/ads-csv.php';
 require __DIR__ . '/lib/claude.php';
+require __DIR__ . '/lib/gads.php';
 require __DIR__ . '/lib/parole-iniziali.php';
 g_require(['admin']);
 $pdo = db();
 g_parole_iniziali();
+if ($_SERVER['REQUEST_METHOD'] === 'GET') {
+    g_set('analisi_da_vedere', '0');
+}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     g_check_csrf();
@@ -46,19 +50,43 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $n = 0;
             foreach ((array) ($_POST['no'] ?? []) as $i) {
                 if ($x = $d['scartare'][(int) $i] ?? null) {
-                    $ins->execute([$x['parola'], 'Esclusa', 'ASOR', 'Suggerita', $x['corrispondenza'] ?? 'frase', '', mb_substr((string) $x['motivo'], 0, 250), 'esclusa', g_now()]);
+                    $ins->execute([$x['parola'], 'Esclusa', g_config()['nome_sito'], 'Suggerita', $x['corrispondenza'] ?? 'frase', '', mb_substr((string) $x['motivo'], 0, 250), 'esclusa', g_now()]);
                     $n++;
                 }
             }
             foreach ((array) ($_POST['si'] ?? []) as $i) {
                 if ($x = $d['nuove'][(int) $i] ?? null) {
-                    $ins->execute([$x['parola'], $x['area'] ?? g_area($x['parola']), 'ASOR', 'Suggerita', $x['corrispondenza'] ?? 'frase', 'A', mb_substr((string) $x['motivo'], 0, 250), 'da_inserire', g_now()]);
+                    $ins->execute([$x['parola'], $x['area'] ?? g_area($x['parola']), g_config()['nome_sito'], 'Suggerita', $x['corrispondenza'] ?? 'frase', 'A', mb_substr((string) $x['motivo'], 0, 250), 'da_inserire', g_now()]);
                     $n++;
                 }
             }
             $_SESSION['ads_testo'] = [(array) ($_POST['no'] ?? []), (array) ($_POST['si'] ?? []), (int) $an['id']];
-            g_flash($n . ' parole approvate. Ora copiale in Google Ads (istruzioni qui sotto).');
+            if (gads_collegato()) {
+                // invio automatico a Google Ads
+                $neg = $pos = [];
+                foreach ((array) ($_POST['no'] ?? []) as $i) {
+                    if ($x = $d['scartare'][(int) $i] ?? null) { $neg[] = [$x['parola'], $x['corrispondenza'] ?? 'frase']; }
+                }
+                foreach ((array) ($_POST['si'] ?? []) as $i) {
+                    if ($x = $d['nuove'][(int) $i] ?? null) { $pos[] = [$x['parola'], $x['corrispondenza'] ?? 'frase', (string) ($_POST['gruppo'][(int) $i] ?? '')]; }
+                }
+                try {
+                    $r1 = $neg ? gads_escludi($neg) : ['ok' => 0, 'errori' => []];
+                    $r2 = $pos ? gads_aggiungi($pos) : ['ok' => 0, 'errori' => []];
+                    $errori = array_merge($r1['errori'], $r2['errori']);
+                    $pdo->prepare("UPDATE parole SET stato='attiva' WHERE stato='da_inserire'")->execute();
+                    g_log('Inviate a Google Ads: ' . count($neg) . ' escluse, ' . count($pos) . ' nuove');
+                    g_flash('Inviate a Google Ads: ' . count($neg) . (count($neg) === 1 ? ' parola esclusa' : ' parole escluse') . ' e ' . $r2['ok'] . ($r2['ok'] === 1 ? ' parola nuova.' : ' parole nuove.') . ($errori ? ' Avvisi di Google: ' . implode(' · ', array_slice($errori, 0, 3)) : ''), $errori ? 'err' : 'ok');
+                    unset($_SESSION['ads_testo']);
+                    g_redirect('parole.php');
+                } catch (Throwable $e) {
+                    g_flash('Invio automatico non riuscito (' . $e->getMessage() . '). Puoi copiarle a mano qui sotto.', 'err');
+                }
+            } else {
+                g_flash($n . ' parole approvate. Ora copiale in Google Ads (istruzioni qui sotto).');
+            }
         }
+        g_set('analisi_da_vedere', '0');
         g_redirect('parole.php#incolla');
     }
     if ($az === 'aggiungi') {
@@ -66,7 +94,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($p !== '') {
             $esclusa = ($_POST['stato'] ?? '') === 'esclusa';
             $pdo->prepare('INSERT INTO parole (parola, area, sito, tipo, corrispondenza, priorita, note, stato, creato) VALUES (?,?,?,?,?,?,?,?,?)')
-                ->execute([$p, $esclusa ? 'Esclusa' : ($_POST['area'] ?: g_area($p)), 'ASOR', $esclusa ? 'Manuale' : ($_POST['tipo'] ?? 'Scelta avvocato'), 'frase', $esclusa ? '' : ($_POST['priorita'] ?? 'B'), '', $esclusa ? 'esclusa' : 'attiva', g_now()]);
+                ->execute([$p, $esclusa ? 'Esclusa' : ($_POST['area'] ?: g_area($p)), g_config()['nome_sito'], $esclusa ? 'Manuale' : ($_POST['tipo'] ?? 'Scelta avvocato'), 'frase', $esclusa ? '' : ($_POST['priorita'] ?? 'B'), '', $esclusa ? 'esclusa' : 'attiva', g_now()]);
             g_flash('Parola aggiunta alla mappa.');
         }
         g_redirect('parole.php?vista=mappa');
@@ -108,7 +136,7 @@ g_head('Claude: parole chiave', 'parole');
   <div class="g-card__head">
     <div><h2><?= $an['motore'] === 'claude' ? '✦ Analisi di Claude' : 'Analisi automatica' ?></h2>
       <p class="g-sub" style="margin:4px 0 0"><?= e(date('d/m/Y H:i', strtotime($an['ts']))) ?> · dati dal <?= g_data_it($an['da']) ?> al <?= g_data_it($an['a']) ?></p></div>
-    <button class="g-btn">Approva le selezionate e prepara per Google Ads</button>
+    <button class="g-btn"><?= gads_collegato() ? 'Approva e invia a Google Ads' : 'Approva le selezionate e prepara per Google Ads' ?></button>
   </div>
   <?php if (!empty($d['sintesi'])): ?><p class="g-note" style="font-size:15px;margin-bottom:18px"><?= nl2br(e($d['sintesi'])) ?></p><?php endif; ?>
   <div class="g-sugg">
@@ -121,7 +149,8 @@ g_head('Claude: parole chiave', 'parole');
       <?php if (empty($d['scartare'])): ?><p class="g-hint">Nessuno spreco evidente. 👍</p><?php endif; ?>
     </div>
     <div class="g-sugg__col g-sugg__col--new"><h3>💡 Nuove da provare <label class="g-hint" style="margin-left:auto"><input type="checkbox" data-seleziona=".sel-si"> tutte</label></h3>
-      <?php foreach ($d['nuove'] ?? [] as $i => $x): ?><label class="g-sugg__item"><input type="checkbox" class="sel-si" name="si[]" value="<?= $i ?>"><div><b><?= e(an_formato($x['parola'], $x['corrispondenza'] ?? 'frase')) ?></b><small><?= e($x['motivo'] ?? '') ?></small></div></label><?php endforeach; ?>
+      <?php $gruppi = gads_collegato() ? gads_gruppi_sito() : []; foreach ($d['nuove'] ?? [] as $i => $x): $gsel = $gruppi ? gads_gruppo_per($x['parola'], (string) ($x['area'] ?? '')) : ''; ?><label class="g-sugg__item"><input type="checkbox" class="sel-si" name="si[]" value="<?= $i ?>"><div><b><?= e(an_formato($x['parola'], $x['corrispondenza'] ?? 'frase')) ?></b><small><?= e($x['motivo'] ?? '') ?></small>
+        <?php if ($gruppi): ?><select name="gruppo[<?= $i ?>]" style="margin-top:6px;padding:4px 6px;font-size:12.5px"><option value="">Gruppo di annunci…</option><?php foreach ($gruppi as $g): ?><option value="<?= e($g['id']) ?>" <?= $g['id'] === $gsel ? 'selected' : '' ?>><?= e($g['nome']) ?></option><?php endforeach; ?></select><?php endif; ?></div></label><?php endforeach; ?>
     </div>
   </div>
   <?php if (!empty($d['budget'])): ?>
@@ -144,7 +173,7 @@ g_head('Claude: parole chiave', 'parole');
     <div><h3 style="font-size:15px;margin-bottom:8px">Parole escluse (<?= count($neg) ?>)</h3>
       <textarea id="neg" readonly rows="8" class="g-code" style="color:#f3e6cc"><?= e(implode("\n", $neg)) ?></textarea>
       <p class="g-actions" style="margin-top:8px"><a href="#" class="g-btn g-btn--sm" data-copia="#neg">Copia</a></p>
-      <ol class="g-steps" style="margin-top:10px"><li>Google Ads → Campagne → <b>Parole chiave → Parole chiave escluse</b>.</li><li>Pulsante <b>+</b>, scegli "Aggiungi alla campagna" (ASOR).</li><li>Incolla l'elenco e salva.</li></ol></div>
+      <ol class="g-steps" style="margin-top:10px"><li>Google Ads → Campagne → <b>Parole chiave → Parole chiave escluse</b>.</li><li>Pulsante <b>+</b>, scegli la campagna di questo sito.</li><li>Incolla l'elenco e salva.</li></ol></div>
     <div><h3 style="font-size:15px;margin-bottom:8px">Nuove parole chiave (<?= count($pos) ?>)</h3>
       <textarea id="pos" readonly rows="8" class="g-code" style="color:#f3e6cc"><?= e(implode("\n", $pos)) ?></textarea>
       <p class="g-actions" style="margin-top:8px"><a href="#" class="g-btn g-btn--sm" data-copia="#pos">Copia</a></p>
@@ -174,7 +203,7 @@ g_head('Claude: parole chiave', 'parole');
     <h2>Aggiungi parola</h2>
     <form method="post" class="g-form" style="margin-top:12px"><?= g_csrf_field() ?><input type="hidden" name="azione" value="aggiungi">
       <label class="g-f">Parola o frase<input type="text" name="parola" required></label>
-      <label class="g-f">Area<select name="area"><option value="">Riconosci da sola</option><?php foreach (array_merge(['Generale'], G_AREE) as $ar): ?><option><?= e($ar) ?></option><?php endforeach; ?></select></label>
+      <label class="g-f">Area<select name="area"><option value="">Riconosci da sola</option><?php foreach (array_merge(['Generale'], g_aree()) as $ar): ?><option><?= e($ar) ?></option><?php endforeach; ?></select></label>
       <label class="g-f">Tipo di ricerca<select name="tipo"><option>Urgente</option><option selected>Scelta avvocato</option><option>Informativa</option><option>Novità di legge</option></select></label>
       <label class="g-f">Priorità<select name="priorita"><option>A</option><option selected>B</option><option>C</option></select></label>
       <label class="g-f">Uso<select name="stato"><option value="attiva">Da usare</option><option value="esclusa">Da escludere</option></select></label>

@@ -18,3 +18,5 @@ gestionale/dati/*
 gestionale/lib/config.local.php
 gestionale/upload/*
 !gestionale/upload/.htaccess
+# Articoli pubblicati dal gestionale: esistono solo sul server
+includes/asor-articoli-gestionale.json

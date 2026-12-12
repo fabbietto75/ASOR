@@ -17,22 +17,22 @@ if ($dato === '') {
     }
 }
 if ($token === '' || !hash_equals($token, $dato)) {
-    header('WWW-Authenticate: Basic realm="ASOR"');
+    header('WWW-Authenticate: Basic realm="Gestionale"');
     http_response_code(401);
     exit('Accesso negato');
 }
 
 $nomi = [
-    'nuovo' => g_get('conv_contatto', 'ASOR - Contatto'),
-    'appuntamento' => g_get('conv_appuntamento', 'ASOR - Appuntamento'),
-    'cliente' => g_get('conv_cliente', 'ASOR - Cliente'),
+    'nuovo' => g_get('conv_contatto', g_config()['nome_sito'] . ' - Contatto'),
+    'appuntamento' => g_get('conv_appuntamento', g_config()['nome_sito'] . ' - Appuntamento'),
+    'cliente' => g_get('conv_cliente', g_config()['nome_sito'] . ' - Cliente'),
 ];
 $dal = date('Y-m-d', strtotime('-89 days'));
 $q = db()->prepare("SELECT gclid, stato, creato, stato_ts, valore FROM clienti WHERE gclid IS NOT NULL AND gclid <> '' AND substr(creato,1,10) >= ? ORDER BY creato");
 $q->execute([$dal]);
 
 header('Content-Type: text/csv; charset=utf-8');
-header('Content-Disposition: inline; filename="conversioni-asor.csv"');
+header('Content-Disposition: inline; filename="conversioni.csv"');
 $o = fopen('php://output', 'w');
 fwrite($o, "Parameters:TimeZone=Europe/Rome\n");
 fputcsv($o, ['Google Click ID', 'Conversion Name', 'Conversion Time', 'Conversion Value', 'Conversion Currency'], ',', '"', '');

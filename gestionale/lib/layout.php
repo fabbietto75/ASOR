@@ -8,6 +8,7 @@ function g_menu(): array
         'visite' => ['Visite al sito', 'M3 3v18h18v-2H5V3zm4 12 4-4 3 3 5-6 1.4 1.4L14 16l-3-3-2.6 2.6z', ['admin']],
         'campagne' => ['Campagne Google Ads', 'M12 2 1 21h22zm0 4.5L19.5 19h-15z', ['admin']],
         'parole' => ['Claude: parole chiave', 'M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2zm-3 18h6v2H9z', ['admin']],
+        'articoli' => ['Articoli e pagine', 'M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4zm13-1 3-3 1.4 1.4L17 18l-2.4-2.4L16 14.2z', ['admin']],
         'clienti' => ['Clienti e contatti', 'M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.3 0-7 1.2-7 3.5V19h7v-2.5c0-.9.4-1.8 1-2.5a10 10 0 0 0-1-.1zm8 0c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z', ['admin', 'segreteria']],
         'banner' => ['Banner', 'M3 5h18v14H3zm2 2v10h14V7zm2 8 3-4 2 3 2-2 3 3z', ['admin']],
         'report' => ['Report da inviare', 'M6 2h9l5 5v15H6zm8 1.5V8h4.5zM8 12h8v2H8zm0 4h8v2H8z', ['admin']],
@@ -33,17 +34,18 @@ function g_head(string $titolo, string $attiva): void
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title><?= e($titolo) ?> · Gestionale <?= e($cfg['nome_sito']) ?></title>
-<link rel="icon" href="assets/logo-asor.png">
+<link rel="icon" href="<?= e($cfg['logo']) ?>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css?family=Playfair+Display:600|Poppins:400,600,700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/gestionale.css?v=3">
+<link rel="stylesheet" href="assets/gestionale.css?v=4">
+<style>:root{--blu:<?= e($cfg['colore_blu']) ?>;--oro:<?= e($cfg['colore_oro']) ?>}</style>
 </head>
 <body>
 <div class="g-app">
   <aside class="g-side" id="g-side">
     <a class="g-brand" href="index.php">
-      <img src="assets/logo-asor.png" alt="" width="40" height="40">
-      <span><b>A.SO.R</b><small>Gestionale</small></span>
+      <img src="<?= e($cfg['logo']) ?>" alt="" width="40" height="40">
+      <span><b><?= e($cfg['marchio']) ?></b><small>Gestionale</small></span>
     </a>
     <nav class="g-nav">
       <?php foreach (g_menu() as $k => [$label, $ic, $ruoli]):
@@ -64,6 +66,7 @@ function g_head(string $titolo, string $attiva): void
     </header>
     <main class="g-content">
     <?php if ($flash): ?><div class="g-flash g-flash--<?= e($flash[1]) ?>"><?= e($flash[0]) ?></div><?php endif;
+    if ($u['ruolo'] === 'admin' && $attiva !== 'parole' && g_get('analisi_da_vedere') === '1'): ?><div class="g-flash g-flash--ok">✦ È pronta la nuova analisi settimanale delle parole chiave. <a href="parole.php"><b>Guardala e approvala →</b></a></div><?php endif;
 }
 
 function g_foot(): void
@@ -72,7 +75,7 @@ function g_foot(): void
     </main>
   </div>
 </div>
-<script src="assets/gestionale.js?v=3"></script>
+<script src="assets/gestionale.js?v=4"></script>
 </body>
 </html><?php
 }

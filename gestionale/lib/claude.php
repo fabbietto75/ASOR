@@ -25,7 +25,7 @@ function claude_chiedi(string $sistema, string $messaggio, int $maxTok = 4000): 
         'system' => $sistema,
         'messages' => [['role' => 'user', 'content' => $messaggio]],
     ], JSON_UNESCAPED_UNICODE);
-    $ch = curl_init('https://api.anthropic.com/v1/messages');
+    $ch = curl_init(getenv('G_CLAUDE_URL') ?: 'https://api.anthropic.com/v1/messages'); // G_CLAUDE_URL solo per le prove in locale
     curl_setopt_array($ch, [
         CURLOPT_POST => true,
         CURLOPT_POSTFIELDS => $body,
@@ -153,10 +153,8 @@ function an_claude(array $fonte, array $esiti, array $regole): array
     foreach (g_parole_escluse() as $g => $l) {
         $esc[] = $g . ': ' . implode(', ', $l);
     }
-    $sistema = 'Sei un esperto di Google Ads per studi legali italiani. Lavori per ASOR – Avvocati Solidali Riuniti, studio legale a Roma '
-        . '(aree: incidenti stradali, malasanità, lavoro, famiglia, cittadinanza, immigrazione, debiti/sovraindebitamento, recupero crediti, diritto civile). '
-        . 'La malasanità come associazione è seguita da un altro sito (CEDIM): per ASOR va bene solo "avvocato malasanità roma" e simili. '
-        . 'Obiettivo: più telefonate utili allo Studio con un budget limitato (circa 500 euro al mese). '
+    $sistema = 'Sei un esperto di Google Ads per studi legali e associazioni di tutela italiani. Lavori per: ' . g_config()['profilo'] . ' '
+        . 'Obiettivo: più telefonate utili allo Studio con un budget limitato (circa ' . (int) g_get('budget_ads', (string) g_config()['budget_ads']) . ' euro al mese). '
         . 'Rispetta il codice deontologico forense: niente parole come "gratis", "il migliore", promesse di risultato. '
         . 'Rispondi SOLO con un oggetto JSON valido, senza testo prima o dopo.';
     $msg = "Dati Google Ads dal {$imp['da']} al {$imp['a']} (foglio: " . (ADS_TIPI[$imp['tipo']] ?? $imp['tipo']) . ").\n"

@@ -1,6 +1,6 @@
 <?php
 /** Elenco articoli per i riquadri "Leggi anche" (generato da scripts, modificabile a mano). */
-return array(
+$__asor_art = array(
   array('u'=>'/articoli/diritto-civile/64-sfratto-per-morosita-una-guida-rapida.html','t'=>'Sfratto per morosità: una guida rapida','img'=>'/images/blog/sfratto-da-casa-per-morosita---h480px.jpg','cat'=>'Diritto civile','topic'=>'civile','guida'=>false),
   array('u'=>'/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html','t'=>'Recuperare un credito in 4 passi','img'=>'/images/blog/recuperare-il-credito.jpg','cat'=>'Diritto civile','topic'=>'debiti','guida'=>false),
   array('u'=>'/articoli/diritto-civile/66-che-differenza-c-e-tra-separazione-e-divorzio.html','t'=>'Che differenza c\'è tra separazione e divorzio','img'=>'/images/blog/differenza-fra-separazione-e-divorzio.jpg','cat'=>'Diritto civile','topic'=>'famiglia','guida'=>false),
@@ -49,3 +49,9 @@ return array(
   array('u'=>'/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html','t'=>'Come funziona il sovraindebitamento per un privato a Roma','img'=>'/images/blog/Le-famiglie-possono-liberarsi-dei-debiti.png','cat'=>'Sovraindebitamento','topic'=>'debiti','guida'=>true),
   array('u'=>'/avvocato-malasanita-roma/','t'=>'Malasanità: errori medici e risarcimento, cosa sapere','img'=>'/images/home-novita/malasanita.jpg','cat'=>'Malasanità','topic'=>'malasanita','guida'=>true),
 );
+// Articoli pubblicati dal gestionale (scritti con Claude e approvati dallo Studio)
+$__asor_g = is_readable(__DIR__ . '/asor-articoli-gestionale.json') ? json_decode((string) file_get_contents(__DIR__ . '/asor-articoli-gestionale.json'), true) : null;
+if (is_array($__asor_g)) {
+  $__asor_art = array_merge(array_values($__asor_g), $__asor_art);
+}
+return $__asor_art;

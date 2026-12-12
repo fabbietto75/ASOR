@@ -129,7 +129,7 @@ if ($vista === 'riepilogo'):
         <?= g_kpi(num($daAds['cli']), 'Clienti da Ads', $daAds['cli'] ? 'Costo per cliente <b>' . euro($t['c'] / $daAds['cli'], 0) . '</b>' : '') ?>
       </div>
       <div class="g-grid g-grid--2">
-        <section class="g-card"><h2>Per campagna</h2><p class="g-sub">ASOR e CEDIM hanno campagne separate.</p>
+        <section class="g-card"><h2>Per campagna</h2><p class="g-sub">Le campagne collegate a questo sito.</p>
           <table class="g-table"><thead><tr><th>Campagna</th><th class="n">Clic</th><th class="n">Spesa</th><th class="n">Conv.</th><th class="n">€/conv.</th></tr></thead><tbody>
           <?php foreach ($camp as $r): ?><tr><td><b><?= e($r['campagna'] ?: '–') ?></b></td><td class="n"><?= num((float) $r['k']) ?></td><td class="n"><?= euro((float) $r['c'], 0) ?></td><td class="n"><?= num((float) $r['cv'], 0) ?></td><td class="n"><?= $r['cv'] > 0 ? euro($r['c'] / $r['cv'], 0) : '–' ?></td></tr><?php endforeach; ?>
           </tbody></table></section>

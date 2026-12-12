@@ -48,3 +48,7 @@ try {
 } catch (Throwable $e) {
 }
 http_response_code(204);
+
+// lavori automatici (Google Ads, analisi settimanale) dopo aver risposto al browser
+require_once __DIR__ . '/lib/automazioni.php';
+g_automazioni_in_coda();

@@ -67,8 +67,8 @@ $mesi = ['', 'gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'lugl
 $titoloPer = (date('Y-m-01', strtotime($da)) === $da && date('Y-m-t', strtotime($da)) === $a) ? ucfirst($mesi[(int) date('n', strtotime($da))]) . ' ' . date('Y', strtotime($da)) : 'Dal ' . g_data_it($da) . ' al ' . g_data_it($a);
 ?><!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex">
-<title>Report ASOR – <?= e($titoloPer) ?></title>
-<link rel="stylesheet" href="assets/gestionale.css?v=3">
+<title>Report <?= e(g_config()['nome_sito']) ?> – <?= e($titoloPer) ?></title>
+<link rel="stylesheet" href="assets/gestionale.css?v=4"><style>:root{--blu:<?= e(g_config()['colore_blu']) ?>;--oro:<?= e(g_config()['colore_oro']) ?>}</style>
 <style>
   @page{size:A4;margin:14mm 14mm 16mm}
   body{background:#e9e4da}
@@ -94,8 +94,8 @@ $titoloPer = (date('Y-m-01', strtotime($da)) === $da && date('Y-m-t', strtotime(
 <div class="r-bar"><span>Anteprima del report · <?= e($titoloPer) ?></span><button class="g-btn g-btn--oro" onclick="window.print()">Salva in PDF</button></div>
 <div class="r-page">
   <div class="r-head">
-    <img src="assets/logo-asor.png" width="62" height="62" alt="">
-    <div><h1>A.SO.R</h1><p>Avvocati Solidali Riuniti · Report attività online</p></div>
+    <img src="<?= e(g_config()['logo']) ?>" width="62" height="62" alt="">
+    <div><h1><?= e(g_config()['marchio']) ?></h1><p><?= e(g_config()['sottotitolo']) ?> · Report attività online</p></div>
     <div class="r-per"><span class="g-hint">Periodo</span><b><?= e($titoloPer) ?></b></div>
   </div>
 
@@ -156,6 +156,6 @@ $titoloPer = (date('Y-m-01', strtotime($da)) === $da && date('Y-m-t', strtotime(
   <p style="font-size:13.5px;white-space:pre-wrap;margin:0"><?= e($note) ?></p>
   <?php endif; ?>
 
-  <div class="r-foot"><span>Fabio – Cavalieri Design · report generato dal gestionale ASOR il <?= date('d/m/Y') ?></span><span>Dati misurati senza cookie; nessun dato personale dei clienti</span></div>
+  <div class="r-foot"><span>Fabio – Cavalieri Design · report generato dal gestionale <?= e(g_config()['nome_sito']) ?> il <?= date('d/m/Y') ?></span><span>Dati misurati senza cookie; nessun dato personale dei clienti</span></div>
 </div>
 </body></html>

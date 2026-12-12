@@ -69,7 +69,7 @@ g_head('Banner', 'banner');
       <div class="g-form g-form--2"><label class="g-f">Dal<input type="date" name="dal"></label><label class="g-f">Al<input type="date" name="al"></label></div>
       <button class="g-btn g-btn--oro">Pubblica</button>
     </form>
-    <p class="g-note" style="margin-top:16px">Per uno studio legale consigliamo banner sui servizi di ASOR e CEDIM. Pubblicità di altre aziende va valutata con l'avvocato (decoro professionale).</p>
+    <p class="g-note" style="margin-top:16px">Consigliamo banner sui servizi e sulle iniziative dello Studio e dell'associazione. Pubblicità di altre aziende va valutata con l'avvocato (decoro professionale).</p>
   </section>
   <section class="g-card">
     <h2>Banner</h2>
