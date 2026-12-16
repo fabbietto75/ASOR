@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato Roma | Avv. Domenico Martinelli – ASOR Studio Legale',
-  'description' => 'Avvocato a Roma: Avv. Domenico Martinelli – ASOR. Assistenza legale per privati e famiglie in civile, famiglia, lavoro, sovraindebitamento e risarcimento. Chiama 06 86872978. Viale delle Medaglie d\'Oro 175.',
-  'keywords' => 'avvocato Roma, avvocato a Roma, studio legale Roma, avvocato Domenico Martinelli, ASOR avvocati Roma, consulenza legale Roma, avvocato vicino a me Roma',
+  'title' => 'Avvocato Roma | ASOR – Avvocati Solidali Riuniti Studio Legale',
+  'description' => 'Avvocato a Roma: ASOR – Avvocati Solidali Riuniti. Assistenza legale per privati e famiglie in civile, famiglia, lavoro, sovraindebitamento e risarcimento. Chiama 06 86872978. Viale delle Medaglie d\'Oro 175.',
+  'keywords' => 'avvocato Roma, avvocato a Roma, studio legale Roma, ASOR avvocati Roma, consulenza legale Roma, avvocato vicino a me Roma',
   'canonical' => 'https://asor.info/avvocato-roma/',
   'h1' => '',
   'masthead' => 'Avvocato Roma',
@@ -28,15 +28,15 @@ $asor_landing = array(
     'Chiami il 06 86872978 oppure richiedi di essere ricontattato',
     'Indichi l\'area del problema (famiglia, lavoro, debiti, incidente…)',
     'Ricevi una prima valutazione e i documenti utili',
-    'Se procedi, l\'Avvocato Martinelli e lo studio ti accompagnano nelle fasi successive'
+    'Se procedi, gli avvocati ASOR ti accompagnano nelle fasi successive'
   ),
   'faq' => array(
     array(
       'question' => 'Dove trovo un avvocato a Roma con orari serali?',
-      'answer' => 'Lo studio ASOR dell\'Avvocato Domenico Martinelli riceve a Roma in Viale delle Medaglie d\'Oro 175. Orari: lunedì–venerdì 09:00–20:30 e sabato 09:00–13:00.'
+      'answer' => 'Lo studio ASOR riceve a Roma in Viale delle Medaglie d\'Oro 175. Orari: lunedì–venerdì 09:00–20:30 e sabato 09:00–13:00.'
     ),
     array(
-      'question' => 'Posso parlare direttamente con l\'Avvocato Martinelli?',
+      'question' => 'Posso parlare direttamente con un avvocato?',
       'answer' => 'Sì. Il primo contatto telefonico è il canale principale: 06 86872978. I dettagli riservati si affrontano a voce, non nel form online.'
     ),
     array(
@@ -45,11 +45,11 @@ $asor_landing = array(
     ),
     array(
       'question' => 'ASOR è uno studio legale a Roma?',
-      'answer' => 'Sì. ASOR (Avvocati Solidali Riuniti) è lo studio; l\'Avvocato Domenico Martinelli ne è il riferimento professionale.'
+      'answer' => 'Sì. ASOR – Avvocati Solidali Riuniti è uno studio legale a Roma, con avvocati e professionisti dedicati alle diverse aree del diritto.'
     )
   ),
   'related' => array(
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Pagina Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/avvocato-del-lavoro-roma/', 'label' => 'Avvocato del lavoro Roma'),
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
     array('href' => '/avvocato-sovraindebitamento-roma/', 'label' => 'Avvocato sovraindebitamento Roma'),

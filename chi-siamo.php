@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Chi siamo - Avv. Domenico Martinelli | ASOR Avvocati Solidali Riuniti';
-$page_description = 'ASOR Avvocati Solidali Riuniti e l\'Avvocato Domenico Martinelli: studio legale a Roma per tutela in diritto civile, famiglia, lavoro e risarcimento danni.';
+$page_title = 'Chi siamo | ASOR Avvocati Solidali Riuniti';
+$page_description = 'ASOR Avvocati Solidali Riuniti: studio legale a Roma per tutela in diritto civile, famiglia, lavoro e risarcimento danni.';
 $canonical_url = 'https://asor.info/chi-siamo.html';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
@@ -91,7 +91,7 @@ $canonical_url = 'https://asor.info/chi-siamo.html';
 
 	
 	<section class="article-content clearfix" itemprop="articleBody">
-		<p style="text-align: justify;"><strong>A.SO.R (Avvocati Solidali Riuniti)</strong>, con riferimento dell&rsquo;<strong>Avvocato Domenico Martinelli</strong>, è uno studio legale nato con lo scopo di prestare la propria assistenza secondo principi etici ispirati a criteri di solidarietà sociale e si rivolge a coloro che a vario titolo hanno necessità di essere tutelati nei vari ambiti del diritto civile. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>.</p>
+		<p style="text-align: justify;"><strong>A.SO.R (Avvocati Solidali Riuniti)</strong> è uno studio legale nato con lo scopo di prestare la propria assistenza secondo principi etici ispirati a criteri di solidarietà sociale e si rivolge a coloro che a vario titolo hanno necessità di essere tutelati nei vari ambiti del diritto civile. <a href="tel:+390686872978">Chiama ASOR: 06 86872978</a>.</p>
  
 <p style="text-align: justify;">
 Lo studio presta la propria assistenza sia in fase preventiva, mediante una accurata consulenza circa i diritti violati e le strategie più appropriate per la loro tutela, e successivamente ove venga riscontrata la concreta necessità di assistenza legale attiva le procedure più idonee al raggiungimento dello scopo prefissato.

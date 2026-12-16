@@ -2,13 +2,13 @@
 require_once dirname(__DIR__, 2) . '/includes/asor-root.php';
 
 $asor_article = array(
-  'title' => 'Stipendio non pagato a Roma: cosa fare | Avvocato del lavoro Martinelli',
-  'description' => 'Stipendio non pagato a Roma: diffida, decreto ingiuntivo, documenti e tempi. Contatta l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
-  'keywords' => 'stipendio non pagato Roma, avvocato del lavoro Roma, recupera stipendio, TFR non pagato, decreto ingiuntivo lavoro, avvocato Martinelli',
+  'title' => 'Stipendio non pagato a Roma: cosa fare | Avvocato del lavoro ASOR',
+  'description' => 'Stipendio non pagato a Roma: diffida, decreto ingiuntivo, documenti e tempi. Contatta l\'ASOR – Avvocati Solidali Riuniti: 06 86872978.',
+  'keywords' => 'stipendio non pagato Roma, avvocato del lavoro Roma, recupera stipendio, TFR non pagato, decreto ingiuntivo lavoro',
   'canonical' => 'https://asor.info/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html',
   'h1' => 'Stipendio non pagato a Roma: cosa fare',
   'masthead' => 'Stipendi non pagati',
-  'masthead_desc' => 'Come tutelarti e quando chiamare l\'Avvocato Martinelli',
+  'masthead_desc' => 'Come tutelarti e quando chiamare ASOR',
   'cta_service' => '/avvocato-del-lavoro-roma/',
   'cta_service_label' => 'Avvocato del lavoro Roma',
   'faq' => array(
@@ -22,11 +22,11 @@ $asor_article = array(
     ),
     array(
       'question' => 'Chi posso chiamare a Roma?',
-      'answer' => 'L\'Avvocato Domenico Martinelli – ASOR, telefono 06 86872978, Viale delle Medaglie d\'Oro 175.'
+      'answer' => 'ASOR – Avvocati Solidali Riuniti, telefono 06 86872978, Viale delle Medaglie d\'Oro 175.'
     )
   ),
   'body_html' => <<<'HTML'
-<p style="text-align:justify"><strong>Lo stipendio non arriva</strong>, arriva in ritardo o ti devono differenze retributive e TFR? A Roma puoi rivolgerti all&rsquo;<a href="/avvocato-domenico-martinelli/">Avvocato Domenico Martinelli</a> per una valutazione concreta del caso.</p>
+<p style="text-align:justify"><strong>Lo stipendio non arriva</strong>, arriva in ritardo o ti devono differenze retributive e TFR? A Roma puoi rivolgerti ad <a href="/chi-siamo.html">ASOR – Avvocati Solidali Riuniti</a> per una valutazione concreta del caso.</p>
 
 <p style="text-align:justify"><a href="tel:+390686872978"><strong>Chiama 06 86872978</strong></a> &mdash; <a href="/avvocato-del-lavoro-roma/">avvocato del lavoro Roma</a>.</p>
 
@@ -67,7 +67,7 @@ $asor_article = array(
 <p style="text-align:justify">Sì. Anzi, intervenire mentre il rapporto è in corso può aiutare a mettere ordine e a evitare che il credito cresca.</p>
 
 <h3>Devo scrivere tutto nel modulo online?</h3>
-<p style="text-align:justify">No. Indica solo &ldquo;stipendi non pagati&rdquo; o &ldquo;diritto del lavoro&rdquo;. I dettagli riservati si affrontano a voce con l&rsquo;Avvocato Martinelli.</p>
+<p style="text-align:justify">No. Indica solo &ldquo;stipendi non pagati&rdquo; o &ldquo;diritto del lavoro&rdquo;. I dettagli riservati si affrontano a voce con ASOR.</p>
 
 <p style="text-align:justify">Vedi anche: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">cosa fare dopo un licenziamento a Roma</a>.</p>
 HTML

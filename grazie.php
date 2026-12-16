@@ -1,8 +1,8 @@
 <?php
-$page_title = 'Grazie – richiesta ricevuta | Avv. Domenico Martinelli – ASOR';
-$page_description = 'La tua richiesta è stata ricevuta. L\'Avvocato Domenico Martinelli – ASOR ti ricontatterà al più presto. Per urgenze chiama 06 86872978.';
+$page_title = 'Grazie – richiesta ricevuta | ASOR – Avvocati Solidali Riuniti';
+$page_description = 'La tua richiesta è stata ricevuta. ASOR – Avvocati Solidali Riuniti ti ricontatterà al più presto. Per urgenze chiama 06 86872978.';
 $canonical_url = 'https://asor.info/grazie.html';
-$page_keywords = 'contatto asor, avvocato martinelli, richiamata';
+$page_keywords = 'contatto asor, richiamata';
 ?>
 <?php include __DIR__ . '/includes/head.php'; ?>
 <body>
@@ -25,13 +25,13 @@ $page_keywords = 'contatto asor, avvocato martinelli, richiamata';
 						<h1 class="article-title">Grazie: abbiamo ricevuto la tua richiesta</h1>
 					</header>
 					<section class="article-content clearfix">
-						<p style="text-align: justify;">Il messaggio è arrivato correttamente. Un referente dello studio <strong>Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti</strong> ti ricontatterà al più presto.</p>
+						<p style="text-align: justify;">Il messaggio è arrivato correttamente. Un referente dello studio <strong>ASOR – Avvocati Solidali Riuniti</strong> ti ricontatterà al più presto.</p>
 						<p style="text-align: justify;">Se la situazione è urgente, puoi chiamare subito:</p>
-						<p><a href="tel:+390686872978"><strong>Chiama l&rsquo;Avvocato Martinelli: 06 86872978</strong></a></p>
+						<p><a href="tel:+390686872978"><strong>Chiama ASOR Avvocati Solidali Riuniti: 06 86872978</strong></a></p>
 						<p>Lun–Ven 09:00–20:30 · Sab 09:00–13:00 · Viale delle Medaglie d&rsquo;Oro 175, Roma</p>
 						<p><a class="btn btn-primary" href="/">Torna alla home</a>
 						&nbsp;
-						<a class="btn btn-success" href="/avvocato-domenico-martinelli/">Scopri l&rsquo;Avvocato Martinelli</a></p>
+						<a class="btn btn-success" href="/chi-siamo.html">Scopri ASOR Avvocati Solidali Riuniti</a></p>
 					</section>
 				</article>
 			</div>

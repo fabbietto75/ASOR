@@ -3,7 +3,7 @@ require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
   'title' => 'Avvocato cittadinanza italiana Roma | Residenza, matrimonio, discendenza – ASOR',
-  'description' => 'Cittadinanza italiana a Roma: richiesta per residenza, matrimonio o discendenza, documenti e ricorsi. Primo confronto con ASOR – Avv. Domenico Martinelli. 06 86872978.',
+  'description' => 'Cittadinanza italiana a Roma: richiesta per residenza, matrimonio o discendenza, documenti e ricorsi. Primo confronto con ASOR – Avvocati Solidali Riuniti. 06 86872978.',
   'keywords' => 'avvocato cittadinanza roma, cittadinanza italiana, cittadinanza per matrimonio, cittadinanza per residenza, cittadinanza iure sanguinis, ASOR',
   'canonical' => 'https://asor.info/avvocato-cittadinanza-roma/',
   'h1' => 'Avvocato cittadinanza italiana a Roma',
@@ -50,7 +50,7 @@ $asor_landing = array(
     array('href' => '/avvocato-immigrazione-roma/', 'label' => 'Avvocato immigrazione Roma'),
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
     array('href' => '/avvocato-diritto-civile-roma/', 'label' => 'Avvocato diritto civile Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli')
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti')
   )
 );
 

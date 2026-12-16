@@ -27,8 +27,8 @@ $request_path = preg_replace('/\.php$/', '.html', $request_path);
 if (empty($canonical_url)) {
     $canonical_url = $site_url . $request_path;
 }
-$default_description = 'Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti: assistenza legale a Roma in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni.';
-$default_keywords = 'avvocato martinelli roma, ASOR, avvocati roma, diritto civile, diritto del lavoro, diritto di famiglia, sovraindebitamento';
+$default_description = 'ASOR – Avvocati Solidali Riuniti: assistenza legale a Roma in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni.';
+$default_keywords = 'ASOR, avvocati solidali riuniti, avvocati roma, diritto civile, diritto del lavoro, diritto di famiglia, sovraindebitamento';
 $page_description = $page_description ?? $default_description;
 $page_keywords = $page_keywords ?? $default_keywords;
 $og_image = $og_image ?? '/images/Logo-ASOR-200px.png';
@@ -169,7 +169,7 @@ if ($current_file_path && is_file($current_file_path)) {
 <meta name="keywords" content="<?php echo htmlspecialchars($page_keywords, ENT_QUOTES, 'UTF-8'); ?>" />
 <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8'); ?>" />
 <meta property="og:type" content="<?php echo htmlspecialchars($og_type, ENT_QUOTES, 'UTF-8'); ?>" />
-<meta property="og:site_name" content="Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti" />
+<meta property="og:site_name" content="ASOR – Avvocati Solidali Riuniti" />
 <meta property="og:title" content="<?php echo htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?>" />
 <meta property="og:description" content="<?php echo htmlspecialchars($page_description, ENT_QUOTES, 'UTF-8'); ?>" />
 <meta property="og:url" content="<?php echo htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8'); ?>" />
@@ -188,7 +188,7 @@ $organization_schema = array(
   '@type' => 'LegalService',
   'name' => 'ASOR - Avvocati Solidali Riuniti',
   'alternateName' => array(
-    'Avv. Domenico Martinelli – ASOR',
+    'ASOR – Avvocati Solidali Riuniti',
     'Avvocati Solidali Riuniti'
   ),
   'url' => $site_url,
@@ -228,24 +228,6 @@ $organization_schema = array(
       'closes' => '13:00'
     )
   ),
-  'employee' => array(
-    '@type' => 'Attorney',
-    'name' => 'Domenico Martinelli',
-    'jobTitle' => 'Avvocato',
-    'worksFor' => array(
-      '@type' => 'LegalService',
-      'name' => 'ASOR - Avvocati Solidali Riuniti'
-    ),
-    'address' => array(
-      '@type' => 'PostalAddress',
-      'streetAddress' => "Viale Delle Medaglie D'Oro, 175",
-      'addressLocality' => 'Roma',
-      'postalCode' => '00136',
-      'addressCountry' => 'IT'
-    ),
-    'telephone' => '+39 06 86872978',
-    'url' => $site_url . '/avvocato-domenico-martinelli/'
-  ),
   'sameAs' => array(
     'https://www.facebook.com/asor/'
   )
@@ -279,12 +261,12 @@ $article_schema = array(
   'description' => $page_description,
   'image' => array($og_image),
   'author' => array(
-    '@type' => 'Person',
-    'name' => 'Avv. Domenico Martinelli'
+    '@type' => 'Organization',
+    'name' => 'ASOR - Avvocati Solidali Riuniti'
   ),
   'publisher' => array(
     '@type' => 'Organization',
-    'name' => 'ASOR - Avvocati Solidali Riuniti – Avv. Domenico Martinelli',
+    'name' => 'ASOR - Avvocati Solidali Riuniti',
     'logo' => array(
       '@type' => 'ImageObject',
       'url' => $site_url . '/images/Logo-ASOR-200px.png'

@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato sovraindebitamento Roma | Debiti e pignoramenti – Martinelli ASOR',
-  'description' => 'Avvocato sovraindebitamento a Roma: rate non sostenibili, pignoramenti e procedure per privati e famiglie. Contatta l\'Avv. Domenico Martinelli. 06 86872978.',
-  'keywords' => 'avvocato sovraindebitamento roma, esdebitazione roma, pignoramento roma, avvocato martinelli',
+  'title' => 'Avvocato sovraindebitamento Roma | Debiti e pignoramenti – ASOR',
+  'description' => 'Avvocato sovraindebitamento a Roma: rate non sostenibili, pignoramenti e procedure per privati e famiglie. Contatta ASOR. 06 86872978.',
+  'keywords' => 'avvocato sovraindebitamento roma, esdebitazione roma, pignoramento roma',
   'canonical' => 'https://asor.info/avvocato-sovraindebitamento-roma/',
   'h1' => 'Avvocato sovraindebitamento a Roma',
   'masthead' => 'Sovraindebitamento',
@@ -47,7 +47,7 @@ $asor_landing = array(
   ),
   'related' => array(
     array('href' => '/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html', 'label' => 'Come funziona il sovraindebitamento per un privato a Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/articoli/sovraindebitamento.html', 'label' => 'Articoli sul sovraindebitamento')
   )
 );

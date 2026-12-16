@@ -3,7 +3,7 @@ require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
   'title' => 'Avvocato immigrazione Roma | Permesso di soggiorno e ricongiungimento – ASOR',
-  'description' => 'Immigrazione a Roma: permessi di soggiorno, rinnovi, ricongiungimento familiare e ricorsi contro i dinieghi. Primo confronto con ASOR – Avv. Domenico Martinelli. 06 86872978.',
+  'description' => 'Immigrazione a Roma: permessi di soggiorno, rinnovi, ricongiungimento familiare e ricorsi contro i dinieghi. Primo confronto con ASOR – Avvocati Solidali Riuniti. 06 86872978.',
   'keywords' => 'avvocato immigrazione roma, permesso di soggiorno, rinnovo permesso, ricongiungimento familiare, ricorso diniego, ASOR',
   'canonical' => 'https://asor.info/avvocato-immigrazione-roma/',
   'h1' => 'Avvocato immigrazione a Roma',
@@ -50,7 +50,7 @@ $asor_landing = array(
     array('href' => '/avvocato-cittadinanza-roma/', 'label' => 'Avvocato cittadinanza Roma'),
     array('href' => '/avvocato-del-lavoro-roma/', 'label' => 'Avvocato del lavoro Roma'),
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli')
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti')
   )
 );
 

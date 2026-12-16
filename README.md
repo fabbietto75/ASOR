@@ -1,4 +1,4 @@
-# ASOR – Avv. Domenico Martinelli (asor.info)
+# ASOR – Avvocati Solidali Riuniti (asor.info)
 
 Sito dello studio legale ASOR – Avvocati Solidali Riuniti, Roma.
 Rinnovo grafico e tecnico a cura di Fabio Cavalieri – Cavalieri Design (30 novembre 2026).

@@ -43,7 +43,7 @@ $page_keywords = 'diritto del lavoro, avvocato lavoro roma, licenziamento illegi
 		<p style="text-align: justify;">
 			In questa sezione trovi contenuti utili su <strong>diritto del lavoro</strong>,
 			<strong>licenziamento</strong>, <strong>stipendi non pagati</strong>, <strong>mobbing</strong> e <strong>TFR</strong>.
-			Per una valutazione immediata a Roma contatta l&rsquo;<strong>Avvocato Domenico Martinelli</strong>:
+			Per una valutazione immediata a Roma contatta <strong>ASOR</strong>:
 			<a href="tel:+390686872978">06 86872978</a>.
 		</p>
 		<p style="text-align: justify;">

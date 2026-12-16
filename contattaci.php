@@ -1,7 +1,7 @@
 <?php
-$page_title = 'Contatti - Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti';
-$page_description = 'Contatta l\'Avvocato Domenico Martinelli a Roma: chiama 06 86872978 o richiedi di essere ricontattato. Studio in Viale delle Medaglie d\'Oro 175.';
-$page_keywords = 'contatti avvocato martinelli, chiama asor, avvocato roma telefono';
+$page_title = 'Contatti | ASOR Avvocati Solidali Riuniti';
+$page_description = 'Contatta ASOR Avvocati Solidali Riuniti a Roma: chiama 06 86872978 o richiedi di essere ricontattato. Studio in Viale delle Medaglie d\'Oro 175.';
+$page_keywords = 'chiama asor, avvocato roma telefono';
 $canonical_url = 'https://asor.info/contattaci.html';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
@@ -63,7 +63,7 @@ $canonical_url = 'https://asor.info/contattaci.html';
 <header class="article-header clearfix">
 	<h1 class="article-title" itemprop="headline">
 					<a href="/contattaci.html" itemprop="url" title="Contattaci per richiedere informazioni">
-				Contatta l&rsquo;Avvocato Martinelli</a>
+				Contatta ASOR Avvocati Solidali Riuniti</a>
 			</h1>
 
 			</header>
@@ -82,7 +82,7 @@ $canonical_url = 'https://asor.info/contattaci.html';
 <div class="row">
 <div class="col-md-6">
   <address>
-  <span class="indirizzo"><strong>Avv. Domenico Martinelli – ASOR (Avvocati Solidali Riuniti)</strong> <br /> <a href="https://goo.gl/maps/vDk18Tj8tndDFKVj6" rel="noopener noreferrer nofollow" target="_blank" style="color:#000 !important">Viale Delle Medaglie D'Oro, 175<br /> Roma (RM) 00136</a><br /> <a href="tel:+390686872978" rel="noopener"><strong><abbr title="Telefono" style="color:#008f33!important;text-decoration:none">Chiama l&rsquo;Avvocato Martinelli: </abbr> <span style="color:#008f33!important;">06 86 872 978</span></strong></a><br /> <!--<abbr title="Fax">FAX:</abbr> 0863.995148<br />-->
+  <span class="indirizzo"><strong>ASOR Avvocati Solidali Riuniti</strong> <br /> <a href="https://goo.gl/maps/vDk18Tj8tndDFKVj6" rel="noopener noreferrer nofollow" target="_blank" style="color:#000 !important">Viale Delle Medaglie D'Oro, 175<br /> Roma (RM) 00136</a><br /> <a href="tel:+390686872978" rel="noopener"><strong><abbr title="Telefono" style="color:#008f33!important;text-decoration:none">Chiama ASOR Avvocati Solidali Riuniti: </abbr> <span style="color:#008f33!important;">06 86 872 978</span></strong></a><br /> <!--<abbr title="Fax">FAX:</abbr> 0863.995148<br />-->
   <!--  <br>Coord. GPS: 41.91646414501528, 12.442404006800261 -->
    <!-- <br><a href="https://goo.gl/maps/vDk18Tj8tndDFKVj6" rel="noopener noreferrer nofollow" target="_blank" style="color:#000 !important">Google Maps: <span style="color:#000 !important;font-family:arial narrow !important">goo.gl/maps/vDk18Tj8tndDFKVj6</span></a> -->
     </span>
@@ -95,7 +95,7 @@ $canonical_url = 'https://asor.info/contattaci.html';
 </div>
 <p> </p>
 <div class="asor-contatti-form-wrap">
-<p class="text-info asor-contatti-intro" style="font-size: 18px;">Parla con l&rsquo;<strong>Avvocato Domenico Martinelli</strong> o richiedi di essere ricontattato. Descrivi soltanto l&rsquo;area generale della richiesta: i dettagli riservati verranno affrontati direttamente con il professionista.<br/>
+<p class="text-info asor-contatti-intro" style="font-size: 18px;">Parla con <strong>ASOR Avvocati Solidali Riuniti</strong> o richiedi di essere ricontattato. Descrivi soltanto l&rsquo;area generale della richiesta: i dettagli riservati verranno affrontati direttamente con il professionista.<br/>
 Compila il modulo sottostante oppure chiama il <a href="tel:+390686872978">06 86872978</a>.</p>
 <?php
 require_once __DIR__ . '/includes/asor-form-status-messages.php';

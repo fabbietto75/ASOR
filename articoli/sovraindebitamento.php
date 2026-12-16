@@ -43,7 +43,7 @@ $page_keywords = 'sovraindebitamento, debiti familiari, esdebitazione, piano del
 		<p style="text-align: justify;">
 			Questa area spiega come funzionano le procedure di <strong>sovraindebitamento</strong>,
 			il <strong>piano del consumatore</strong>, la <strong>rinegoziazione del debito</strong> e
-			l'<strong>esdebitazione</strong>. Per una richiesta urgente a Roma chiama l&rsquo;<strong>Avvocato Domenico Martinelli</strong>:
+			l'<strong>esdebitazione</strong>. Per una richiesta urgente a Roma chiama <strong>ASOR</strong>:
 			<a href="tel:+390686872978">06 86872978</a>.
 		</p>
 		<p style="text-align: justify;">

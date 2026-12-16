@@ -133,7 +133,7 @@ $cta_label = (string) ($L['cta_label'] ?? 'Chiama ASOR');
 
 	<h2>Studio a Roma</h2>
 	<p style="text-align: justify;">
-		<strong>Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti</strong><br />
+		<strong>ASOR – Avvocati Solidali Riuniti</strong><br />
 		Viale delle Medaglie d&rsquo;Oro 175, 00136 Roma<br />
 		Telefono: <a href="tel:+390686872978">06 86872978</a><br />
 		Email: <!--email_off--><a href="mailto:asor@asor.info">asor@asor.info</a><!--/email_off-->

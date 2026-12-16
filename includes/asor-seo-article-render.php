@@ -17,8 +17,8 @@ $h1 = (string) ($A['h1'] ?? $page_title);
 $masthead = (string) ($A['masthead'] ?? $h1);
 $masthead_desc = (string) ($A['masthead_desc'] ?? '');
 $body_html = (string) ($A['body_html'] ?? '');
-$cta_service = (string) ($A['cta_service'] ?? '/avvocato-domenico-martinelli/');
-$cta_service_label = (string) ($A['cta_service_label'] ?? 'Parla con l\'Avvocato Martinelli');
+$cta_service = (string) ($A['cta_service'] ?? '/chi-siamo.html');
+$cta_service_label = (string) ($A['cta_service_label'] ?? 'Parla con ASOR');
 ?>
 <?php include ASOR_SITE_ROOT . '/includes/head.php'; ?>
 <body>
@@ -52,7 +52,7 @@ $cta_service_label = (string) ($A['cta_service_label'] ?? 'Parla con l\'Avvocato
 
 <p style="text-align:justify">
 <strong>Hai bisogno di assistenza adesso?</strong><br />
-Chiama l&rsquo;<strong>Avvocato Domenico Martinelli</strong> &ndash; ASOR Avvocati Solidali Riuniti:<br />
+Chiama <strong>ASOR</strong> &ndash; ASOR Avvocati Solidali Riuniti:<br />
 <a href="tel:+390686872978"><strong>06 86872978</strong></a> &middot; Lun&ndash;Ven 09:00&ndash;20:30 &middot; Sab 09:00&ndash;13:00<br />
 Studio a Roma: Viale delle Medaglie d&rsquo;Oro 175<br />
 <a href="<?php echo htmlspecialchars($cta_service, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($cta_service_label, ENT_QUOTES, 'UTF-8'); ?></a>

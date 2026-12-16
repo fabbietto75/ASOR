@@ -308,7 +308,7 @@ html:not(#a1):not(#a2):not(#a3) body .asor-numero-blu-forma.asor-numero-blu-form
 }
 
 
-/* ---------- 8) LinkedIn dell'Avv. Martinelli in fondo al footer (tutte le pagine) ---------- */
+/* ---------- 8) LinkedIn dell'ASOR in fondo al footer (tutte le pagine) ---------- */
 html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin-line { margin-top: 14px !important; }
 html:not(#a1):not(#a2):not(#a3) body .asor-footer-linkedin {
   display: inline-flex !important; align-items: center !important; gap: 10px !important;

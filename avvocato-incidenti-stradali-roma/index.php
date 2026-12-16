@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato incidente stradale Roma | Risarcimento danni – Martinelli ASOR',
-  'description' => 'Avvocato incidente stradale a Roma: risarcimento danni, gestione assicurativa e tutela del danneggiato. Chiama l\'Avv. Domenico Martinelli: 06 86872978.',
-  'keywords' => 'avvocato incidente stradale roma, avvocato risarcimento danni roma, infortunistica stradale, avvocato martinelli',
+  'title' => 'Avvocato incidente stradale Roma | Risarcimento danni – ASOR',
+  'description' => 'Avvocato incidente stradale a Roma: risarcimento danni, gestione assicurativa e tutela del danneggiato. Chiama ASOR: 06 86872978.',
+  'keywords' => 'avvocato incidente stradale roma, avvocato risarcimento danni roma, infortunistica stradale',
   'canonical' => 'https://asor.info/avvocato-incidenti-stradali-roma/',
   'h1' => 'Avvocato incidenti stradali a Roma',
   'masthead' => 'Incidenti stradali',
@@ -48,7 +48,7 @@ $asor_landing = array(
   'related' => array(
     array('href' => '/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html', 'label' => 'Cosa fare dopo un incidente stradale a Roma'),
     array('href' => '/servizi/sinistro-stradale-solo-danni.html', 'label' => 'Sinistro stradale solo danni'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli')
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti')
   )
 );
 
