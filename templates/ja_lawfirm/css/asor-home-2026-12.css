@@ -244,7 +244,9 @@ html:not(#a1):not(#a2):not(#a3) body #ja-form .ja-contact-form p { text-shadow: 
   }
   html:not(#a1):not(#a2):not(#a3) body .asor-pro-hero-ctas { margin-bottom: clamp(10px, 1.6vh, 22px) !important; }
   /* foto delle schede più basse */
-  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid { padding-top: clamp(12px, 2.2vh, 44px) !important; }
+  /* foto delle schede: alzate di circa 14 px verso le scritte (dicembre 2026), senza avvicinarle troppo */
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid { padding-top: clamp(6px, 1.2vh, 26px) !important; }
+  html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .container > .relative { margin-top: 5px !important; }
   html:not(#a1):not(#a2):not(#a3) body #acm-features-129.asor-129-grid .container { padding-bottom: 18px !important; }
   /* più respiro tra la fascia blu e "Una storia unica" (sotto la prima schermata: non tocca la vista iniziale) */
   @media (min-width: 1025px) {
