@@ -28,7 +28,7 @@ $asor_contact_url = !empty($asor_is_home) ? '#ja_quicks_contact' : '/contattaci.
   </a>
 </nav>
 <?php if ($asor_whatsapp_number !== '') : ?>
-<a class="asor-pro-wa-float" href="https://wa.me/<?php echo htmlspecialchars($asor_whatsapp_number, ENT_QUOTES, 'UTF-8'); ?>?text=<?php echo $asor_whatsapp_text; ?>" target="_blank" rel="noopener" data-asor-cta="whatsapp_float" aria-label="Scrivi su WhatsApp all'Avvocato Martinelli">
+<a class="asor-pro-wa-float" href="https://wa.me/<?php echo htmlspecialchars($asor_whatsapp_number, ENT_QUOTES, 'UTF-8'); ?>?text=<?php echo $asor_whatsapp_text; ?>" target="_blank" rel="noopener" data-asor-cta="whatsapp_float" aria-label="Scrivi su WhatsApp ad ASOR">
   <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.8-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-11 10.9zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 <?php endif; ?>
@@ -83,7 +83,7 @@ $asor_contact_url = !empty($asor_is_home) ? '#ja_quicks_contact' : '/contattaci.
   bar.setAttribute('aria-hidden', 'true');
   bar.innerHTML =
     '<div class="asor-pro-sticky__inner">' +
-      '<a class="asor-pro-sticky__brand" href="/" tabindex="-1"><img src="/images/Logo-ASOR-200px.png" alt="" width="40" height="40"><span>ASOR<small>Avv. Domenico Martinelli</small></span></a>' +
+      '<a class="asor-pro-sticky__brand" href="/" tabindex="-1"><img src="/images/Logo-ASOR-200px.png" alt="" width="40" height="40"><span>ASOR<small>ASOR – Avvocati Solidali Riuniti</small></span></a>' +
       '<nav class="asor-pro-sticky__nav t3-megamenu"></nav>' +
       '<a class="asor-pro-sticky__call asor-pro-btn asor-pro-btn--gold" href="tel:+390686872978" data-asor-cta="call_sticky" tabindex="-1" aria-label="Chiama 06 86872978"><span class="asor-pro-ico" aria-hidden="true">&#9742;</span><span class="asor-pro-sticky__num">06 86872978</span></a>' +
     '</div>';

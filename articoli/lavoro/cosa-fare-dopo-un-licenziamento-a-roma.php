@@ -2,15 +2,15 @@
 require_once dirname(__DIR__, 2) . '/includes/asor-root.php';
 
 $asor_article = array(
-  'title' => 'Cosa fare dopo un licenziamento a Roma | Termini 60 giorni – Avv. Martinelli',
-  'description' => 'Licenziamento a Roma: cosa fare subito, termini di 60 giorni per impugnare, documenti utili. Chiama l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
-  'keywords' => 'cosa fare dopo un licenziamento Roma, impugnazione licenziamento Roma, avvocato del lavoro Roma, licenziamento illegittimo Roma, avvocato Martinelli, termini licenziamento 60 giorni',
+  'title' => 'Cosa fare dopo un licenziamento a Roma | Termini 60 giorni – ASOR',
+  'description' => 'Licenziamento a Roma: cosa fare subito, termini di 60 giorni per impugnare, documenti utili. Chiama l\'ASOR – Avvocati Solidali Riuniti: 06 86872978.',
+  'keywords' => 'cosa fare dopo un licenziamento Roma, impugnazione licenziamento Roma, avvocato del lavoro Roma, licenziamento illegittimo Roma, termini licenziamento 60 giorni',
   'canonical' => 'https://asor.info/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html',
   'h1' => 'Cosa fare dopo un licenziamento a Roma',
   'masthead' => 'Licenziamento a Roma',
-  'masthead_desc' => 'Tempi, documenti e primo contatto con l\'Avvocato Martinelli',
+  'masthead_desc' => 'Tempi, documenti e primo contatto con ASOR',
   'cta_service' => '/avvocato-del-lavoro-roma/',
-  'cta_service_label' => 'Avvocato del lavoro Roma – Avv. Martinelli',
+  'cta_service_label' => 'Avvocato del lavoro Roma – ASOR',
   'faq' => array(
     array(
       'question' => 'Quanti giorni ho per impugnare un licenziamento?',
@@ -18,7 +18,7 @@ $asor_article = array(
     ),
     array(
       'question' => 'Devo già avere un avvocato per la lettera di impugnazione?',
-      'answer' => 'È fortemente consigliato. Una impugnazione errata o tardiva può compromettere la tutela. L\'Avvocato Martinelli valuta il caso e indica i passi concreti.'
+      'answer' => 'È fortemente consigliato. Una impugnazione errata o tardiva può compromettere la tutela. ASOR valuta il caso e indica i passi concreti.'
     ),
     array(
       'question' => 'Posso chiamare anche la sera?',
@@ -26,7 +26,7 @@ $asor_article = array(
     )
   ),
   'body_html' => <<<'HTML'
-<p style="text-align:justify"><strong>Hai ricevuto una lettera di licenziamento a Roma?</strong> Non aspettare. In molti casi i termini per contestare il licenziamento sono <strong>brevi e perentori</strong>. Una telefonata tempestiva all&rsquo;<a href="/avvocato-domenico-martinelli/">Avvocato Domenico Martinelli</a> può fare la differenza.</p>
+<p style="text-align:justify"><strong>Hai ricevuto una lettera di licenziamento a Roma?</strong> Non aspettare. In molti casi i termini per contestare il licenziamento sono <strong>brevi e perentori</strong>. Una telefonata tempestiva ad <a href="/chi-siamo.html">ASOR – Avvocati Solidali Riuniti</a> può fare la differenza.</p>
 
 <p style="text-align:justify"><a href="tel:+390686872978"><strong>Chiama ora: 06 86872978</strong></a> &mdash; assistenza in <a href="/avvocato-del-lavoro-roma/">diritto del lavoro a Roma</a>.</p>
 
@@ -64,7 +64,7 @@ $asor_article = array(
 <li>Eventuali precedenti provvedimenti disciplinari</li>
 </ul>
 
-<h2>5) Cosa succede dopo la telefonata con l&rsquo;Avvocato Martinelli</h2>
+<h2>5) Cosa succede dopo la telefonata con ASOR</h2>
 <ol>
 <li>Indichi l&rsquo;area del problema (licenziamento) senza entrare in dettagli troppo riservati per iscritto.</li>
 <li>Ricevi indicazioni sui documenti e sulla tempistica.</li>

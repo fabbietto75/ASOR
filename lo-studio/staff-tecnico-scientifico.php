@@ -90,7 +90,7 @@ $page_title = 'Staff Tecnico Scientifico';
 	<section class="article-content clearfix" itemprop="articleBody">
 		<section class="article-content">
 <h3>AREA LEGALE:</h3>
-<p>Avv. Domenico Martinelli</p>
+<p>ASOR – Avvocati Solidali Riuniti</p>
 <p>Avv. Massimiliano De Luca</p>
 <p>Avv. Antonello Lucangeli</p>
 <p>Avv. Vincenzo Dragone</p>

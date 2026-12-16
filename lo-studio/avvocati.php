@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Avvocati – Avv. Domenico Martinelli | ASOR Avvocati Solidali Riuniti';
-$page_description = 'Team legale ASOR guidato dall\'Avvocato Domenico Martinelli a Roma: professionisti in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni.';
+$page_title = 'Avvocati | ASOR Avvocati Solidali Riuniti';
+$page_description = 'Team legale ASOR a Roma: professionisti in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni.';
 $canonical_url = 'https://asor.info/lo-studio/avvocati.html';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
@@ -73,8 +73,8 @@ $canonical_url = 'https://asor.info/lo-studio/avvocati.html';
 	</header>
 
 	<section class="article-content clearfix asor-avvocati-content" itemprop="articleBody">
-		<p class="asor-avvocati-lead"><strong>Avv. Domenico Martinelli – ASOR &quot;Avvocati Solidali Riuniti&quot;</strong> si avvale di esperti professionisti specializzati nelle varie branche del diritto ed offre consulenza ed assistenza legale di alto livello, in tempi rapidi ed a costi contenuti.</p>
-		<p>I nostri avvocati risponderanno ad ogni vostro quesito consentendovi di risparmiare tempo e garantendo la massima professionalità. Per un contatto diretto: <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli 06 86872978</a>.</p>
+		<p class="asor-avvocati-lead"><strong>ASOR &quot;Avvocati Solidali Riuniti&quot;</strong> si avvale di esperti professionisti specializzati nelle varie branche del diritto ed offre consulenza ed assistenza legale di alto livello, in tempi rapidi ed a costi contenuti.</p>
+		<p>I nostri avvocati risponderanno ad ogni vostro quesito consentendovi di risparmiare tempo e garantendo la massima professionalità. Per un contatto diretto: <a href="tel:+390686872978">Chiama ASOR 06 86872978</a>.</p>
 		<p>Lo studio legale <strong>A.SO.R. (Avvocati Solidali Riuniti)</strong> collabora con un pool di Avvocati e di primari professionisti convenzionati (periti, medici-legali, notai, commercialisti, ingegneri, esperti in cinematica e ricostruzione dell&rsquo;incidente ecc...), che si distinguono per competenza, affidabilità e garanzia.</p>
 	</section>
 </div>

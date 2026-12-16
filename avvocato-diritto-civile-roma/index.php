@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato diritto civile Roma | Avv. Domenico Martinelli – ASOR',
-  'description' => 'Avvocato diritto civile a Roma: contratti, eredità, controversie e tutela patrimoniale con l\'Avv. Domenico Martinelli – ASOR. Chiama 06 86872978.',
-  'keywords' => 'avvocato diritto civile roma, avvocato civilista roma, avvocato martinelli, asor',
+  'title' => 'Avvocato diritto civile Roma | ASOR – Avvocati Solidali Riuniti',
+  'description' => 'Avvocato diritto civile a Roma: contratti, eredità, controversie e tutela patrimoniale con l\'ASOR – Avvocati Solidali Riuniti. Chiama 06 86872978.',
+  'keywords' => 'avvocato diritto civile roma, avvocato civilista roma, asor',
   'canonical' => 'https://asor.info/avvocato-diritto-civile-roma/',
   'h1' => 'Avvocato diritto civile a Roma',
   'masthead' => 'Diritto civile',
@@ -48,7 +48,7 @@ $asor_landing = array(
   'related' => array(
     array('href' => '/avvocato-diritto-famiglia-roma/', 'label' => 'Avvocato diritto di famiglia Roma'),
     array('href' => '/avvocato-recupero-crediti-roma/', 'label' => 'Avvocato recupero crediti Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/articoli/diritto-civile.html', 'label' => 'Articoli di diritto civile')
   )
 );

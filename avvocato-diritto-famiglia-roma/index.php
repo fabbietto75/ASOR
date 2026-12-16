@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato diritto di famiglia Roma | Separazione e divorzio – Martinelli ASOR',
-  'description' => 'Avvocato divorzista e diritto di famiglia a Roma: separazione, affidamento, mantenimento ed eredità. Parla con l\'Avv. Domenico Martinelli. 06 86872978.',
-  'keywords' => 'avvocato diritto di famiglia roma, avvocato divorzista roma, separazione roma, avvocato martinelli',
+  'title' => 'Avvocato diritto di famiglia Roma | Separazione e divorzio – ASOR',
+  'description' => 'Avvocato divorzista e diritto di famiglia a Roma: separazione, affidamento, mantenimento ed eredità. Parla con ASOR. 06 86872978.',
+  'keywords' => 'avvocato diritto di famiglia roma, avvocato divorzista roma, separazione roma',
   'canonical' => 'https://asor.info/avvocato-diritto-famiglia-roma/',
   'h1' => 'Avvocato diritto di famiglia a Roma',
   'masthead' => 'Diritto di famiglia',
@@ -47,7 +47,7 @@ $asor_landing = array(
   ),
   'related' => array(
     array('href' => '/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html', 'label' => 'Separazione e divorzio a Roma: documenti e primi passi'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/articoli/diritto-di-famiglia.html', 'label' => 'Articoli di diritto di famiglia')
   )
 );

@@ -1,7 +1,7 @@
 <?php
-$page_title = 'Avvocato Roma | Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti';
-$page_description = 'Avvocato a Roma: Avv. Domenico Martinelli – ASOR. Assistenza legale in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni. Chiama 06 86872978. Studio Viale delle Medaglie d\'Oro 175.';
-$page_keywords = 'avvocato Roma, avvocato a Roma, studio legale Roma, avvocato Domenico Martinelli, ASOR, avvocato del lavoro Roma, avvocato divorzista Roma';
+$page_title = 'Avvocato Roma | ASOR – Avvocati Solidali Riuniti';
+$page_description = 'Avvocato a Roma: ASOR – Avvocati Solidali Riuniti. Assistenza legale in diritto civile, famiglia, lavoro, sovraindebitamento e risarcimento danni. Chiama 06 86872978. Studio Viale delle Medaglie d\'Oro 175.';
+$page_keywords = 'avvocato Roma, avvocato a Roma, studio legale Roma, ASOR, avvocato del lavoro Roma, avvocato divorzista Roma';
 $asor_is_home = true;
 $canonical_url = 'https://asor.info/';
 ?>
@@ -24,19 +24,19 @@ $canonical_url = 'https://asor.info/';
 
         <div class="item active">
                       <div class="img-bg ">
-            <img alt="Avvocato Domenico Martinelli – ASOR Avvocati Solidali Riuniti" src="/images/foto-di-sfondo-slideshow-home.jpg" class="grayscale asor-hero-lcp" width="1920" height="800" loading="eager" fetchpriority="high" decoding="async" />
+            <img alt="ASOR – Avvocati Solidali Riuniti Avvocati Solidali Riuniti" src="/images/foto-di-sfondo-slideshow-home.jpg" class="grayscale asor-hero-lcp" width="1920" height="800" loading="eager" fetchpriority="high" decoding="async" />
             </div>
                   
           <div class="slider-content">
             <div class="slider-content-inner container asor-hero-cedim">
-              <img class="hero-logo asor-hero-logo" src="/images/Logo-ASOR-200px.png" alt="ASOR - Avvocati Solidali Riuniti – Avv. Domenico Martinelli" width="200" height="200" loading="eager" fetchpriority="high" decoding="async" />
+              <img class="hero-logo asor-hero-logo" src="/images/Logo-ASOR-200px.png" alt="ASOR - Avvocati Solidali Riuniti" width="200" height="200" loading="eager" fetchpriority="high" decoding="async" />
               <h1 class="item-title">
                 <span class="asor-hero-brand">A.SO.R</span>
                 Avvocati Solidali Riuniti
               </h1>
               <p class="item-desc asor-pro-hero-sub"><strong>A.SO.R &ldquo;Avvocati Solidali Riuniti&rdquo;</strong> si avvale di esperti professionisti specializzati nelle varie branche del diritto ed offre consulenza ed assistenza legale di alto livello, in tempi rapidi ed a costi contenuti. I nostri avvocati risponderanno ad ogni vostro quesito consentendovi di risparmiare tempo e garantendo la massima professionalit&agrave;.</p>
               <div class="asor-pro-hero-ctas">
-                <a class="asor-pro-btn asor-pro-btn--gold" href="tel:+390686872978" data-asor-cta="call_hero" aria-label="Chiama l&#39;Avvocato Martinelli allo 06 86872978"><span class="asor-pro-ico" aria-hidden="true">&#9742;</span> Chiama 06 86872978</a>
+                <a class="asor-pro-btn asor-pro-btn--gold" href="tel:+390686872978" data-asor-cta="call_hero" aria-label="Chiama ASOR allo 06 86872978"><span class="asor-pro-ico" aria-hidden="true">&#9742;</span> Chiama 06 86872978</a>
                 <a class="asor-pro-btn asor-pro-btn--ghost" href="#ja_quicks_contact" data-asor-cta="form_hero">Richiedi di essere ricontattato</a>
               </div>
               <ul class="asor-pro-hero-trust">
@@ -209,7 +209,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 			<p class="short-title">Una storia unica</p>
 			<div class="block-divider" role="presentation" aria-hidden="true"></div>
 			<p class="block-title" role="heading" aria-level="3">UNA ESPERIENZA TRENTENNALE AL VOSTRO SERVIZIO</p>
-			<p class="block-intro">ASOR &quot;Avvocati Solidali Riuniti&quot; offre assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama l&rsquo;Avvocato Martinelli: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html">separazione e divorzio</a>.</p>
+			<p class="block-intro">ASOR &quot;Avvocati Solidali Riuniti&quot; offre assistenza concreta in diritto civile, lavoro, famiglia, malasanità, infortunistica stradale, eredità, divorzio e sovraindebitamento. Studio a Roma, Viale delle Medaglie d&rsquo;Oro 175. <a href="tel:+390686872978">Chiama ASOR: 06 86872978</a>. Guide urgenti: <a href="/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html">licenziamento</a>, <a href="/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html">sovraindebitamento</a>, <a href="/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html">incidente stradale</a>, <a href="/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html">separazione e divorzio</a>.</p>
 			<div class="relative">
 				<div class="swiper-container">
 					<div class="swiper-wrapper equal-height">
@@ -329,7 +329,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 						
 													<h3 class="features-title">Affidabilità</h3>
 						
-													<p>Rapporto diretto con l&rsquo;Avvocato Martinelli e professionisti specializzati: trasparenza su costi e passi successivi.</p>
+													<p>Rapporto diretto con gli avvocati ASOR e professionisti specializzati: trasparenza su costi e passi successivi.</p>
 						
 					</div></div>
 									<div class='features-item col col-md-4'><div class="features-item-inner">
@@ -358,7 +358,7 @@ body.itemid-101 #acm-features-129 .swiper-container,
 													<h3 class="block-title">
 						Richiedi di essere ricontattato					</h3>
 				<p class="asor-form-phone-hint">
-					<a href="tel:+390686872978" class="asor-form-phone-link" title="Chiama l&#39;Avvocato Martinelli" aria-label="Chiama l&#39;Avvocato Martinelli allo 06 86872978">Chiama l&rsquo;Avvocato Martinelli: <span class="asor-form-phone-number">06 86872978</span></a>
+					<a href="tel:+390686872978" class="asor-form-phone-link" title="Chiama ASOR" aria-label="Chiama ASOR allo 06 86872978">Chiama ASOR: <span class="asor-form-phone-number">06 86872978</span></a>
 				</p>
 				<p class="asor-form-phone-hint">Descrivi soltanto l&rsquo;area generale della richiesta. I dettagli riservati verranno affrontati direttamente con il professionista.</p>
 			</div>
@@ -442,7 +442,7 @@ if ($asor_form_alert !== '') {
 									<span class="icofont icofont-ui-dial-phone"></span>
 								</div>
 								<div class="hero-content-inner">
-									<div class="hero-line-1 asor-cta-brand"><span class="asor-cta-brand__mark">A.SO.R</span><span class="asor-cta-brand__name">Avvocati Solidali Riuniti</span></div>
+									<div class="hero-line-1 asor-cta-brand"><span class="asor-cta-brand__mark">A.SO.R</span><span class="asor-cta-brand__name">Avvocati SOlidali Riuniti</span></div>
 									<br>
 									<?php $asor_nb_modifier = 'asor-numero-blu-forma--navhelper'; include __DIR__ . '/includes/numero-blu-header.php'; ?>
 									<p class="text-center" style="text-align: center; font-weight: bold;"><a class="btn-success btn-lg btn-chiam-bottom btn-spazio-sopra" href="/contattaci.html">Contattaci senza impegno</a></p>

@@ -2,9 +2,9 @@
 require_once dirname(__DIR__, 2) . '/includes/asor-root.php';
 
 $asor_article = array(
-  'title' => 'Sovraindebitamento Roma: come funziona per un privato | Avv. Martinelli',
-  'description' => 'Sovraindebitamento a Roma per privati e famiglie: rate, pignoramenti, esdebitazione. Guida chiara. Chiama l\'Avvocato Domenico Martinelli: 06 86872978.',
-  'keywords' => 'avvocato sovraindebitamento Roma, sovraindebitamento privato, esdebitazione Roma, pignoramento Roma, rate non sostenibili, avvocato Martinelli',
+  'title' => 'Sovraindebitamento Roma: come funziona per un privato | ASOR',
+  'description' => 'Sovraindebitamento a Roma per privati e famiglie: rate, pignoramenti, esdebitazione. Guida chiara. Chiama ASOR: 06 86872978.',
+  'keywords' => 'avvocato sovraindebitamento Roma, sovraindebitamento privato, esdebitazione Roma, pignoramento Roma, rate non sostenibili',
   'canonical' => 'https://asor.info/articoli/sovraindebitamento/come-funziona-il-sovraindebitamento-per-un-privato-a-roma.html',
   'h1' => 'Come funziona il sovraindebitamento per un privato a Roma',
   'masthead' => 'Sovraindebitamento',
@@ -22,11 +22,11 @@ $asor_article = array(
     ),
     array(
       'question' => 'Chi contattare a Roma?',
-      'answer' => 'Avvocato Domenico Martinelli – ASOR, 06 86872978, Viale delle Medaglie d\'Oro 175.'
+      'answer' => 'ASOR – Avvocati Solidali Riuniti, 06 86872978, Viale delle Medaglie d\'Oro 175.'
     )
   ),
   'body_html' => <<<'HTML'
-<p style="text-align:justify"><strong>Rate insostenibili, più debiti, pignoramento in corso?</strong> Il <strong>sovraindebitamento</strong> è una delle ricerche più urgenti a Roma. L&rsquo;<a href="/avvocato-domenico-martinelli/">Avvocato Domenico Martinelli</a> &ndash; ASOR valuta se esistono percorsi coerenti con la tua situazione.</p>
+<p style="text-align:justify"><strong>Rate insostenibili, più debiti, pignoramento in corso?</strong> Il <strong>sovraindebitamento</strong> è una delle ricerche più urgenti a Roma. <a href="/chi-siamo.html">ASOR – Avvocati Solidali Riuniti</a> valuta se esistono percorsi coerenti con la tua situazione.</p>
 
 <p style="text-align:justify"><a href="tel:+390686872978"><strong>Chiama subito: 06 86872978</strong></a> &mdash; <a href="/avvocato-sovraindebitamento-roma/">avvocato sovraindebitamento Roma</a>.</p>
 

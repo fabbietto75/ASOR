@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato malasanità Roma | Errata diagnosi e risarcimento – Martinelli ASOR',
-  'description' => 'Avvocato malasanità a Roma: errata diagnosi, responsabilità medica e danni da trasfusione. Primo confronto con l\'Avv. Domenico Martinelli. 06 86872978.',
-  'keywords' => 'avvocato malasanità roma, avvocato responsabilità medica roma, errata diagnosi, avvocato martinelli',
+  'title' => 'Avvocato malasanità Roma | Errata diagnosi e risarcimento – ASOR',
+  'description' => 'Avvocato malasanità a Roma: errata diagnosi, responsabilità medica e danni da trasfusione. Primo confronto con ASOR. 06 86872978.',
+  'keywords' => 'avvocato malasanità roma, avvocato responsabilità medica roma, errata diagnosi',
   'canonical' => 'https://asor.info/avvocato-malasanita-roma/',
   'h1' => 'Avvocato malasanità a Roma',
   'masthead' => 'Malasanità',
@@ -50,7 +50,7 @@ $asor_landing = array(
     array('href' => '/avvocato-incidenti-stradali-roma/', 'label' => 'Avvocato incidenti stradali Roma'),
     array('href' => '/avvocato-diritto-civile-roma/', 'label' => 'Avvocato diritto civile Roma'),
     array('href' => '/lo-studio/partners-aira.html', 'label' => 'Partners ASOR'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli')
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti')
   )
 );
 

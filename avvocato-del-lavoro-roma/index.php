@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato del lavoro Roma | Licenziamento e mobbing – Martinelli ASOR',
-  'description' => 'Avvocato del lavoro a Roma: licenziamento, stipendi non pagati, mobbing e vertenze. Valutazione del caso con l\'Avv. Domenico Martinelli. Chiama 06 86872978.',
-  'keywords' => 'avvocato del lavoro roma, avvocato licenziamento roma, mobbing roma, avvocato martinelli',
+  'title' => 'Avvocato del lavoro Roma | Licenziamento e mobbing – ASOR',
+  'description' => 'Avvocato del lavoro a Roma: licenziamento, stipendi non pagati, mobbing e vertenze. Valutazione del caso con ASOR. Chiama 06 86872978.',
+  'keywords' => 'avvocato del lavoro roma, avvocato licenziamento roma, mobbing roma',
   'canonical' => 'https://asor.info/avvocato-del-lavoro-roma/',
   'h1' => 'Avvocato del lavoro a Roma',
   'masthead' => 'Diritto del lavoro',
@@ -48,7 +48,7 @@ $asor_landing = array(
   'related' => array(
     array('href' => '/articoli/lavoro/cosa-fare-dopo-un-licenziamento-a-roma.html', 'label' => 'Cosa fare dopo un licenziamento a Roma'),
     array('href' => '/articoli/lavoro/stipendio-non-pagato-cosa-fare-a-roma.html', 'label' => 'Stipendio non pagato a Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/articoli/lavoro.html', 'label' => 'Articoli di diritto del lavoro')
   )
 );

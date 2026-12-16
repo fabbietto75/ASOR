@@ -2,13 +2,13 @@
 require_once dirname(__DIR__, 2) . '/includes/asor-root.php';
 
 $asor_article = array(
-  'title' => 'Separazione e divorzio a Roma: documenti e primi passi | Avv. Martinelli',
-  'description' => 'Separazione e divorzio a Roma: documenti, affidamento, mantenimento e primi passi. Parla con l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
-  'keywords' => 'avvocato divorzista Roma, avvocato diritto di famiglia Roma, separazione Roma, divorzio Roma, affidamento figli, avvocato Martinelli',
+  'title' => 'Separazione e divorzio a Roma: documenti e primi passi | ASOR',
+  'description' => 'Separazione e divorzio a Roma: documenti, affidamento, mantenimento e primi passi. Parla con l\'ASOR – Avvocati Solidali Riuniti: 06 86872978.',
+  'keywords' => 'avvocato divorzista Roma, avvocato diritto di famiglia Roma, separazione Roma, divorzio Roma, affidamento figli',
   'canonical' => 'https://asor.info/articoli/diritto-di-famiglia/separazione-e-divorzio-a-roma-documenti-e-primi-passi.html',
   'h1' => 'Separazione e divorzio a Roma: documenti e primi passi',
   'masthead' => 'Separazione e divorzio',
-  'masthead_desc' => 'Cosa preparare e come parlare con l\'Avvocato Martinelli',
+  'masthead_desc' => 'Cosa preparare e come parlare con ASOR',
   'cta_service' => '/avvocato-diritto-famiglia-roma/',
   'cta_service_label' => 'Avvocato diritto di famiglia Roma',
   'faq' => array(
@@ -26,7 +26,7 @@ $asor_article = array(
     )
   ),
   'body_html' => <<<'HTML'
-<p style="text-align:justify">Stai valutando una <strong>separazione</strong> o un <strong>divorzio a Roma</strong>? L&rsquo;<a href="/avvocato-domenico-martinelli/">Avvocato Domenico Martinelli</a> &ndash; ASOR offre assistenza riservata in <a href="/avvocato-diritto-famiglia-roma/">diritto di famiglia</a>, con chiarezza su documenti e passi successivi.</p>
+<p style="text-align:justify">Stai valutando una <strong>separazione</strong> o un <strong>divorzio a Roma</strong>? <a href="/chi-siamo.html">ASOR – Avvocati Solidali Riuniti</a> offre assistenza riservata in <a href="/avvocato-diritto-famiglia-roma/">diritto di famiglia</a>, con chiarezza su documenti e passi successivi.</p>
 
 <p style="text-align:justify"><a href="tel:+390686872978"><strong>Chiama per una telefonata riservata: 06 86872978</strong></a>.</p>
 
@@ -48,7 +48,7 @@ $asor_article = array(
 
 <h2>Primi passi concreti</h2>
 <ol>
-<li>Chiamata riservata all&rsquo;Avvocato Martinelli</li>
+<li>Chiamata riservata ad ASOR</li>
 <li>Inquadramento dell&rsquo;area (separazione / divorzio / affidamento)</li>
 <li>Elenco documenti e opzioni procedurali</li>
 <li>Definizione del percorso con trasparenza su tempi e costi</li>

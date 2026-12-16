@@ -2,13 +2,13 @@
 require_once dirname(__DIR__, 2) . '/includes/asor-root.php';
 
 $asor_article = array(
-  'title' => 'Cosa fare dopo un incidente stradale a Roma | Risarcimento – Avv. Martinelli',
-  'description' => 'Incidente stradale a Roma: cosa fare subito, CAI, documenti e risarcimento danni. Chiama l\'Avvocato Domenico Martinelli – ASOR: 06 86872978.',
-  'keywords' => 'avvocato incidente stradale Roma, risarcimento danni Roma, cosa fare dopo incidente, CAI, avvocato Martinelli, infortunistica stradale Roma',
+  'title' => 'Cosa fare dopo un incidente stradale a Roma | Risarcimento – ASOR',
+  'description' => 'Incidente stradale a Roma: cosa fare subito, CAI, documenti e risarcimento danni. Chiama l\'ASOR – Avvocati Solidali Riuniti: 06 86872978.',
+  'keywords' => 'avvocato incidente stradale Roma, risarcimento danni Roma, cosa fare dopo incidente, CAI, infortunistica stradale Roma',
   'canonical' => 'https://asor.info/articoli/infortunistica-stradale/cosa-fare-dopo-un-incidente-stradale-a-roma.html',
   'h1' => 'Cosa fare dopo un incidente stradale a Roma',
   'masthead' => 'Incidente stradale',
-  'masthead_desc' => 'Primi passi, documenti e risarcimento con l\'Avvocato Martinelli',
+  'masthead_desc' => 'Primi passi, documenti e risarcimento con ASOR',
   'cta_service' => '/avvocato-incidenti-stradali-roma/',
   'cta_service_label' => 'Avvocato incidenti stradali Roma',
   'faq' => array(
@@ -22,11 +22,11 @@ $asor_article = array(
     ),
     array(
       'question' => 'Qual è il numero dello studio a Roma?',
-      'answer' => '06 86872978 – Avvocato Domenico Martinelli, ASOR, Viale delle Medaglie d\'Oro 175.'
+      'answer' => '06 86872978 – ASOR Avvocati Solidali Riuniti, Viale delle Medaglie d\'Oro 175.'
     )
   ),
   'body_html' => <<<'HTML'
-<p style="text-align:justify"><strong>Hai avuto un incidente stradale a Roma</strong> e non sai cosa fare con CAI, perizia e assicurazione? Contatta subito l&rsquo;<a href="/avvocato-domenico-martinelli/">Avvocato Domenico Martinelli</a> per una gestione chiara del risarcimento.</p>
+<p style="text-align:justify"><strong>Hai avuto un incidente stradale a Roma</strong> e non sai cosa fare con CAI, perizia e assicurazione? Contatta subito <a href="/chi-siamo.html">ASOR – Avvocati Solidali Riuniti</a> per una gestione chiara del risarcimento.</p>
 
 <p style="text-align:justify"><a href="tel:+390686872978"><strong>Chiama ora: 06 86872978</strong></a> &mdash; <a href="/avvocato-incidenti-stradali-roma/">avvocato incidente stradale Roma</a>.</p>
 

@@ -44,7 +44,7 @@ $page_keywords = 'infortunistica stradale, risarcimento incidente stradale, risa
 		<p style="text-align: justify;">
 			In questa sezione trovi guide pratiche su <strong>infortunistica stradale</strong>,
 			<strong>risarcimento danni</strong> e sinistri. Per una chiamata immediata a Roma:
-			<strong>Avvocato Domenico Martinelli</strong> <a href="tel:+390686872978">06 86872978</a>.
+			<strong>ASOR – Avvocati Solidali Riuniti</strong> <a href="tel:+390686872978">06 86872978</a>.
 		</p>
 		<p style="text-align: justify;">
 			<strong>Guida prioritaria:</strong>

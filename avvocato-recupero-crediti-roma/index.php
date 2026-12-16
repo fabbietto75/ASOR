@@ -2,9 +2,9 @@
 require_once dirname(__DIR__) . '/includes/asor-root.php';
 
 $asor_landing = array(
-  'title' => 'Avvocato recupero crediti Roma | Controversie e insoluti – Martinelli ASOR',
-  'description' => 'Avvocato recupero crediti a Roma: insoluti, contratti e controversie per piccole imprese e privati. Appuntamento con l\'Avv. Domenico Martinelli. 06 86872978.',
-  'keywords' => 'avvocato recupero crediti roma, recupero crediti roma, avvocato civilista imprese, avvocato martinelli',
+  'title' => 'Avvocato recupero crediti Roma | Controversie e insoluti – ASOR',
+  'description' => 'Avvocato recupero crediti a Roma: insoluti, contratti e controversie per piccole imprese e privati. Appuntamento con ASOR. 06 86872978.',
+  'keywords' => 'avvocato recupero crediti roma, recupero crediti roma, avvocato civilista imprese',
   'canonical' => 'https://asor.info/avvocato-recupero-crediti-roma/',
   'h1' => 'Avvocato recupero crediti a Roma',
   'masthead' => 'Recupero crediti',
@@ -48,7 +48,7 @@ $asor_landing = array(
   'related' => array(
     array('href' => '/avvocato-diritto-civile-roma/', 'label' => 'Avvocato diritto civile Roma'),
     array('href' => '/avvocato-del-lavoro-roma/', 'label' => 'Avvocato del lavoro Roma'),
-    array('href' => '/avvocato-domenico-martinelli/', 'label' => 'Avvocato Domenico Martinelli'),
+    array('href' => '/chi-siamo.html', 'label' => 'Chi siamo – ASOR Avvocati Solidali Riuniti'),
     array('href' => '/articoli/diritto-civile/65-recuperare-un-credito-in-4-passi.html', 'label' => 'Recuperare un credito in 4 passi')
   )
 );

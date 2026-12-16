@@ -146,7 +146,7 @@ if ($wantsCopy && $sent) {
         '',
         'Ti risponderemo al più presto all\'indirizzo ' . $email . '.',
         '',
-        'Avv. Domenico Martinelli – ASOR Avvocati Solidali Riuniti',
+        'ASOR – Avvocati Solidali Riuniti',
         'asor@asor.info',
         '06 86872978',
     ]);
