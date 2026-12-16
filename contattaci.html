@@ -173,6 +173,14 @@ jQuery(function($) {
 <script type="text/javascript">
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  /* GDPR: modalità di consenso di Google. Niente cookie di Analytics e Ads finché il visitatore non clicca "Accetta". */
+  (function () {
+    var scelta = null;
+    try { var m = document.cookie.match(/(?:^|; )reDimCookieHint=([^;]*)/); scelta = m ? m[1] : localStorage.getItem('reDimCookieHint'); } catch (e) {}
+    var ok = scelta === '1' ? 'granted' : 'denied';
+    gtag('consent', 'default', { ad_storage: ok, analytics_storage: ok, ad_user_data: ok, ad_personalization: 'denied', wait_for_update: 500 });
+  })();
+  gtag('set', 'ads_data_redaction', true);
   gtag('set', 'allow_ad_personalization_signals', false);
   gtag('js', new Date());
   gtag('config', 'G-F69V2JLSJG');
@@ -887,10 +895,10 @@ Compila il modulo sottostante oppure chiama il <a href="tel:+390686872978">06 86
 <textarea data-validationrules='{"identifier":"messaggio-main","rules":[{"type":"required","prompt":"Errore nel campo messaggio"},{"type":"minLength[4]","prompt":"Errore nel campo messaggio"},{"type":"maxLength[1000]","prompt":"Errore nel campo messaggio"}]}' data-validate="messaggio-main" rows="6" name="messaggio" id="messaggio" placeholder="" type="textarea" data-rows="6" ></textarea></div><p>Leggi l'<a href="/ASOR/contattaci/privacy-cookies.html">informativa sulla privacy</a></p><div class="field " ><div class="ui checkbox" ><input type="hidden" name="accetto_linformativa_sulla_privacy" value="" data-ghost="1" />
 <input data-validationrules="{&quot;identifier&quot;:&quot;accetto_linformativa_sulla_privacy-main&quot;,&quot;rules&quot;:[{&quot;type&quot;:&quot;checked&quot;,&quot;prompt&quot;:&quot;E' necessario accettare l'informativa sulla privacy&quot;}]}" data-validate="accetto_linformativa_sulla_privacy-main" name="accetto_linformativa_sulla_privacy" id="accetto_linformativa_sulla_privacy" value="Accetto l'informativa sulla privacy" data-value="" type="checkbox" />
 <label for="accetto_linformativa_sulla_privacy" >Accetto l'informativa sulla privacy</label></div></div><div class="field required" ><label for="asor_math_answer">Verifica anti-spam</label>
-<div id="google_nocaptcha8" ><input type="hidden" name="asor_captcha_token" value="NHw1fDE3OTc0NTM2MzN8Y2M5MzFiOTY3ODgxNDA4NjQyNzU0YzdhODQ3YzgzMWFiNThmODhiZWY2NWFhNDExZmI4MThiYzQ3N2RlM2Q3Ng" />
-<div class="asor-math-captcha-wrap" data-captcha-a="4" data-captcha-b="5">
+<div id="google_nocaptcha8" ><input type="hidden" name="asor_captcha_token" value="OHwxMnwxNzk3NDUzOTg1fGRiNzMwMTBjNGQ2OTAwOGNhM2ZiOTk5NDQ3YzViMzQ2NTA5Mzk3OTlkMGIxOTI4OWQ3ZTEwMzEzNGJiNjg2ODM" />
+<div class="asor-math-captcha-wrap" data-captcha-a="8" data-captcha-b="12">
     <label class="asor-math-captcha-label" for="asor_math_answer">
-        Verifica anti-spam: quanto fa <strong>4 + 5</strong>?
+        Verifica anti-spam: quanto fa <strong>8 + 12</strong>?
     </label>
     <input type="number"
            name="asor_math_answer"
@@ -1128,13 +1136,13 @@ Compila il modulo sottostante oppure chiama il <a href="tel:+390686872978">06 86
 <div id="redim-cookiehint-bottom">
   <div id="redim-cookiehint">
     <div class="cookiecontent">
-      <p>Utilizziamo i cookie sul nostro sito Web. Alcuni di essi sono essenziali per il funzionamento del sito, mentre altri ci aiutano a migliorare questo sito e l'esperienza dell'utente (cookie di tracciamento). Puoi decidere tu stesso se consentire o meno i cookie. Ti preghiamo di notare che se li rifiuti, potresti non essere in grado di utilizzare tutte le funzionalità del sito.</p>
+      <p><strong>Privacy e cookie.</strong> Usiamo cookie tecnici necessari al funzionamento del sito. Con il tuo consenso usiamo anche cookie di Google Analytics (statistiche) e Google Ads (misura dei risultati degli annunci). Puoi accettarli o rifiutarli: il sito funziona in entrambi i casi e puoi cambiare idea quando vuoi dalla pagina Privacy e Cookie.</p>
     </div>
     <div class="cookiebuttons">
-      <a id="cookiehintsubmit" href="#" role="button" class="btn">Ok</a>
+      <a id="cookiehintsubmit" href="#" role="button" class="btn">Accetta</a>
       <a id="cookiehintsubmitno" href="#" role="button" class="btn">Rifiuta</a>
       <div class="text-center" id="cookiehintinfo">
-        <a target="_self" href="/ASOR/contattaci/privacy-cookies.html">Maggiori informazioni</a>
+        <a target="_self" href="/ASOR/contattaci/privacy-cookies.html">Informativa privacy e cookie</a>
       </div>
     </div>
     <div class="clr"></div>
@@ -1198,9 +1206,16 @@ Compila il modulo sottostante oppure chiama il <a href="tel:+390686872978">06 86
     return s === '1' || s === '-1';
   }
 
+  function aggiornaConsensoGoogle(si) {
+    if (typeof window.gtag !== 'function') return;
+    var v = si ? 'granted' : 'denied';
+    window.gtag('consent', 'update', { ad_storage: v, analytics_storage: v, ad_user_data: v, ad_personalization: 'denied' });
+  }
+
   function cookiehintsubmit(event) {
     if (event && event.preventDefault) event.preventDefault();
     setCookieHint(1);
+    aggiornaConsensoGoogle(true);
     hideCookieBanner();
     return false;
   }
@@ -1208,9 +1223,20 @@ Compila il modulo sottostante oppure chiama il <a href="tel:+390686872978">06 86
   function cookiehintsubmitno(event) {
     if (event && event.preventDefault) event.preventDefault();
     setCookieHint(-1);
+    aggiornaConsensoGoogle(false);
     hideCookieBanner();
     return false;
   }
+
+  /* "Rivedi le tue scelte sui cookie" (pagina Privacy e Cookie): riapre il banner */
+  window.asorRivediCookie = function () {
+    var banner = document.getElementById('redim-cookiehint-bottom');
+    if (!banner) return;
+    banner.classList.remove('asor-cookie-accepted');
+    banner.style.display = '';
+    banner.removeAttribute('aria-hidden');
+    banner.scrollIntoView && banner.scrollIntoView({ block: 'end' });
+  };
 
   document.addEventListener('DOMContentLoaded', function () {
     var banner = document.getElementById('redim-cookiehint-bottom');
