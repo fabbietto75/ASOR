@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Privacy &amp; Cookies';
+$page_title = 'Privacy e Cookie | ASOR Avvocati Solidali Riuniti';
 ?>
 <?php include $_SERVER["DOCUMENT_ROOT"] . "/includes/head.php"; ?>
 <body>
