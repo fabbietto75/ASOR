@@ -11,5 +11,6 @@ function g_auth_page(string $titolo, string $corpo): void
 <img src="<?= e($cfg['logo']) ?>" alt="<?= e($cfg['nome_sito']) ?>" width="72" height="72">
 <h1><?= e($cfg['marchio']) ?></h1><p class="sub">Gestionale riservato</p>
 <?= $corpo ?>
+<p class="g-hint" style="text-align:center;margin-top:14px"><a href="<?= e($cfg['privacy_url'] ?? '/') ?>" target="_blank" rel="noopener">Informativa privacy</a></p>
 </div></div></body></html><?php
 }

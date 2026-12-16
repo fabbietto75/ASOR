@@ -75,5 +75,5 @@ g_head('Clienti e contatti', 'clienti');
     <?php endforeach; ?>
     </tbody></table></div>
 </section>
-<p class="g-note">Dati personali dei clienti: restano solo in questo gestionale, protetto da password. Non vengono mai inviati a Claude né a Google, tranne il codice del clic (gclid) per le conversioni.</p>
+<p class="g-note">Dati personali dei clienti: restano solo in questo gestionale, protetto da password. Non vengono mai inviati a Claude né a Google, tranne il codice del clic (gclid) per le conversioni. Le richieste senza appuntamento si cancellano da sole dopo <?= (int) g_get('privacy_mesi', '24') ?> mesi (Impostazioni → Privacy).</p>
 <?php g_foot();

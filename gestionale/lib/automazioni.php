@@ -16,6 +16,7 @@ function g_automazioni(bool $forza = false): array
     }
     g_set('auto_lock', (string) time());
     try {
+        $fatto = array_merge($fatto, g_privacy_pulizia());
         if (gads_collegato()) {
             $ultima = strtotime(g_get('gads_ultima_sync', '2000-01-01')) ?: 0;
             if ($forza || $ultima < time() - 20 * 3600) {
@@ -74,4 +75,36 @@ function g_automazioni_in_coda(): void
         g_automazioni();
     } catch (Throwable $e) {
     }
+}
+
+/** GDPR: tempi di conservazione scritti nell'informativa privacy. Gira al massimo una volta al giorno. */
+function g_privacy_pulizia(bool $forza = false): array
+{
+    if (!$forza && g_get('privacy_ultima_pulizia') === date('Y-m-d')) {
+        return [];
+    }
+    $pdo = db();
+    $mesi = max(6, (int) g_get('privacy_mesi', '24'));
+    $limite = date('Y-m-d H:i:s', strtotime('-' . $mesi . ' months'));
+    // richieste che non sono diventate incarico (né appuntamento): cancellate dopo $mesi dall'ultimo aggiornamento
+    $q = $pdo->prepare("SELECT id FROM clienti WHERE stato IN ('nuovo','richiamato','non_interessato') AND COALESCE(aggiornato, creato) < ?");
+    $q->execute([$limite]);
+    $ids = $q->fetchAll(PDO::FETCH_COLUMN);
+    foreach ($ids as $id) {
+        $pdo->prepare('UPDATE chiamate SET cliente_id=NULL, numero=\'\' WHERE cliente_id=?')->execute([$id]);
+        $pdo->prepare('DELETE FROM clienti WHERE id=?')->execute([$id]);
+    }
+    // codice del clic di Google Ads: 90 giorni
+    $pdo->prepare("UPDATE clienti SET gclid='' WHERE gclid <> '' AND creato < ?")->execute([date('Y-m-d H:i:s', strtotime('-90 days'))]);
+    // numeri delle chiamate da annunci non collegate a una scheda: stessi tempi delle richieste
+    $pdo->prepare("UPDATE chiamate SET numero='' WHERE cliente_id IS NULL AND inizio < ?")->execute([$limite]);
+    // statistiche anonime e registro: 26 mesi
+    $pdo->prepare('DELETE FROM visite WHERE giorno < ?')->execute([date('Y-m-d', strtotime('-26 months'))]);
+    $pdo->prepare('DELETE FROM registro WHERE ts < ?')->execute([date('Y-m-d H:i:s', strtotime('-26 months'))]);
+    g_set('privacy_ultima_pulizia', date('Y-m-d'));
+    if ($ids) {
+        $pdo->prepare('INSERT INTO registro (ts, utente, azione) VALUES (?,?,?)')->execute([g_now(), 'sistema', 'Privacy: cancellate ' . count($ids) . ' richieste più vecchie di ' . $mesi . ' mesi']);
+        return ['Privacy: cancellate ' . count($ids) . ' richieste più vecchie di ' . $mesi . ' mesi.'];
+    }
+    return [];
 }

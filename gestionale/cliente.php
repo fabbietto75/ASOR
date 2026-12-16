@@ -13,12 +13,32 @@ if ($id) {
     if (!$c) { g_redirect('clienti.php'); }
 }
 
+// GDPR – diritto di accesso e portabilità (artt. 15 e 20): tutti i dati di questa persona in un file
+if ($c && ($_GET['esporta'] ?? '') === '1') {
+    $ch = $pdo->prepare('SELECT inizio, durata, stato, campagna, numero FROM chiamate WHERE cliente_id=?');
+    $ch->execute([$id]);
+    $dati = $c;
+    unset($dati['vid']);
+    $out = [
+        'titolare' => g_config()['nome_esteso'],
+        'esportato_il' => g_now(),
+        'dati_della_persona' => $dati,
+        'chiamate_collegate' => $ch->fetchAll(),
+        'note' => 'Dati presenti nel gestionale dello studio alla data indicata.',
+    ];
+    g_log('Esportazione privacy contatto #' . $id);
+    header('Content-Type: application/json; charset=utf-8');
+    header('Content-Disposition: attachment; filename="dati-contatto-' . $id . '-' . date('Y-m-d') . '.json"');
+    echo json_encode($out, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     g_check_csrf();
     if (($_POST['azione'] ?? '') === 'elimina' && $c && $u['ruolo'] === 'admin') {
         $pdo->prepare('UPDATE chiamate SET cliente_id=NULL WHERE cliente_id=?')->execute([$id]);
         $pdo->prepare('DELETE FROM clienti WHERE id=?')->execute([$id]);
-        g_log('Eliminato contatto #' . $id);
+        g_log('Eliminato contatto #' . $id . (!empty($_POST['privacy']) ? ' su richiesta privacy (art. 17 GDPR)' : ''));
         g_flash('Contatto eliminato.');
         g_redirect('clienti.php');
     }
@@ -79,6 +99,11 @@ g_head($id ? ($c['nome'] ?: 'Contatto senza nome') : 'Nuovo contatto', 'clienti'
       <button class="g-btn g-btn--oro">Salva scheda</button>
       <?php if ($id && $u['ruolo'] === 'admin'): ?><button class="g-btn g-btn--ghost" name="azione" value="elimina" data-conferma="Eliminare definitivamente questo contatto?" style="color:var(--rosso)">Elimina</button><?php endif; ?>
     </div>
+    <?php if ($id && $u['ruolo'] === 'admin'): ?>
+    <div class="g-note" style="margin-top:16px"><b>Privacy (GDPR).</b> Se la persona chiede i suoi dati: <a href="cliente.php?id=<?= (int) $id ?>&amp;esporta=1">scarica tutti i suoi dati</a> e inviaglieli. Se chiede la cancellazione e non c'è un incarico in corso:
+      <button class="g-btn g-btn--sm g-btn--ghost" name="azione" value="elimina" formnovalidate onclick="this.form.insertAdjacentHTML('beforeend','<input type=hidden name=privacy value=1>')" data-conferma="Cancellare tutti i dati di questa persona su sua richiesta? L'operazione non si può annullare." style="color:var(--rosso);margin-left:6px">Cancella su richiesta</button>
+    </div>
+    <?php endif; ?>
   </form>
   <div>
     <?php if ($id): ?>

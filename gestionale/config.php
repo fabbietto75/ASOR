@@ -18,6 +18,7 @@ return [
     'wa_pulsante' => '1',
     'wa_messaggio' => 'Buongiorno, vorrei un primo colloquio con ASOR.',
     'budget_ads'  => '500',
+    'privacy_url' => '/contattaci/privacy-cookies.html',  // informativa privacy del sito
 
     // Chi è, per Claude (annunci e articoli)
     'profilo' => 'ASOR – Avvocati Solidali Riuniti, studio legale a Roma (Via Luigi Settembrini 30, tel. 06 86 872 978). '

@@ -29,6 +29,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         g_log('Modificate impostazioni Claude/budget');
         g_flash('Impostazioni salvate.');
     }
+    if ($az === 'privacy') {
+        g_set('privacy_mesi', (string) max(6, min(120, (int) ($_POST['privacy_mesi'] ?? 24))));
+        require_once __DIR__ . '/lib/automazioni.php';
+        $r = g_privacy_pulizia(true);
+        g_log('Impostazioni privacy aggiornate');
+        g_flash('Impostazioni privacy salvate. ' . ($r ? implode(' ', $r) : 'Nessun dato da cancellare oggi.'));
+    }
     if ($az === 'utente') {
         $nome = trim((string) ($_POST['nome'] ?? ''));
         $ut = trim((string) ($_POST['utente'] ?? ''));
@@ -96,6 +103,27 @@ g_head('Impostazioni', 'impostazioni');
     </form>
   </section>
 </div>
+
+<section class="g-card">
+  <h2>Privacy (GDPR)</h2>
+  <p class="g-sub">Il gestionale applica da solo i tempi scritti nell'<a href="<?= e(g_config()['privacy_url'] ?? '/') ?>" target="_blank" rel="noopener">informativa privacy del sito</a>.</p>
+  <div class="g-grid g-grid--2">
+    <ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.7">
+      <li>Richieste che non diventano appuntamento o incarico: cancellate dopo <b><?= (int) g_get('privacy_mesi', '24') ?> mesi</b> dall'ultimo aggiornamento.</li>
+      <li>Appuntamenti e clienti: restano finché servono per l'incarico (10 anni per legge); si cancellano a mano.</li>
+      <li>Codice del clic di Google Ads: cancellato dopo <b>90 giorni</b>.</li>
+      <li>Statistiche delle visite: anonime, senza cookie e senza IP; tenute <b>26 mesi</b>.</li>
+      <li>A Claude non arrivano mai nomi, telefoni o email.</li>
+      <li>Ogni scheda ha i pulsanti per <b>scaricare i dati</b> della persona e <b>cancellarli su sua richiesta</b>.</li>
+    </ul>
+    <form method="post" class="g-form"><?= g_csrf_field() ?><input type="hidden" name="azione" value="privacy">
+      <label class="g-f">Conservazione delle richieste senza incarico (mesi)<input type="number" name="privacy_mesi" min="6" max="120" value="<?= e(g_get('privacy_mesi', '24')) ?>"></label>
+      <p class="g-hint" style="margin:0">Se cambi il numero, aggiorna anche l'informativa sul sito (punto 6).</p>
+      <button class="g-btn">Salva e applica adesso</button>
+      <p class="g-hint" style="margin:0">Ultima pulizia automatica: <?= e(g_get('privacy_ultima_pulizia') ? g_data_it(g_get('privacy_ultima_pulizia')) : 'non ancora eseguita') ?></p>
+    </form>
+  </div>
+</section>
 
 <section class="g-card">
   <h2>Utenti</h2>
