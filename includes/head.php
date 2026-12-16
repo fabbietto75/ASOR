@@ -473,6 +473,14 @@ jQuery(function($) {
 <script type="text/javascript">
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  /* GDPR: modalità di consenso di Google. Niente cookie di Analytics e Ads finché il visitatore non clicca "Accetta". */
+  (function () {
+    var scelta = null;
+    try { var m = document.cookie.match(/(?:^|; )reDimCookieHint=([^;]*)/); scelta = m ? m[1] : localStorage.getItem('reDimCookieHint'); } catch (e) {}
+    var ok = scelta === '1' ? 'granted' : 'denied';
+    gtag('consent', 'default', { ad_storage: ok, analytics_storage: ok, ad_user_data: ok, ad_personalization: 'denied', wait_for_update: 500 });
+  })();
+  gtag('set', 'ads_data_redaction', true);
   gtag('set', 'allow_ad_personalization_signals', false);
   gtag('js', new Date());
   gtag('config', 'G-F69V2JLSJG');
